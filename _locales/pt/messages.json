@@ -1,0 +1,1406 @@
+{
+  "appName": {
+    "message": "TuneAudio",
+    "description": "Extension name"
+  },
+  "appDesc": {
+    "message": "Economize dados, mantenha o áudio",
+    "description": "Short tagline shown in popup header"
+  },
+  "extDescription": {
+    "message": "Melhore o áudio com equalizador de 10 bandas, modo somente áudio e ferramentas de audição sem distrações para YouTube e YouTube Music.",
+    "description": "Extension description shown in Chrome Web Store"
+  },
+  "toggleCommand": {
+    "message": "Ativar ou desativar o modo áudio",
+    "description": "Keyboard shortcut command description"
+  },
+  "appearance": {
+    "message": "Aparência",
+    "description": "Settings panel header"
+  },
+  "backgroundType": {
+    "message": "Tipo de fundo",
+    "description": "Setting label for background type selection"
+  },
+  "color": {
+    "message": "Cor",
+    "description": "Background type option: color"
+  },
+  "image": {
+    "message": "Imagem",
+    "description": "Background type option: image"
+  },
+  "videoThumbnail": {
+    "message": "Miniatura do vídeo",
+    "description": "Background type option: current video thumbnail"
+  },
+  "videoThumbnailHint": {
+    "message": "Use a miniatura do vídeo que está sendo reproduzido. Ela é atualizada automaticamente quando o vídeo muda.",
+    "description": "Hint for the video thumbnail background option"
+  },
+  "presets": {
+    "message": "Predefinições",
+    "description": "Label for preset color themes"
+  },
+  "customColor": {
+    "message": "Cor personalizada",
+    "description": "Label for custom color picker"
+  },
+  "imageUrl": {
+    "message": "URL da imagem",
+    "description": "Label for image URL input"
+  },
+  "apply": {
+    "message": "Aplicar",
+    "description": "Button text to apply image URL"
+  },
+  "imageHint": {
+    "message": "Use um link HTTPS. Carregar a imagem contata esse servidor; o navegador pode sincronizar o link.",
+    "description": "Hint text for image URL input"
+  },
+  "audioOnly": {
+    "message": "Somente áudio",
+    "description": "Main toggle section header"
+  },
+  "statusOff": {
+    "message": "Clique para ativar",
+    "description": "Status text when audio mode is off"
+  },
+  "statusOn": {
+    "message": "O modo áudio está ativado",
+    "description": "Status text when audio mode is on"
+  },
+  "shortcut": {
+    "message": "Atalho (clique para alterar):",
+    "description": "Label for keyboard shortcut display"
+  },
+  "thisMonth": {
+    "message": "Este mês",
+    "description": "Stats filter: current month"
+  },
+  "allTime": {
+    "message": "Desde o início",
+    "description": "Stats filter: all time"
+  },
+  "usedData": {
+    "message": "Uso estimado de dados",
+    "description": "Label for used data statistic"
+  },
+  "savedData": {
+    "message": "Economia vs 720p",
+    "description": "Label for data saved statistic"
+  },
+  "listenedTime": {
+    "message": "Ouvido",
+    "description": "Label for listened time statistic"
+  },
+  "activeTime": {
+    "message": "Modo áudio ativo",
+    "description": "Label for active time statistic"
+  },
+  "statsEmpty": {
+    "message": "Nenhuma escuta registada neste período. Ative o modo áudio e os seus totais aparecerão aqui.",
+    "description": "Empty state for the selected statistics period"
+  },
+  "statsTotalListening": {
+    "message": "Tempo total de escuta",
+    "description": "Heading for total listening time"
+  },
+  "statsEstSaved": {
+    "message": "Dados poupados estimados",
+    "description": "Heading for estimated saved data"
+  },
+  "statsVsLastMonth": {
+    "message": "comparado com o mesmo período do mês passado",
+    "description": "Label for month over month comparison"
+  },
+  "statsComparisonTitle": {
+    "message": "Comparação do uso de dados",
+    "description": "Heading for data usage comparison"
+  },
+  "statsNormalPlayback": {
+    "message": "Reprodução 720p estimada",
+    "description": "Label for estimated normal video usage"
+  },
+  "statsLessData": {
+    "message": "Redução estimada",
+    "description": "Label beneath the data savings percentage"
+  },
+  "statsListeningTitle": {
+    "message": "Tempo de escuta",
+    "description": "Heading for the weekly listening chart"
+  },
+  "statsLast7Days": {
+    "message": "Últimos 7 dias",
+    "description": "Range label for the weekly chart"
+  },
+  "statsLast30Days": {
+    "message": "Últimos 30 dias",
+    "description": "Range label for the monthly chart"
+  },
+  "statsDailyAverage": {
+    "message": "Média diária",
+    "description": "Label for average listening on recorded days"
+  },
+  "statsBestDay": {
+    "message": "Melhor dia",
+    "description": "Label for the day with most listening"
+  },
+  "statsEstimateNote": {
+    "message": "A economia compara a escuta em baixa qualidade detectada com uma reprodução estimada em 720p, não com tráfego medido. Escutas anteriores sem dados de qualidade são excluídas.",
+    "description": "Disclosure explaining how data statistics are estimated"
+  },
+  "estDataUsage": {
+    "message": "Uso estimado de dados",
+    "description": "Table header for estimated data usage"
+  },
+  "quality": {
+    "message": "Qualidade",
+    "description": "Table column header: quality"
+  },
+  "usage": {
+    "message": "Uso",
+    "description": "Table column header: usage"
+  },
+  "saved": {
+    "message": "Economia",
+    "description": "Table column header: saved"
+  },
+  "audioMode": {
+    "message": "Modo áudio",
+    "description": "Quality row label for audio mode (144p)"
+  },
+  "developedBy": {
+    "message": "TuneAudio",
+    "description": "Footer developer credit"
+  },
+  "onlyYoutube": {
+    "message": "Funciona apenas em vídeos do YouTube",
+    "description": "Message shown when not on YouTube"
+  },
+  "applied": {
+    "message": "Aplicado!",
+    "description": "Confirmation message after applying image"
+  },
+  "timeH": {
+    "message": "h",
+    "description": "Time unit: hours"
+  },
+  "timeM": {
+    "message": "min",
+    "description": "Time unit: minutes"
+  },
+  "timeS": {
+    "message": "s",
+    "description": "Time unit: seconds"
+  },
+  "unitGB": {
+    "message": " GB",
+    "description": "Data unit: gigabytes"
+  },
+  "unitMB": {
+    "message": " MB",
+    "description": "Data unit: megabytes"
+  },
+  "activeTitle": {
+    "message": "Modo áudio ativo",
+    "description": "Overlay title when audio mode is active"
+  },
+  "activeDesc": {
+    "message": "Economizando seus dados",
+    "description": "Overlay description when audio mode is active"
+  },
+  "playbackSpeed": {
+    "message": "Velocidade de reprodução",
+    "description": "Label for playback speed control"
+  },
+  "restoreQualityLabel": {
+    "message": "Qualidade ao desativar:",
+    "description": "Label for default restore quality option"
+  },
+  "qualityAuto": {
+    "message": "Automática",
+    "description": "Dropdown option for automatic/adaptive quality"
+  },
+  "savedVsDynamic": {
+    "message": "Economia vs $1",
+    "description": "Dynamic label for data saved statistic vs user restore quality choice"
+  },
+  "speedNormal": {
+    "message": "Normal",
+    "description": "Label for normal speed (1x)"
+  },
+  "noVideo": {
+    "message": "Nenhum vídeo em reprodução",
+    "description": "Message shown when no video is currently active"
+  },
+  "reviewPromptTitle": {
+    "message": "Está gostando do TuneAudio?",
+    "description": "Review prompt heading"
+  },
+  "reviewPromptBody": {
+    "message": "Uma avaliação rápida ajuda outras pessoas a encontrá-lo.",
+    "description": "Review prompt body text"
+  },
+  "reviewPromptRate": {
+    "message": "Avaliar",
+    "description": "Review prompt confirm button"
+  },
+  "reviewPromptLater": {
+    "message": "Agora não",
+    "description": "Review prompt dismiss button"
+  },
+  "language": {
+    "message": "Idioma",
+    "description": "Tooltip for the language selector"
+  },
+  "support": {
+    "message": "Apoiar",
+    "description": "Tooltip for the support/donate button"
+  },
+  "settings": {
+    "message": "Configurações",
+    "description": "Tooltip for the settings button"
+  },
+  "themeDefault": {
+    "message": "Padrão",
+    "description": "Tooltip for the default theme swatch"
+  },
+  "themeSunset": {
+    "message": "Pôr do sol",
+    "description": "Tooltip for the sunset theme swatch"
+  },
+  "themeOcean": {
+    "message": "Oceano",
+    "description": "Tooltip for the ocean theme swatch"
+  },
+  "themeMidnight": {
+    "message": "Meia-noite",
+    "description": "Tooltip for the midnight theme swatch"
+  },
+  "themeFire": {
+    "message": "Fogo",
+    "description": "Tooltip for the fire theme swatch"
+  },
+  "themeMinimalDark": {
+    "message": "Escuro minimalista",
+    "description": "Tooltip for the minimal dark theme swatch"
+  },
+  "restoreQualityTooltip": {
+    "message": "Qualidade de restauração padrão",
+    "description": "Tooltip for the restore quality dropdown"
+  },
+  "rewind10": {
+    "message": "Voltar 10 s",
+    "description": "Tooltip for the rewind 10 seconds button"
+  },
+  "playPause": {
+    "message": "Reproduzir/Pausar",
+    "description": "Tooltip for the play/pause button"
+  },
+  "forward10": {
+    "message": "Avançar 10 s",
+    "description": "Tooltip for the forward 10 seconds button"
+  },
+  "volume": {
+    "message": "Volume",
+    "description": "Tooltip for the volume dropdown"
+  },
+  "viewStats": {
+    "message": "Ver estatísticas",
+    "description": "Button label to open dedicated statistics page"
+  },
+  "statsTitle": {
+    "message": "Estatísticas de uso",
+    "description": "Title of the dedicated statistics page"
+  },
+  "backToPopup": {
+    "message": "Fechar",
+    "description": "Button to close stats page or return"
+  },
+  "proListeningTitle": {
+    "message": "Ferramentas de audição"
+  },
+  "proAudioTitle": {
+    "message": "Perfil de áudio"
+  },
+  "proAudioEnable": {
+    "message": "Melhoria de áudio"
+  },
+  "proAudioEnableHint": {
+    "message": "Ajuste o som do player do YouTube selecionado."
+  },
+  "proAudioPreset": {
+    "message": "Predefinição de som"
+  },
+  "proAudioPresetNeutral": {
+    "message": "Neutro"
+  },
+  "proAudioPresetSpeech": {
+    "message": "Voz"
+  },
+  "proAudioPresetCustom": {
+    "message": "Personalizado"
+  },
+  "proAudioEqualizer": {
+    "message": "Equalizador de 10 bandas"
+  },
+  "proAudioEqualizerHint": {
+    "message": "Ajuste cada frequência de −12 a +12 dB."
+  },
+  "proAudioBass": {
+    "message": "Reforço de graves"
+  },
+  "proAudioBoost": {
+    "message": "Volume extra"
+  },
+  "proAudioBoostWarning": {
+    "message": "O reforço alto pode causar distorção. Comece baixo."
+  },
+  "proAudioMono": {
+    "message": "Mono"
+  },
+  "proAudioMonoHint": {
+    "message": "Combine os canais esquerdo e direito"
+  },
+  "proAudioNormalize": {
+    "message": "Nivelamento de voz"
+  },
+  "proAudioNormalizeHint": {
+    "message": "Equilibre vozes baixas e altas"
+  },
+  "proAudioBypass": {
+    "message": "Ignorar efeitos"
+  },
+  "proAudioBypassHint": {
+    "message": "Ouça o áudio normal sem perder suas configurações"
+  },
+  "proAudioVisualizerHint": {
+    "message": "Usa o áudio real do player após você interagir com o vídeo."
+  },
+  "proAudioSave": {
+    "message": "Salvar perfil"
+  },
+  "proAudioReset": {
+    "message": "Redefinir perfil"
+  },
+  "proAudioSaved": {
+    "message": "Perfil salvo. Interaja uma vez com o vídeo para ativá-lo."
+  },
+  "proTimerTitle": {
+    "message": "Temporizador"
+  },
+  "proRulesTitle": {
+    "message": "Regras inteligentes"
+  },
+  "proAppearanceTitle": {
+    "message": "Visual de audição"
+  },
+  "proHistoryTitle": {
+    "message": "Histórico de audição"
+  },
+  "proQueueTitle": {
+    "message": "Fila de audição"
+  },
+  "proStatusAvailable": {
+    "message": "Disponível"
+  },
+  "proEmptyState": {
+    "message": "Ainda não há itens salvos."
+  },
+  "proErrorInvalidInput": {
+    "message": "Verifique os valores e tente novamente."
+  },
+  "proErrorStaleRevision": {
+    "message": "Isto mudou em outro lugar. Revise a versão salva mais recente."
+  },
+  "proErrorStaleTarget": {
+    "message": "O player selecionado mudou. Selecione-o novamente."
+  },
+  "proErrorSaveFailed": {
+    "message": "Não foi possível salvar. Seus dados anteriores não mudaram."
+  },
+  "proErrorContextGone": {
+    "message": "A extensão foi atualizada. Reabra este painel."
+  },
+  "proTimerTarget": {
+    "message": "Player"
+  },
+  "proTimerMode": {
+    "message": "Parar após"
+  },
+  "proTimerDuration": {
+    "message": "Duração"
+  },
+  "proTimerVideo": {
+    "message": "Vídeo finito atual"
+  },
+  "proTimerPlaylist": {
+    "message": "Playlist finita atual"
+  },
+  "proTimerMinutes": {
+    "message": "Minutos (1–1440)"
+  },
+  "proTimerFade": {
+    "message": "Reduzir nos últimos dez segundos"
+  },
+  "proTimerBoundaryHint": {
+    "message": "Os modos de limite exigem reprodução finita verificada."
+  },
+  "proTimerSet": {
+    "message": "Definir ou substituir"
+  },
+  "proTimerCancel": {
+    "message": "Cancelar temporizador"
+  },
+  "proTimerActive": {
+    "message": "Há um temporizador ativo para este player."
+  },
+  "proTimerInactive": {
+    "message": "Não há temporizador ativo para este player."
+  },
+  "proTimerSaved": {
+    "message": "Temporizador salvo."
+  },
+  "proTimerCancelled": {
+    "message": "Temporizador cancelado."
+  },
+  "proTimerRemaining": {
+    "message": "Para em {time}."
+  },
+  "proTimerAtVideoEnd": {
+    "message": "Para quando este vídeo terminar."
+  },
+  "proRetainedHeading": {
+    "message": "Dados salvos"
+  },
+  "proDeleteSaved": {
+    "message": "Excluir dados salvos"
+  },
+  "proDeleted": {
+    "message": "Excluído."
+  },
+  "proSaved": {
+    "message": "Salvo."
+  },
+  "proRulesIntro": {
+    "message": "As regras são aplicadas em ordem. Vence a primeira regra ativada que corresponder ao vídeo."
+  },
+  "proRulesCriterion": {
+    "message": "Corresponder por"
+  },
+  "proRulesKindChannel": {
+    "message": "Canal"
+  },
+  "proRulesKindPlaylist": {
+    "message": "Playlist"
+  },
+  "proRulesKindTitle": {
+    "message": "Palavras do título"
+  },
+  "proRulesValue": {
+    "message": "Valor"
+  },
+  "proRulesAction": {
+    "message": "Então"
+  },
+  "proRulesAudioOn": {
+    "message": "Ativar o modo áudio"
+  },
+  "proRulesAudioOff": {
+    "message": "Desativar o modo áudio"
+  },
+  "proRulesAdd": {
+    "message": "Adicionar regra"
+  },
+  "proRulesEnabledLabel": {
+    "message": "Ativada"
+  },
+  "proRulesMoveUp": {
+    "message": "Mover para cima"
+  },
+  "proRulesMoveDown": {
+    "message": "Mover para baixo"
+  },
+  "proRulesRemove": {
+    "message": "Excluir regra"
+  },
+  "proRulesEmpty": {
+    "message": "Nenhuma regra ainda."
+  },
+  "proRulesApplied": {
+    "message": "Aplicada ao vídeo atual"
+  },
+  "proRulesUseCurrent": {
+    "message": "Usar este vídeo"
+  },
+  "proRulesPlaceholderChannel": {
+    "message": "ID ou link do canal"
+  },
+  "proRulesPlaceholderPlaylist": {
+    "message": "ID ou link da playlist"
+  },
+  "proRulesPlaceholderTitle": {
+    "message": "Palavras a procurar, ex. podcast"
+  },
+  "proRulesDuplicate": {
+    "message": "Essa regra já existe."
+  },
+  "proRulesInvalidId": {
+    "message": "Use um ID de canal ou de playlist, um link youtube.com/channel/… ou um link de playlist."
+  },
+  "proRulesManualOverride": {
+    "message": "Você alterou este vídeo manualmente, então nenhuma regra é aplicada a ele."
+  },
+  "proSpeedTitle": {
+    "message": "Velocidade lembrada do canal"
+  },
+  "proSpeedChannel": {
+    "message": "Canal"
+  },
+  "proSpeedValue": {
+    "message": "Velocidade"
+  },
+  "proSpeedSave": {
+    "message": "Salvar velocidade do canal"
+  },
+  "proSpeedClear": {
+    "message": "Limpar velocidade salva"
+  },
+  "proSpeedFallback": {
+    "message": "Canais sem velocidade salva usam a sua velocidade normal."
+  },
+  "proSpeedNoChannel": {
+    "message": "Nenhum canal identificado para o player selecionado."
+  },
+  "proAppearanceTier": {
+    "message": "Tema"
+  },
+  "proAppearanceFree": {
+    "message": "Manter o tema gratuito"
+  },
+  "proAppearancePremium": {
+    "message": "Usar uma predefinição visual"
+  },
+  "proAppearancePreset": {
+    "message": "Predefinição visual"
+  },
+  "proAppearanceArtwork": {
+    "message": "Mostrar a imagem que já está na página"
+  },
+  "proAppearanceArtworkNote": {
+    "message": "Nada é baixado. Se a página ainda não tiver imagem, o fundo integrado é usado."
+  },
+  "proAppearanceBlur": {
+    "message": "Desfocar o fundo"
+  },
+  "proAppearanceGlass": {
+    "message": "Painel de vidro fosco"
+  },
+  "proAppearanceVisualization": {
+    "message": "Estilo de áudio ao vivo"
+  },
+  "proLiveAudioStyle": {
+    "message": "Estilo de áudio ao vivo"
+  },
+  "proLiveAudioStyleDesc": {
+    "message": "Estilos de sobreposição que reagem ao áudio"
+  },
+  "proLiveAudioStyleChoice": {
+    "message": "Estilo"
+  },
+  "proLiveAudioStyleSave": {
+    "message": "Salvar estilo ao vivo"
+  },
+  "proLiveAudioStyleSaved": {
+    "message": "Estilo de áudio ao vivo salvo. Clique uma vez na página do YouTube para iniciá-lo."
+  },
+  "proLiveAudioStyleReset": {
+    "message": "Redefinir estilo"
+  },
+  "proVisualizationNone": {
+    "message": "Nenhum"
+  },
+  "proVisualizationSpectrum": {
+    "message": "Espectro"
+  },
+  "proVisualizationWaveform": {
+    "message": "Forma de onda"
+  },
+  "proVisualizationRadial": {
+    "message": "Radial"
+  },
+  "proVisualizationMirror": {
+    "message": "Espectro espelhado"
+  },
+  "proVisualizationPulse": {
+    "message": "Anéis pulsantes"
+  },
+  "proVisualizationRibbon": {
+    "message": "Fita de áudio"
+  },
+  "proVisualizationAurora": {
+    "message": "Aurora"
+  },
+  "proVisualizationHalo": {
+    "message": "Halo"
+  },
+  "proAnalysisUnavailable": {
+    "message": "Os estilos de áudio ao vivo estão desligados nesta versão. As predefinições estáticas continuam funcionando."
+  },
+  "proAppearanceSave": {
+    "message": "Salvar aparência"
+  },
+  "proAppearanceReset": {
+    "message": "Redefinir aparência"
+  },
+  "proAppearanceKeepsChoice": {
+    "message": "Voltar ao tema padrão mantém a sua predefinição visual salva."
+  },
+  "proHistoryEnable": {
+    "message": "Gravar um histórico de audição detalhado neste dispositivo"
+  },
+  "proHistoryOptInNote": {
+    "message": "Desligado por padrão. Tudo permanece neste dispositivo e é guardado por 365 dias."
+  },
+  "proHistoryFrom": {
+    "message": "De"
+  },
+  "proHistoryTo": {
+    "message": "Até"
+  },
+  "proHistoryRange": {
+    "message": "Intervalo de datas"
+  },
+  "proHistoryRange7": {
+    "message": "7 dias"
+  },
+  "proHistoryRange30": {
+    "message": "30 dias"
+  },
+  "proHistoryRange90": {
+    "message": "90 dias"
+  },
+  "proHistoryRange365": {
+    "message": "1 ano"
+  },
+  "proHistoryActiveDays": {
+    "message": "Dias ativos"
+  },
+  "proHistoryEmptyOff": {
+    "message": "Ative a gravação acima para começar a criar seu histórico de audição."
+  },
+  "proHistoryByDay": {
+    "message": "Por dia"
+  },
+  "proHistoryByChannel": {
+    "message": "Por canal"
+  },
+  "proHistoryListened": {
+    "message": "Ouvido"
+  },
+  "proHistorySaved": {
+    "message": "Dados economizados estimados"
+  },
+  "proHistoryEstimateNote": {
+    "message": "Os valores de economia são estimativas, não tráfego de rede medido."
+  },
+  "proHistoryUnknownChannel": {
+    "message": "Canal desconhecido"
+  },
+  "proHistoryLegacyBasis": {
+    "message": "As datas marcadas UTC vêm dos totais anteriores e usam dias UTC."
+  },
+  "proHistoryEmptyRange": {
+    "message": "Nenhuma audição registrada neste intervalo."
+  },
+  "proHistoryGaps": {
+    "message": "Alguns dias deste intervalo não têm registro."
+  },
+  "proHistoryExport": {
+    "message": "Exportar CSV"
+  },
+  "proHistoryClear": {
+    "message": "Excluir o histórico de audição detalhado"
+  },
+  "proHistoryClearNote": {
+    "message": "Isto exclui apenas o histórico detalhado. Os seus totais atuais permanecem."
+  },
+  "proGoalTitle": {
+    "message": "Meta de economia"
+  },
+  "proGoalTarget": {
+    "message": "Meta em MB"
+  },
+  "proGoalSave": {
+    "message": "Salvar meta"
+  },
+  "proGoalDelete": {
+    "message": "Excluir meta"
+  },
+  "proGoalReached": {
+    "message": "Meta alcançada"
+  },
+  "proGoalProgress": {
+    "message": "Progresso"
+  },
+  "proGoalIncomplete": {
+    "message": "Parte do intervalo desta meta não tem histórico registrado."
+  },
+  "proHistoryExported": {
+    "message": "Exportação pronta."
+  },
+  "proQueueAddCurrent": {
+    "message": "Adicionar o vídeo atual"
+  },
+  "proQueueLink": {
+    "message": "Link do vídeo"
+  },
+  "proQueueAddLink": {
+    "message": "Adicionar link"
+  },
+  "proQueueBadLink": {
+    "message": "Esse não é um link de um único vídeo do YouTube. Nada foi adicionado."
+  },
+  "proQueueEmpty": {
+    "message": "A fila está vazia."
+  },
+  "proQueueResume": {
+    "message": "Reproduzir a fila"
+  },
+  "proQueueSkip": {
+    "message": "Pular para o próximo"
+  },
+  "proQueuePause": {
+    "message": "Pausar a fila"
+  },
+  "proQueueClear": {
+    "message": "Limpar a fila de audição"
+  },
+  "proQueueRemove": {
+    "message": "Remover da fila"
+  },
+  "proQueueCurrent": {
+    "message": "Reproduzindo agora"
+  },
+  "proQueueNext": {
+    "message": "A seguir"
+  },
+  "proQueuePausedEnded": {
+    "message": "A fila parou após o último item."
+  },
+  "proQueuePausedUnavailable": {
+    "message": "Não foi possível abrir esse vídeo. Pule-o ou remova-o."
+  },
+  "proQueuePausedManual": {
+    "message": "Você navegou para outro lugar, então a fila está pausada na posição salva."
+  },
+  "proQueueNeedsResume": {
+    "message": "Uma fila salva nunca começa sozinha. Toque em Reproduzir a fila quando quiser."
+  },
+  "proQueueNoVideo": {
+    "message": "Nenhum vídeo identificado para o player selecionado."
+  },
+  "proHistoryDate": {
+    "message": "Data"
+  },
+  "proHubSubtitle": {
+    "message": "Explore todos os recursos e melhore sua experiência de áudio"
+  },
+  "proAudioDesc": {
+    "message": "Perfis de áudio personalizados"
+  },
+  "proTimerDesc": {
+    "message": "Temporizador de suspensão"
+  },
+  "proRulesDesc": {
+    "message": "Regras inteligentes"
+  },
+  "proAppearanceDesc": {
+    "message": "Modo de reprodução confortável"
+  },
+  "proQueueDesc": {
+    "message": "Fila de reprodução"
+  },
+  "proHistoryDesc": {
+    "message": "Histórico de reprodução"
+  },
+  "getProAction": {
+    "message": "Explorar ferramentas TuneAudio"
+  },
+  "proHubSupport": {
+    "message": "Todas as ferramentas de audição são integradas e gratuitas para sempre"
+  },
+  "proBannerTitle": {
+    "message": "Ferramentas TuneAudio"
+  },
+  "proBannerBadge": {
+    "message": "7 recursos integrados"
+  },
+  "proBannerExplore": {
+    "message": "Explorar"
+  },
+  "proBookmarksSearch": {
+    "message": "Pesquisar marcadores"
+  },
+  "proBookmarksOpen": {
+    "message": "Abrir"
+  },
+  "proBookmarksSaveEdit": {
+    "message": "Salvar nota"
+  },
+  "proBookmarksDelete": {
+    "message": "Excluir"
+  },
+  "proBookmarksClear": {
+    "message": "Limpar todos os marcadores"
+  },
+  "proBookmarksExportCsv": {
+    "message": "Exportar CSV"
+  },
+  "proBookmarksExportMarkdown": {
+    "message": "Exportar Markdown"
+  },
+  "proBookmarksUpdated": {
+    "message": "Nota atualizada."
+  },
+  "proBookmarksDeleted": {
+    "message": "Marcador excluído."
+  },
+  "proBookmarksExported": {
+    "message": "Exportação pronta."
+  },
+  "proBookmarksNoTarget": {
+    "message": "Abra primeiro um vídeo finito e compatível do YouTube."
+  },
+  "proBookmarksChannel": {
+    "message": "Canal"
+  },
+  "proBookmarksMarkdownTitle": {
+    "message": "Marcadores do TuneAudio"
+  },
+  "proBookmarkPageJump": {
+    "message": "Ir para este momento"
+  },
+  "proBookmarkPageNoNote": {
+    "message": "Sem nota"
+  },
+  "proBookmarkPageEdit": {
+    "message": "Editar nota"
+  },
+  "proBookmarkPageConfirmDelete": {
+    "message": "Excluir?"
+  },
+  "proBookmarkPageCancel": {
+    "message": "Cancelar"
+  },
+  "proBookmarkPageHint": {
+    "message": "Enter para salvar · Shift+Enter para nova linha"
+  },
+  "proBookmarksTitle": {
+    "message": "Marcadores e notas"
+  },
+  "proBookmarksDesc": {
+    "message": "Salve momentos pela linha do tempo do vídeo"
+  },
+  "proBookmarksSearchPlaceholder": {
+    "message": "Pesquise títulos, canais ou notas"
+  },
+  "proBookmarksEmpty": {
+    "message": "Nenhum marcador corresponde à sua pesquisa."
+  },
+  "proBookmarksSaved": {
+    "message": "Marcador salvo."
+  },
+  "proBookmarksShortcutHint": {
+    "message": "Marque o momento atual enquanto assiste:"
+  },
+  "proBookmarkPageAdd": {
+    "message": "Marcador ou nota"
+  },
+  "addNoteCommand": {
+    "message": "Marcar o momento atual"
+  },
+  "proBookmarksHowTo": {
+    "message": "Como funciona"
+  },
+  "proBookmarksStepHover": {
+    "message": "Em qualquer vídeo do YouTube, passe o cursor sobre a barra de progresso e escolha “Marcador ou nota”."
+  },
+  "proBookmarksStepNote": {
+    "message": "Adicione uma nota se quiser e pressione Enter. Uma marca aparece na linha do tempo."
+  },
+  "proBookmarksStepMarker": {
+    "message": "Depois, passe o cursor sobre uma marca para voltar a ela, editar a nota ou excluí-la."
+  },
+  "proBookmarksShortcutTitle": {
+    "message": "Atalho de teclado"
+  },
+  "proBookmarksShortcutUnset": {
+    "message": "Nenhum atalho foi definido ainda. Defina um para marcar o momento atual sem usar o mouse."
+  },
+  "proBookmarksShortcutChange": {
+    "message": "Alterar"
+  },
+  "proBookmarksWithoutAudioMode": {
+    "message": "Manter disponível com o Modo áudio desligado"
+  },
+  "proBookmarksWithoutAudioModeHint": {
+    "message": "Mostra os marcadores da linha do tempo e o atalho em todos os vídeos, não só no Modo áudio."
+  },
+  "proBookmarksByVideo": {
+    "message": "Seus vídeos"
+  },
+  "proBookmarksNone": {
+    "message": "Ainda não há marcadores. Passe o cursor sobre a linha do tempo de um vídeo para adicionar o primeiro."
+  },
+  "proBookmarksCount": {
+    "message": "{count} marcadores"
+  },
+  "proBookmarksCountOne": {
+    "message": "1 marcador"
+  },
+  "proBookmarksVideoCount": {
+    "message": "{count} vídeos"
+  },
+  "proBookmarksVideoCountOne": {
+    "message": "1 vídeo"
+  },
+  "proBookmarksManageVideo": {
+    "message": "Gerenciar as notas deste vídeo"
+  },
+  "proBookmarksOpenManager": {
+    "message": "Abrir gerenciador de notas"
+  },
+  "proBookmarkPageNewTitle": {
+    "message": "Marcador"
+  },
+  "proBookmarkPageNotePlaceholder": {
+    "message": "Adicione uma nota (opcional)"
+  },
+  "proBookmarkPageSave": {
+    "message": "Salvar marcador"
+  },
+  "proNotesDocTitle": {
+    "message": "Marcadores e notas · TuneAudio"
+  },
+  "proNotesSubtitle": {
+    "message": "Cada momento que você salvou, organizado por vídeo."
+  },
+  "proNotesExportAll": {
+    "message": "Exportar tudo"
+  },
+  "proNotesSummary": {
+    "message": "Resumo"
+  },
+  "proNotesStatVideos": {
+    "message": "Vídeos"
+  },
+  "proNotesStatBookmarks": {
+    "message": "Marcadores"
+  },
+  "proNotesStatNoted": {
+    "message": "Com notas"
+  },
+  "proNotesShortcutNone": {
+    "message": "Não definido"
+  },
+  "proNotesSort": {
+    "message": "Ordenar vídeos"
+  },
+  "proNotesSortRecent": {
+    "message": "Atualizados recentemente"
+  },
+  "proNotesSortCount": {
+    "message": "Mais marcadores"
+  },
+  "proNotesSortTitle": {
+    "message": "Título (A–Z)"
+  },
+  "proNotesEmptyTitle": {
+    "message": "Ainda não há marcadores"
+  },
+  "proNotesEmptyBody": {
+    "message": "Os marcadores são adicionados direto no player do YouTube, então sempre caem no momento exato."
+  },
+  "proNotesPrivacy": {
+    "message": "Marcadores e notas ficam salvos apenas neste navegador."
+  },
+  "proNotesSelectVideo": {
+    "message": "Selecione um vídeo para ver seus marcadores."
+  },
+  "proNotesBack": {
+    "message": "Voltar aos vídeos"
+  },
+  "proNotesFirstSaved": {
+    "message": "Salvo pela primeira vez"
+  },
+  "proNotesOpenVideo": {
+    "message": "Abrir no YouTube"
+  },
+  "proNotesExport": {
+    "message": "Exportar"
+  },
+  "proNotesConfirm": {
+    "message": "Clique de novo para confirmar"
+  },
+  "proNotesDeleteVideo": {
+    "message": "Excluir os marcadores deste vídeo"
+  },
+  "proNotesFiltered": {
+    "message": "Mostrando {shown} de {total} marcadores"
+  },
+  "proNotesClearSearch": {
+    "message": "Limpar pesquisa"
+  },
+  "proNotesEditHint": {
+    "message": "Ctrl/⌘ + Enter para salvar · Esc para cancelar"
+  },
+  "proNotesSaved": {
+    "message": "Salvo"
+  },
+  "proNotesEdited": {
+    "message": "Editado"
+  },
+  "proNotesAddNote": {
+    "message": "Adicionar uma nota"
+  },
+  "proNotesCopyLink": {
+    "message": "Copiar link"
+  },
+  "proNotesCopied": {
+    "message": "Link copiado."
+  },
+  "proNotesVideoDeleted": {
+    "message": "Marcadores do vídeo excluídos."
+  },
+  "proQueueEmptyHint": {
+    "message": "Adicione o vídeo que você está assistindo ou cole um link."
+  },
+  "proQueueLinkedVideo": {
+    "message": "Vídeo por link"
+  },
+  "proQueueStateReady": {
+    "message": "Pronta para tocar"
+  },
+  "proQueueStatePaused": {
+    "message": "Pausada"
+  },
+  "proQueueStateFinished": {
+    "message": "Concluída"
+  },
+  "proQueuePosition": {
+    "message": "{index} de {count}"
+  },
+  "proQueueResumeAction": {
+    "message": "Retomar"
+  },
+  "proQueuePlaysIn": {
+    "message": "Toca em"
+  },
+  "proQueueNoPlayer": {
+    "message": "Abra um vídeo do YouTube em uma aba para tocar a fila lá."
+  },
+  "proQueueCount": {
+    "message": "{count} vídeos"
+  },
+  "proQueueCountOne": {
+    "message": "1 vídeo"
+  },
+  "proQueueAddTitle": {
+    "message": "Adicionar à fila"
+  },
+  "proQueueLinkPlaceholder": {
+    "message": "Cole um link do YouTube ou o ID do vídeo"
+  },
+  "proQueueAdded": {
+    "message": "Adicionado à fila."
+  },
+  "proQueueRemoved": {
+    "message": "Removido da fila."
+  },
+  "proQueueItemsTitle": {
+    "message": "Na fila"
+  },
+  "proQueueAlreadyIn": {
+    "message": "Já está na fila"
+  },
+  "proQueueDuplicate": {
+    "message": "Esse vídeo já está na fila."
+  },
+  "proQueueLookingUp": {
+    "message": "Procurando o vídeo…"
+  },
+  "qualityLow": {
+    "message": "Qualidade de vídeo baixa detectada"
+  },
+  "qualityHigh": {
+    "message": "Vídeo oculto; qualidade acima de 144p"
+  },
+  "qualityUnknown": {
+    "message": "Vídeo oculto; qualidade não confirmada"
+  },
+  "statsCoverageNote": {
+    "message": "Os totais começam com o histórico mantido; dias removidos não podem ser recuperados. Os gráficos cobrem 90 dias."
+  },
+  "playerNone": {
+    "message": "Abra um vídeo do YouTube para começar."
+  },
+  "playerConnecting": {
+    "message": "Conectando ao player do YouTube…"
+  },
+  "playerUnavailable": {
+    "message": "Player indisponível. Abra o vídeo e tente novamente."
+  },
+  "openYoutube": {
+    "message": "Abrir YouTube"
+  },
+  "retryPlayer": {
+    "message": "Tentar novamente"
+  },
+  "embedSupportHint": {
+    "message": "Players incorporados seguem sua configuração salva do Modo Áudio. Os controles funcionam nas abas do YouTube e YouTube Music."
+  },
+  "playerTarget": {
+    "message": "Player"
+  },
+  "imageInvalid": {
+    "message": "Insira um link HTTPS válido sem usuário ou senha."
+  },
+  "setShortcut": {
+    "message": "Definir atalho",
+    "description": "Label shown when no keyboard shortcut is assigned"
+  },
+  "playerMenuOptions": {
+    "message": "Opções do player"
+  },
+  "playerMenuSleepTimer": {
+    "message": "Temporizador"
+  },
+  "playerMenuAddBookmark": {
+    "message": "Adicionar marcador"
+  },
+  "playerMenuRepeatMode": {
+    "message": "Modo de repetição"
+  },
+  "playerMenuAudioInfo": {
+    "message": "Informações de áudio"
+  },
+  "playerMenuRepeatOff": {
+    "message": "Desativado"
+  },
+  "playerMenuRepeatOne": {
+    "message": "Um"
+  },
+  "playerMenuRepeatOneActive": {
+    "message": "Repetir um ativado"
+  },
+  "playerMenuRepeatOffActive": {
+    "message": "Repetição desativada"
+  },
+  "playerMenuTimerRemaining": {
+    "message": "Restante"
+  },
+  "playerMenuTimerCancel": {
+    "message": "Cancelar"
+  },
+  "playerMenuMinutesShort": {
+    "message": "min"
+  },
+  "playerMenuCustomMinutes": {
+    "message": "Personalizado (min)"
+  },
+  "playerMenuTimerSet": {
+    "message": "Definir"
+  },
+  "playerMenuTimerStarted": {
+    "message": "Temporizador definido para $1 min"
+  },
+  "playerMenuTimerInvalid": {
+    "message": "Digite entre 1 e 720 minutos"
+  },
+  "playerMenuBookmarkSaved": {
+    "message": "Marcador salvo em $1"
+  },
+  "playerMenuBookmarkDuplicate": {
+    "message": "Já marcado em $1"
+  },
+  "playerMenuBookmarkNoVideo": {
+    "message": "Nenhum vídeo ativo"
+  },
+  "playerMenuInfoTitle": {
+    "message": "Título"
+  },
+  "playerMenuInfoChannel": {
+    "message": "Canal"
+  },
+  "playerMenuInfoPosition": {
+    "message": "Posição"
+  },
+  "playerMenuInfoSpeed": {
+    "message": "Velocidade"
+  },
+  "playerMenuInfoVolume": {
+    "message": "Volume"
+  },
+  "playerMenuInfoPlatform": {
+    "message": "Plataforma"
+  },
+  "playerMenuInfoStatus": {
+    "message": "Status"
+  },
+  "playerMenuInfoVideoId": {
+    "message": "ID do vídeo"
+  },
+  "playerMenuStatusPlaying": {
+    "message": "Reproduzindo"
+  },
+  "playerMenuStatusPaused": {
+    "message": "Pausado"
+  },
+  "playerMenuMuted": {
+    "message": "Sem som"
+  },
+  "playerMenuCopyId": {
+    "message": "Copiar ID"
+  },
+  "playerMenuCopyUrl": {
+    "message": "Copiar URL"
+  },
+  "playerMenuCopied": {
+    "message": "Copiado"
+  },
+  "mpActivePlayers": {
+    "message": "Players ativos"
+  },
+  "mpRefreshPlayers": {
+    "message": "Atualizar players"
+  },
+  "mpNoActivePlayers": {
+    "message": "Nenhum player do YouTube ou YouTube Music ativo"
+  },
+  "mpOpenTab": {
+    "message": "Abrir guia"
+  },
+  "mpToggleCollapse": {
+    "message": "Alternar visualização compacta"
+  },
+  "mpStatusBuffering": {
+    "message": "Carregando"
+  },
+  "mpStatusUnavailable": {
+    "message": "Indisponível"
+  },
+  "mpPrevious": {
+    "message": "Anterior"
+  },
+  "mpNext": {
+    "message": "Próximo"
+  },
+  "mpUnsupportedControl": {
+    "message": "Indisponível neste player"
+  },
+  "smPlayerSessions": {
+    "message": "Sessões de reprodução"
+  },
+  "smEnabled": {
+    "message": "Ativado"
+  },
+  "smDisabled": {
+    "message": "Desativado"
+  },
+  "smTabLabel": {
+    "message": "Aba"
+  },
+  "smGlobalOffBadge": {
+    "message": "Global OFF"
+  },
+  "smToggleSession": {
+    "message": "Alternar TuneAudio para esta sessão"
+  },
+  "smSessionDisabledNotice": {
+    "message": "TuneAudio está desativado para esta sessão."
+  },
+  "smGlobalDisabledNotice": {
+    "message": "TuneAudio está desativado globalmente."
+  },
+  "smEnableSession": {
+    "message": "Ativar"
+  },
+  "smEnableGlobal": {
+    "message": "Ativar TuneAudio"
+  },
+  "smQualityControl": {
+    "message": "Qualidade"
+  },
+  "smQualityOriginal": {
+    "message": "Original"
+  },
+  "fmTitle": {
+    "message": "Menu Flutuante TuneAudio"
+  },
+  "fmOpenMenu": {
+    "message": "Abrir Menu Flutuante TuneAudio"
+  },
+  "fmRestoreMenu": {
+    "message": "Mostrar Menu Flutuante TuneAudio"
+  },
+  "fmCollapse": {
+    "message": "Recolher"
+  },
+  "fmHideOnTab": {
+    "message": "Ocultar nesta aba"
+  },
+  "fmCurrentSession": {
+    "message": "Sessão atual"
+  },
+  "fmThisTab": {
+    "message": "Esta aba"
+  },
+  "fmGlobalScope": {
+    "message": "Global"
+  },
+  "fmGlobalOn": {
+    "message": "Global ON"
+  },
+  "fmSessionActivation": {
+    "message": "TuneAudio nesta aba"
+  },
+  "fmProgress": {
+    "message": "Progresso da reprodução"
+  },
+  "fmAudioSettings": {
+    "message": "Configurações do perfil de áudio"
+  },
+  "fmOpenPopupHint": {
+    "message": "Abra o ícone TuneAudio na barra para configurações completas"
+  },
+  "fmStatusLoading": {
+    "message": "Carregando"
+  },
+  "fmStatusActive": {
+    "message": "Processamento de áudio ativo"
+  },
+  "fmStatusPendingGesture": {
+    "message": "Interaja com a página para ativar o áudio"
+  },
+  "fmStatusConnecting": {
+    "message": "Conectando processador de áudio…"
+  },
+  "fmStatusSuspended": {
+    "message": "Áudio suspenso — interaja com a página"
+  },
+  "fmStatusUnsupported": {
+    "message": "Processamento de áudio indisponível"
+  },
+  "fmStatusCrossOrigin": {
+    "message": "Áudio original preservado (origem cruzada)"
+  },
+  "fmStatusError": {
+    "message": "Erro no processador — áudio original preservado"
+  },
+  "fmStatusDisabled": {
+    "message": "Perfil de áudio desativado"
+  }
+}

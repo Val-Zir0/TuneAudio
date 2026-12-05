@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<!--
+  TuneAudio Project Ownership Notice
+  Copyright (c) Fares Hamed.
+  Project: TuneAudio (https://github.com/Val-Zir0/TuneAudio)
+
+  AI EDITING POLICY:
+  Do not modify, rewrite, refactor, rename, remove, or replace this file unless
+  the user explicitly requests a change to this exact file or a clearly defined
+  task requires it. Preserve existing behavior, interfaces, dependencies, and
+  compatibility. Do not remove this notice. All modifications must respect the
+  TuneAudio License and third-party notices.
+-->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="no-referrer">
+    <title>TuneAudio</title>
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+    <div id="ta-app-stage" class="ta-app-stage">
+    <div class="container">
+        <div class="top-nav">
+            <div class="lang-select-wrapper">
+                <svg class="globe-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+                <select id="lang-select" class="lang-select" title="Language" data-i18n-title="language">
+                    <option value="en">English</option>
+                    <option value="ar">العربية</option>
+                    <option value="es">Español</option>
+                    <option value="pt">Português</option>
+                    <option value="fr">Français</option>
+                    <option value="hi">हिन्दी</option>
+                    <option value="id">Bahasa Indonesia</option>
+                </select>
+                <svg class="select-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+            </div>
+            <div class="top-right-actions">
+                <button id="settings-btn" class="icon-btn" title="Settings" data-i18n-title="settings">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="3"></circle>
+                        <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+                    </svg>
+                </button>
+                <button id="theme-toggle-btn" class="icon-btn theme-toggle-btn" title="Appearance" data-i18n-title="appearance">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div class="header">
+            <div class="header-info">
+                <div class="brand-lockup">
+                    <img src="assets/icons/icon-symbol.svg" alt="" class="brand-mark" width="28" height="28">
+                    <h1><span class="title-bold">Tune</span><span class="title-accent">Audio</span></h1>
+                </div>
+                <p class="subtitle" data-i18n="appDesc">Save bandwidth, keep the audio</p>
+            </div>
+            <label class="toggle-switch">
+                <input type="checkbox" id="audioToggle" role="switch" aria-label="Audio Mode" data-i18n-aria-label="audioMode" disabled>
+                <span class="slider"></span>
+            </label>
+        </div>
+
+        <section id="ta-session-manager" class="ta-sm-panel" aria-label="Player Sessions" hidden>
+            <div class="ta-sm-header">
+                <span id="ta-sm-count" class="ta-sm-count">Player Sessions — 0</span>
+                <span id="ta-sm-global-badge" class="ta-sm-global-badge" hidden>Global OFF</span>
+            </div>
+            <div id="ta-sm-list" class="ta-sm-list" role="listbox" aria-label="Player Sessions"></div>
+        </section>
+
+        <section id="ta-multi-player-dashboard" class="ta-mp-dashboard" aria-label="Active Players" hidden>
+            <div class="ta-mp-header">
+                <span id="ta-active-players-count" class="ta-mp-count">Active Players — 0</span>
+                <button id="ta-mp-refresh-btn" type="button" class="ta-mp-refresh-btn" title="Refresh players" data-i18n-title="mpRefreshPlayers" aria-label="Refresh players" data-i18n-aria-label="mpRefreshPlayers">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 12a9 9 0 1 1-2.64-6.36L21 8"></path>
+                        <path d="M21 3v5h-5"></path>
+                    </svg>
+                </button>
+            </div>
+            <div id="ta-session-list" class="ta-mp-list"></div>
+            <p id="ta-mp-empty" class="ta-mp-empty" data-i18n="mpNoActivePlayers" hidden>No active YouTube or YouTube Music players</p>
+        </section>
+
+        <div id="player-target-row" class="setting-group" hidden>
+            <label for="player-target" data-i18n="playerTarget">Player</label>
+            <select id="player-target"></select>
+        </div>
+        <div id="player-connection" class="player-connection">
+            <p id="player-connection-message" role="status" data-i18n="playerConnecting">Connecting to the YouTube player…</p>
+            <button id="player-connection-action" type="button" hidden></button>
+            <p class="hint" data-i18n="embedSupportHint">Embedded players follow your saved Audio Mode setting. Popup controls work on YouTube and YouTube Music tabs.</p>
+        </div>
+
+        <div class="content">
+            <div class="restore-quality-card" id="restore-quality-card">
+                <div class="restore-quality-left">
+                    <span class="hd-badge">HD</span>
+                    <label data-i18n="restoreQualityLabel">Restore Quality when turned off:</label>
+                    <span class="info-icon" title="Playback resolution when Audio Mode is inactive" aria-hidden="true">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="12" y1="16" x2="12" y2="12"></line>
+                            <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                        </svg>
+                    </span>
+                </div>
+                <div class="select-wrapper">
+                    <select id="restore-quality-select" title="Default Restore Quality" data-i18n-title="restoreQualityTooltip">
+                        <option value="auto" data-i18n="qualityAuto">Auto</option>
+                        <option value="tiny">144p</option>
+                        <option value="small">240p</option>
+                        <option value="medium">360p</option>
+                        <option value="large">480p</option>
+                        <option value="hd720" selected>720p</option>
+                        <option value="hd1080">1080p</option>
+                        <option value="hd1440">1440p</option>
+                        <option value="highres">2160p (4K)</option>
+                    </select>
+                    <svg class="select-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                </div>
+            </div>
+
+            <div class="music-player-container hidden" id="musicPlayer">
+                <div id="ta-session-disabled-banner" class="ta-sm-disabled-banner" hidden role="status" aria-live="polite">
+                    <span id="ta-session-disabled-text" class="ta-sm-disabled-text"></span>
+                    <button id="ta-session-enable-btn" type="button" class="ta-sm-enable-btn"></button>
+                </div>
+                <div class="player-top-row">
+                    <div class="am-album-art">
+                        <img src="" alt="" referrerpolicy="no-referrer" id="am-thumbnail-img" class="hidden">
+                        <div class="placeholder-art" id="am-placeholder-art">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z" fill="currentColor" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="player-col-main">
+                        <div class="track-info">
+                            <div class="title-scroll-wrapper">
+                                <h2 id="am-video-title" data-i18n="noVideo">No Video Playing</h2>
+                            </div>
+                            <p id="am-channel-name">YouTube</p>
+                        </div>
+                    </div>
+                    <button id="player-options-btn" type="button" class="track-options-btn" title="Options" data-i18n-title="playerMenuOptions" aria-label="Player options" data-i18n-aria-label="playerMenuOptions" aria-haspopup="menu" aria-expanded="false" aria-controls="ta-player-menu">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="5" r="1.5"></circle>
+                            <circle cx="12" cy="12" r="1.5"></circle>
+                            <circle cx="12" cy="19" r="1.5"></circle>
+                        </svg>
+                    </button>
+                </div>
+                <div id="ta-player-menu" class="ta-player-menu" role="menu" aria-label="Player options" hidden></div>
+
+                <div class="timeline-container" dir="ltr">
+                    <span id="am-current-time">0:00</span>
+                    <div class="progress-bar-wrapper">
+                        <input type="range" class="am-progress-bar" id="am-progress-bar" min="0" max="100" value="0" step="0.1" disabled>
+                        <div class="progress-fill" id="am-progress-fill" style="width: 0%"></div>
+                    </div>
+                    <span id="am-total-time">0:00</span>
+                </div>
+
+                <div class="player-col-controls">
+                    <div class="control-group-main">
+                        <button id="am-jump-back" class="control-btn small" title="Rewind 10s" data-i18n-title="rewind10">
+                            <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor">
+                                <path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/>
+                            </svg>
+                        </button>
+
+                        <button id="am-play-pause-btn" class="control-btn" title="Play/Pause" data-i18n-title="playPause" disabled>
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                                <path d="M8.5 5.25C7.83 4.84 7 5.32 7 6.1v11.8c0 .78.83 1.26 1.5.85l10.2-5.9c.67-.39.67-1.31 0-1.7L8.5 5.25z"/>
+                            </svg>
+                        </button>
+
+                        <button id="am-jump-forward" class="control-btn small" title="Forward 10s" data-i18n-title="forward10">
+                            <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor">
+                                <path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div class="speed-dropdown-wrapper">
+                        <div class="select-inline-wrapper">
+                            <select id="speed-select" title="Playback Speed" data-i18n-title="playbackSpeed">
+                                <option value="0.25">0.25x</option>
+                                <option value="0.5">0.5x</option>
+                                <option value="0.75">0.75x</option>
+                                <option value="1" selected>1x</option>
+                                <option value="1.25">1.25x</option>
+                                <option value="1.5">1.5x</option>
+                                <option value="1.75">1.75x</option>
+                                <option value="2">2x</option>
+                            </select>
+                            <svg class="inline-chevron" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </div>
+                        <div class="control-divider"></div>
+                        <div class="volume-control-wrapper">
+                            <svg class="volume-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                                <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                            </svg>
+                            <select id="volume-select" title="Volume" data-i18n-title="volume">
+                                <option value="0">0%</option>
+                                <option value="0.25">25%</option>
+                                <option value="0.5">50%</option>
+                                <option value="0.75">75%</option>
+                                <option value="1" selected>100%</option>
+                            </select>
+                            <svg class="inline-chevron" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bottom-bar-card">
+                <div class="shortcuts-hint">
+                    <span data-i18n="shortcut">Shortcut (click to change):</span>
+                    <div class="keys" id="shortcut-display">
+                        <span class="loading">Loading...</span>
+                    </div>
+                </div>
+                <button id="view-stats-btn" class="view-stats-btn">
+                    <svg class="stats-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="18" y1="20" x2="18" y2="10"></line>
+                        <line x1="12" y1="20" x2="12" y2="4"></line>
+                        <line x1="6" y1="20" x2="6" y2="14"></line>
+                    </svg>
+                    <span data-i18n="viewStats">View Stats</span>
+                    <svg class="chevron" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div class="review-prompt" id="review-prompt" hidden>
+            <div class="review-prompt-text">
+                <strong data-i18n="reviewPromptTitle">Enjoying Audio Mode?</strong>
+                <span data-i18n="reviewPromptBody">A quick rating helps other people find it.</span>
+            </div>
+            <div class="review-prompt-actions">
+                <button id="review-later" class="review-btn review-btn-ghost" data-i18n="reviewPromptLater">Not now</button>
+                <button id="review-rate" class="review-btn review-btn-primary" data-i18n="reviewPromptRate">Rate it</button>
+            </div>
+        </div>
+
+        <div class="footer">
+            <a id="developer-link" href="https://github.com/Val-Zir0/TuneAudio" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="developedBy">TuneAudio</span>
+            </a>
+        </div>
+    </div>
+
+        <div id="ta-panels-layer" class="ta-panels-layer">
+        <!-- Listening Tools Hub Sheet -->
+        <div id="ta-hub-panel" class="settings-panel ta-hub-panel" hidden role="dialog" aria-labelledby="ta-hub-heading">
+            <div class="settings-header">
+                <div class="ta-page-heading">
+                    <span class="ta-page-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"></path></svg></span>
+                    <h2 id="ta-hub-heading" data-ta-i18n="proListeningTitle">Listening tools</h2>
+                </div>
+                <button id="close-pro-hub" class="icon-btn" data-ta-close aria-label="Close" data-i18n-aria-label="backToPopup">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 6L6 18M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+            <div class="settings-content">
+                <p class="ta-hub-subtitle" data-i18n="proHubSubtitle">Explore every feature and elevate your listening</p>
+                <div class="ta-entry-grid">
+                    <button class="ta-entry" data-ta-capability="timestampBookmarks" data-ta-panel="ta-bookmarks-panel">
+                        <div class="ta-entry-content">
+                            <svg class="ta-entry-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M6 3h12v18l-6-4-6 4V3Z"></path><path d="M9 8h6M9 12h4"></path>
+                            </svg>
+                            <div class="ta-entry-text">
+                                <span class="ta-entry-title" data-ta-i18n="proBookmarksTitle">Bookmarks &amp; notes</span>
+                                <span class="ta-entry-desc" data-ta-i18n="proBookmarksDesc">Private notes at exact moments</span>
+                            </div>
+                        </div>
+                        <span class="ta-entry-status sr-only"></span>
+                    </button>
+                    <button class="ta-entry" data-ta-capability="sleepTimer" data-ta-panel="ta-timer-panel">
+                        <div class="ta-entry-content">
+                            <svg class="ta-entry-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                            <div class="ta-entry-text">
+                                <span class="ta-entry-title" data-ta-i18n="proTimerTitle">Sleep timer</span>
+                                <span class="ta-entry-desc" data-i18n="proTimerDesc">Auto sleep timer</span>
+                            </div>
+                        </div>
+                        <span class="ta-entry-status sr-only"></span>
+                    </button>
+                    <button class="ta-entry" data-ta-capability="liveAudioStyle" data-ta-panel="ta-live-audio-style-panel">
+                        <div class="ta-entry-content">
+                            <svg class="ta-entry-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M3 12h2l2-6 4 12 3-9 2 3h5"></path>
+                            </svg>
+                            <div class="ta-entry-text">
+                                <span class="ta-entry-title" data-ta-i18n="proLiveAudioStyle">Live audio style</span>
+                                <span class="ta-entry-desc" data-ta-i18n="proLiveAudioStyleDesc">Audio-reactive overlay styles</span>
+                            </div>
+                        </div>
+                        <span class="ta-entry-status sr-only"></span>
+                    </button>
+                    <button class="ta-entry" data-ta-capability="smartRules" data-ta-panel="ta-rules-panel">
+                        <div class="ta-entry-content">
+                            <svg class="ta-entry-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="4" y1="21" x2="4" y2="14"></line><line x1="4" y1="10" x2="4" y2="3"></line>
+                                <line x1="12" y1="21" x2="12" y2="12"></line><line x1="12" y1="8" x2="12" y2="3"></line>
+                                <line x1="20" y1="21" x2="20" y2="16"></line><line x1="20" y1="12" x2="20" y2="3"></line>
+                                <line x1="1" y1="14" x2="7" y2="14"></line><line x1="9" y1="8" x2="15" y2="8"></line>
+                                <line x1="17" y1="16" x2="23" y2="16"></line>
+                            </svg>
+                            <div class="ta-entry-text">
+                                <span class="ta-entry-title" data-ta-i18n="proRulesTitle">Smart rules</span>
+                                <span class="ta-entry-desc" data-i18n="proRulesDesc">Smart automation rules</span>
+                            </div>
+                        </div>
+                        <span class="ta-entry-status sr-only"></span>
+                    </button>
+                    <button class="ta-entry" data-ta-capability="listeningQueue" data-ta-panel="ta-queue-panel">
+                        <div class="ta-entry-content">
+                            <svg class="ta-entry-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line>
+                                <line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line>
+                                <line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line>
+                            </svg>
+                            <div class="ta-entry-text">
+                                <span class="ta-entry-title" data-ta-i18n="proQueueTitle">Listening queue</span>
+                                <span class="ta-entry-desc" data-i18n="proQueueDesc">Playback queue</span>
+                            </div>
+                        </div>
+                        <span class="ta-entry-status sr-only"></span>
+                    </button>
+                    <button class="ta-entry" data-ta-capability="audioEnhancement" data-ta-panel="ta-audio-panel">
+                        <div class="ta-entry-content">
+                            <svg class="ta-entry-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M2 10v4M6 6v12M10 3v18M14 8v8M18 5v14M22 10v4"></path>
+                            </svg>
+                            <div class="ta-entry-text">
+                                <span class="ta-entry-title" data-ta-i18n="proAudioTitle">Audio profile</span>
+                                <span class="ta-entry-desc" data-i18n="proAudioDesc">Custom audio profiles</span>
+                            </div>
+                        </div>
+                        <span class="ta-entry-status sr-only"></span>
+                    </button>
+                    <button class="ta-entry" data-ta-capability="advancedStats" data-ta-panel="ta-history-panel">
+                        <div class="ta-entry-content">
+                            <svg class="ta-entry-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M18 20V10M12 20V4M6 20v-6"></path>
+                            </svg>
+                            <div class="ta-entry-text">
+                                <span class="ta-entry-title" data-ta-i18n="proHistoryTitle">Listening history</span>
+                                <span class="ta-entry-desc" data-i18n="proHistoryDesc">Listening history & log</span>
+                            </div>
+                        </div>
+                        <span class="ta-entry-status sr-only"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="ta-audio-panel" class="settings-panel ta-panel" hidden role="dialog" aria-labelledby="ta-audio-heading" data-ta-panel-capability="audioEnhancement">
+            <div class="settings-header">
+                <div class="ta-page-heading">
+                    <span class="ta-page-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 10v4M7 6v12M11 3v18M15 8v8M19 5v14"></path></svg></span>
+                    <h2 id="ta-audio-heading" data-ta-i18n="proAudioTitle">Audio profile</h2>
+                </div>
+                <button class="icon-btn" data-ta-close aria-label="Close" data-i18n-aria-label="backToPopup">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 6L6 18M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+            <div class="ta-form ta-audio-form">
+                <div class="ta-section-card ta-audio-master">
+                    <div>
+                        <strong data-ta-i18n="proAudioEnable">Audio enhancement</strong>
+                        <p class="ta-hint" data-ta-i18n="proAudioEnableHint">Shape sound for the selected YouTube player.</p>
+                    </div>
+                    <label class="ta-switch"><input id="ta-audio-enabled" type="checkbox" data-ta-exec><span aria-hidden="true"></span></label>
+                </div>
+                <label><span data-ta-i18n="proAudioPreset">Sound preset</span>
+                    <select id="ta-audio-preset" data-ta-exec>
+                        <option value="neutral" data-ta-i18n="proAudioPresetNeutral">Neutral</option>
+                        <option value="Rock">Rock</option><option value="Pop">Pop</option><option value="Jazz">Jazz</option>
+                        <option value="Classical">Classical</option><option value="Speech" data-ta-i18n="proAudioPresetSpeech">Speech</option>
+                        <option value="custom" data-ta-i18n="proAudioPresetCustom">Custom</option>
+                    </select>
+                </label>
+                <div class="ta-section-heading">
+                    <div><strong data-ta-i18n="proAudioEqualizer">10-band equalizer</strong><p class="ta-hint" data-ta-i18n="proAudioEqualizerHint">Fine-tune each frequency from −12 to +12 dB.</p></div>
+                    <label class="ta-switch"><input id="ta-audio-eq" type="checkbox" data-ta-exec><span aria-hidden="true"></span></label>
+                </div>
+                <div id="ta-audio-bands" class="ta-eq" dir="ltr"></div>
+                <div class="ta-audio-effects">
+                    <div class="ta-section-card ta-effect-card">
+                        <label class="ta-check"><input id="ta-audio-bass-enabled" type="checkbox" data-ta-exec><span data-ta-i18n="proAudioBass">Bass lift</span></label>
+                        <div class="ta-range-row"><input id="ta-audio-bass" type="range" min="0" max="12" step="0.5" value="0" data-ta-exec><output id="ta-audio-bass-value">0 dB</output></div>
+                    </div>
+                    <div class="ta-section-card ta-effect-card">
+                        <label class="ta-check"><input id="ta-audio-boost-enabled" type="checkbox" data-ta-exec><span data-ta-i18n="proAudioBoost">Extra volume</span></label>
+                        <div class="ta-range-row"><input id="ta-audio-boost" type="range" min="1" max="2" step="0.05" value="1" data-ta-exec><output id="ta-audio-boost-value">100%</output></div>
+                        <p class="ta-warning" data-ta-i18n="proAudioBoostWarning">High boost can introduce distortion. Start low.</p>
+                    </div>
+                </div>
+                <div class="ta-option-grid">
+                    <label class="ta-section-card ta-check"><input id="ta-audio-mono" type="checkbox" data-ta-exec><span><strong data-ta-i18n="proAudioMono">Mono</strong><small data-ta-i18n="proAudioMonoHint">Combine left and right channels</small></span></label>
+                    <label class="ta-section-card ta-check"><input id="ta-audio-normalization" type="checkbox" data-ta-exec><span><strong data-ta-i18n="proAudioNormalize">Speech leveling</strong><small data-ta-i18n="proAudioNormalizeHint">Balance quiet and loud speech</small></span></label>
+                </div>
+                <label class="ta-section-card ta-check ta-bypass"><input id="ta-audio-bypass" type="checkbox" data-ta-exec><span><strong data-ta-i18n="proAudioBypass">Bypass effects</strong><small data-ta-i18n="proAudioBypassHint">Hear ordinary audio without losing your settings</small></span></label>
+                <p id="ta-audio-status" role="status" aria-live="polite"></p>
+                <div class="ta-actions">
+                    <button type="button" id="ta-audio-save" data-ta-exec data-ta-i18n="proAudioSave">Save profile</button>
+                    <button type="button" data-ta-delete="audioProfile" data-ta-delete-op="deleteAudioProfile" data-ta-i18n="proAudioReset">Reset profile</button>
+                </div>
+            </div>
+        </div>
+        <div id="ta-live-audio-style-panel" class="settings-panel ta-panel" hidden role="dialog" aria-labelledby="ta-live-audio-style-heading" data-ta-panel-capability="liveAudioStyle">
+            <div class="settings-header">
+                <div class="ta-page-heading">
+                    <span class="ta-page-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 12h3l2-6 4 12 3-9 2 3h4"></path></svg></span>
+                    <h2 id="ta-live-audio-style-heading" data-ta-i18n="proLiveAudioStyle">Live audio style</h2>
+                </div>
+                <button class="icon-btn" data-ta-close aria-label="Close" data-i18n-aria-label="backToPopup">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"></path></svg>
+                </button>
+            </div>
+            <div class="ta-form">
+                <section class="ta-feature-section ta-feature-section-lead">
+                    <p class="ta-hint" data-ta-i18n="proAudioVisualizerHint">Uses the player’s real audio after you interact with the video.</p>
+                    <label><span data-ta-i18n="proLiveAudioStyleChoice">Style</span>
+                        <select id="ta-live-audio-style" data-ta-exec>
+                            <option value="none" data-ta-i18n="proVisualizationNone">None</option>
+                            <option value="spectrum" data-ta-i18n="proVisualizationSpectrum">Spectrum</option>
+                            <option value="waveform" data-ta-i18n="proVisualizationWaveform">Waveform</option>
+                            <option value="radial" data-ta-i18n="proVisualizationRadial">Radial</option>
+                            <option value="mirror" data-ta-i18n="proVisualizationMirror">Mirror spectrum</option>
+                            <option value="pulse" data-ta-i18n="proVisualizationPulse">Pulse rings</option>
+                            <option value="ribbon" data-ta-i18n="proVisualizationRibbon">Audio ribbon</option>
+                            <option value="aurora" data-ta-i18n="proVisualizationAurora">Aurora</option>
+                            <option value="halo" data-ta-i18n="proVisualizationHalo">Halo</option>
+                        </select>
+                    </label>
+                    <p id="ta-live-audio-style-status" role="status" aria-live="polite"></p>
+                    <div class="ta-actions">
+                        <button type="button" id="ta-live-audio-style-save" data-ta-exec data-ta-i18n="proLiveAudioStyleSave">Save live style</button>
+                        <button type="button" data-ta-delete="liveAudioStyle" data-ta-delete-op="deleteLiveAudioStyle" data-ta-i18n="proLiveAudioStyleReset">Reset style</button>
+                    </div>
+                </section>
+            </div>
+        </div>
+        <div id="ta-timer-panel" class="settings-panel ta-panel" hidden role="dialog" aria-labelledby="ta-timer-heading" data-ta-panel-capability="sleepTimer">
+            <div class="settings-header">
+                <div class="ta-page-heading">
+                    <span class="ta-page-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3.5 2"></path></svg></span>
+                    <h2 id="ta-timer-heading" data-ta-i18n="proTimerTitle">Sleep timer</h2>
+                </div>
+                <button class="icon-btn" data-ta-close aria-label="Close" data-i18n-aria-label="backToPopup">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 6L6 18M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+            <form id="ta-timer-form" class="ta-form">
+                <section class="ta-feature-section">
+                    <label><span data-ta-i18n="proTimerTarget">Player</span><select id="ta-timer-target" required></select></label>
+                    <label><span data-ta-i18n="proTimerMode">Stop after</span><select id="ta-timer-mode"><option value="duration" data-ta-i18n="proTimerDuration">Duration</option><option value="video" data-ta-i18n="proTimerVideo">Current finite video</option></select></label>
+                    <!-- End-of-playlist (proTimerPlaylist) returns once the page bridge can prove a finite playlist; inject.js reports finitePlaylist: false until then. -->
+                    <label id="ta-timer-minutes-row"><span data-ta-i18n="proTimerMinutes">Minutes (1–1440)</span><input id="ta-timer-minutes" type="number" min="1" max="1440" step="1" value="15" required></label>
+                    <label class="ta-check ta-setting-row"><input id="ta-timer-fade" type="checkbox"><span data-ta-i18n="proTimerFade">Fade during the final ten seconds</span></label>
+                    <p class="ta-hint" data-ta-i18n="proTimerBoundaryHint">Boundary modes require verified finite playback and are unavailable when that cannot be proven.</p>
+                    <p id="ta-timer-status" role="status" aria-live="polite"></p>
+                    <p id="ta-timer-remaining" class="ta-hint" hidden></p>
+                    <div class="ta-actions"><button type="submit" data-ta-exec data-ta-i18n="proTimerSet">Set or replace timer</button><button id="ta-timer-cancel" type="button" data-ta-i18n="proTimerCancel">Cancel timer</button></div>
+                </section>
+            </form>
+        </div>
+        <div id="ta-rules-panel" class="settings-panel ta-panel" hidden role="dialog" aria-labelledby="ta-rules-heading" data-ta-panel-capability="smartRules">
+            <div class="settings-header">
+                <div class="ta-page-heading">
+                    <span class="ta-page-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4v16M12 4v16M19 4v16M2 9h6M9 15h6M16 8h6"></path></svg></span>
+                    <h2 id="ta-rules-heading" data-ta-i18n="proRulesTitle">Smart rules</h2>
+                </div>
+                <button class="icon-btn" data-ta-close aria-label="Close" data-i18n-aria-label="backToPopup">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 6L6 18M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+            <div class="ta-form">
+                <section class="ta-feature-section ta-feature-section-lead">
+                    <p class="ta-hint" data-ta-i18n="proRulesIntro">Rules run in order. The first enabled rule that matches the video wins.</p>
+                    <ol id="ta-rules-list" class="ta-list ta-rule-list"></ol>
+                    <p id="ta-rules-status" role="status" aria-live="polite"></p>
+                    <form id="ta-rules-form" class="ta-inline-form ta-rule-form">
+                        <div class="ta-field-grid">
+                            <label><span data-ta-i18n="proRulesCriterion">Match by</span>
+                                <select id="ta-rule-kind">
+                                    <option value="channel" data-ta-i18n="proRulesKindChannel">Channel</option>
+                                    <option value="playlist" data-ta-i18n="proRulesKindPlaylist">Playlist</option>
+                                    <option value="title" data-ta-i18n="proRulesKindTitle">Words in the title</option>
+                                </select>
+                            </label>
+                            <label><span data-ta-i18n="proRulesAction">Then</span>
+                                <select id="ta-rule-action">
+                                    <option value="audioOn" data-ta-i18n="proRulesAudioOn">Turn audio mode on</option>
+                                    <option value="audioOff" data-ta-i18n="proRulesAudioOff">Turn audio mode off</option>
+                                </select>
+                            </label>
+                        </div>
+                        <label><span data-ta-i18n="proRulesValue">Value</span>
+                            <span class="ta-rule-value-row">
+                                <input id="ta-rule-value" type="text" maxlength="512" required autocomplete="off" spellcheck="false" dir="auto">
+                                <button id="ta-rule-use-current" type="button" class="ta-rule-use-current" hidden></button>
+                            </span>
+                        </label>
+                        <div class="ta-actions"><button type="submit" data-ta-exec data-ta-i18n="proRulesAdd">Add rule</button></div>
+                    </form>
+                </section>
+                <section class="ta-feature-section">
+                    <h3 data-ta-i18n="proSpeedTitle">Remembered channel speed</h3>
+                    <p id="ta-speed-channel" class="ta-speed-channel" dir="auto"></p>
+                    <label><span data-ta-i18n="proSpeedValue">Speed</span>
+                        <select id="ta-speed-value" data-ta-exec>
+                            <option value="0.25">0.25×</option><option value="0.5">0.5×</option>
+                            <option value="0.75">0.75×</option><option value="1" selected>1×</option>
+                            <option value="1.25">1.25×</option><option value="1.5">1.5×</option>
+                            <option value="1.75">1.75×</option><option value="2">2×</option>
+                        </select>
+                    </label>
+                    <p class="ta-hint" data-ta-i18n="proSpeedFallback">Channels without a saved speed use your normal speed.</p>
+                    <p id="ta-speed-status" role="status" aria-live="polite"></p>
+                    <div class="ta-actions">
+                        <button type="button" id="ta-speed-save" data-ta-exec data-ta-i18n="proSpeedSave">Save channel speed</button>
+                        <button type="button" id="ta-speed-clear" data-ta-i18n="proSpeedClear">Clear saved speed</button>
+                    </div>
+                </section>
+            </div>
+        </div>
+        <div id="ta-history-panel" class="settings-panel ta-panel" hidden role="dialog" aria-labelledby="ta-history-heading" data-ta-panel-capability="advancedStats">
+            <div class="settings-header">
+                <div class="ta-page-heading">
+                    <span class="ta-page-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 20v-6M12 20V5M19 20v-10"></path></svg></span>
+                    <h2 id="ta-history-heading" data-ta-i18n="proHistoryTitle">Listening history</h2>
+                </div>
+                <button class="icon-btn" data-ta-close aria-label="Close" data-i18n-aria-label="backToPopup">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 6L6 18M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+            <div class="ta-form">
+                <div class="ta-section-card ta-audio-master">
+                    <div>
+                        <strong id="ta-history-enable-label" data-ta-i18n="proHistoryEnable">Record detailed listening history on this device</strong>
+                        <p class="ta-hint" data-ta-i18n="proHistoryOptInNote">Off by default. Everything stays on this device and is kept for 365 days.</p>
+                    </div>
+                    <label class="ta-switch"><input id="ta-history-enabled" type="checkbox" data-ta-exec aria-labelledby="ta-history-enable-label"><span aria-hidden="true"></span></label>
+                </div>
+                <section class="ta-feature-section">
+                    <div class="ta-range-presets" role="group" data-i18n-aria-label="proHistoryRange" aria-label="Date range">
+                        <button type="button" data-ta-range="7" data-ta-i18n="proHistoryRange7" aria-pressed="false">7 days</button>
+                        <button type="button" data-ta-range="30" data-ta-i18n="proHistoryRange30" aria-pressed="true">30 days</button>
+                        <button type="button" data-ta-range="90" data-ta-i18n="proHistoryRange90" aria-pressed="false">90 days</button>
+                        <button type="button" data-ta-range="365" data-ta-i18n="proHistoryRange365" aria-pressed="false">1 year</button>
+                    </div>
+                    <div class="ta-field-grid">
+                        <label><span data-ta-i18n="proHistoryFrom">From</span><input id="ta-history-start" type="date"></label>
+                        <label><span data-ta-i18n="proHistoryTo">To</span><input id="ta-history-end" type="date"></label>
+                    </div>
+                    <p id="ta-history-status" role="status" aria-live="polite"></p>
+                    <dl class="ta-summary">
+                        <div><dt data-ta-i18n="proHistoryListened">Listened</dt><dd id="ta-history-total-listened">0m</dd></div>
+                        <div><dt data-ta-i18n="proHistorySaved">Estimated data saved</dt><dd id="ta-history-total-saved">0 MB</dd></div>
+                        <div><dt data-ta-i18n="proHistoryActiveDays">Active days</dt><dd id="ta-history-active-days">0</dd></div>
+                    </dl>
+                    <p id="ta-history-empty" class="ta-empty" hidden></p>
+                    <div id="ta-history-report" class="ta-history-report">
+                        <figure class="ta-chart-figure">
+                            <div id="ta-history-chart" class="ta-chart" aria-hidden="true"></div>
+                            <figcaption class="ta-chart-axis" aria-hidden="true"><span id="ta-history-axis-start"></span><span id="ta-history-axis-end"></span></figcaption>
+                        </figure>
+                        <h3 data-ta-i18n="proHistoryByChannel">By channel</h3>
+                        <table id="ta-history-channels" class="ta-table"><caption class="sr-only" data-ta-i18n="proHistoryByChannel">By channel</caption><thead><tr><th scope="col" data-ta-i18n="proSpeedChannel">Channel</th><th scope="col" data-ta-i18n="proHistoryListened">Listened</th><th scope="col" data-ta-i18n="proHistorySaved">Estimated data saved</th></tr></thead><tbody></tbody></table>
+                        <h3 data-ta-i18n="proHistoryByDay">By day</h3>
+                        <table id="ta-history-daily" class="ta-table"><caption class="sr-only" data-ta-i18n="proHistoryByDay">By day</caption><thead><tr><th scope="col" data-ta-i18n="proHistoryDate">Date</th><th scope="col" data-ta-i18n="proHistoryListened">Listened</th><th scope="col" data-ta-i18n="proHistorySaved">Estimated data saved</th></tr></thead><tbody></tbody></table>
+                        <p id="ta-history-basis" class="ta-hint" hidden data-ta-i18n="proHistoryLegacyBasis">Dates marked UTC were carried over from the earlier totals and use UTC days.</p>
+                        <p id="ta-history-gaps" class="ta-hint" hidden data-ta-i18n="proHistoryGaps">Some days in this range have no record.</p>
+                    </div>
+                    <p class="ta-hint" data-ta-i18n="proHistoryEstimateNote">Savings figures are estimates, not measured network traffic.</p>
+                    <div class="ta-actions"><button type="button" id="ta-history-export" class="ta-secondary" data-ta-exec data-ta-i18n="proHistoryExport">Export CSV</button></div>
+                </section>
+                <section class="ta-feature-section">
+                    <h3 data-ta-i18n="proGoalTitle">Savings goal</h3>
+                    <label><span data-ta-i18n="proGoalTarget">Target in MB</span><input id="ta-goal-target" type="number" min="1" step="1" data-ta-exec></label>
+                    <div class="ta-field-grid">
+                        <label><span data-ta-i18n="proHistoryFrom">From</span><input id="ta-goal-start" type="date" data-ta-exec></label>
+                        <label><span data-ta-i18n="proHistoryTo">To</span><input id="ta-goal-end" type="date" data-ta-exec></label>
+                    </div>
+                    <div id="ta-goal-meter" class="ta-goal-meter" hidden><span></span></div>
+                    <p id="ta-goal-status" role="status" aria-live="polite"></p>
+                    <div class="ta-actions">
+                        <button type="button" id="ta-goal-save" data-ta-exec data-ta-i18n="proGoalSave">Save goal</button>
+                        <button type="button" data-ta-delete="goal" data-ta-delete-op="deleteGoal" data-ta-i18n="proGoalDelete">Delete goal</button>
+                    </div>
+                </section>
+                <section class="ta-feature-section ta-danger-zone">
+                    <p class="ta-hint" data-ta-i18n="proHistoryClearNote">This deletes the detailed history only. Your existing totals stay as they are.</p>
+                    <div class="ta-actions"><button type="button" data-ta-delete="historyControl" data-ta-delete-op="clearHistory" data-ta-i18n="proHistoryClear">Delete detailed listening history</button></div>
+                </section>
+            </div>
+        </div>
+        <div id="ta-queue-panel" class="settings-panel ta-panel" hidden role="dialog" aria-labelledby="ta-queue-heading" data-ta-panel-capability="listeningQueue">
+            <div class="settings-header">
+                <div class="ta-page-heading">
+                    <span class="ta-page-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h7M4 6h.01M4 12h.01M4 18h.01"></path></svg></span>
+                    <h2 id="ta-queue-heading" data-ta-i18n="proQueueTitle">Listening queue</h2>
+                </div>
+                <button class="icon-btn" data-ta-close aria-label="Close" data-i18n-aria-label="backToPopup">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 6L6 18M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+            <div class="ta-form">
+                <section id="ta-queue-now" class="ta-feature-section ta-queue-now" data-state="idle" aria-labelledby="ta-queue-now-label">
+                    <div class="ta-queue-now-head">
+                        <span id="ta-queue-now-label" class="ta-queue-now-label"></span>
+                        <span id="ta-queue-position" class="ta-queue-position"></span>
+                    </div>
+                    <p id="ta-queue-now-title" class="ta-queue-now-title" dir="auto"></p>
+                    <div id="ta-queue-progress" class="ta-queue-progress" aria-hidden="true"><span></span></div>
+                    <p id="ta-queue-state" class="ta-queue-now-reason" role="status" aria-live="polite"></p>
+                    <div class="ta-queue-transport">
+                        <button type="button" id="ta-queue-resume" class="ta-queue-play" data-ta-exec>
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5Z"></path></svg>
+                            <span id="ta-queue-resume-label" data-ta-i18n="proQueueResume">Play queue</span>
+                        </button>
+                        <button type="button" id="ta-queue-pause" class="ta-queue-play" data-ta-exec hidden>
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"></path></svg>
+                            <span data-ta-i18n="proQueuePause">Pause queue</span>
+                        </button>
+                        <button type="button" id="ta-queue-skip" class="ta-queue-skip" data-ta-exec>
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5.5v13l9-6.5-9-6.5ZM18 5v14"></path></svg>
+                            <span data-ta-i18n="proQueueSkip">Skip to next</span>
+                        </button>
+                    </div>
+                    <p id="ta-queue-now-status" class="ta-queue-status" role="status" aria-live="polite"></p>
+                    <p id="ta-queue-target" class="ta-queue-target" dir="auto"></p>
+                </section>
+                <section class="ta-feature-section ta-queue-items">
+                    <div class="ta-queue-items-head">
+                        <h3 data-ta-i18n="proQueueItemsTitle">In the queue</h3>
+                        <span id="ta-queue-count" class="ta-queue-count"></span>
+                    </div>
+                    <ol id="ta-queue-list" class="ta-list ta-queue-list"></ol>
+                    <p id="ta-queue-status" class="ta-queue-status" role="status" aria-live="polite"></p>
+                </section>
+                <section class="ta-feature-section ta-queue-add">
+                    <h3 data-ta-i18n="proQueueAddTitle">Add to queue</h3>
+                    <button type="button" id="ta-queue-add-current" class="ta-queue-add-current" data-ta-exec>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>
+                        <span class="ta-queue-add-current-text">
+                            <span data-ta-i18n="proQueueAddCurrent">Add the current video</span>
+                            <span id="ta-queue-current-title" class="ta-queue-current-title" dir="auto"></span>
+                        </span>
+                    </button>
+                    <form id="ta-queue-form" class="ta-queue-link-form" novalidate>
+                        <label><span data-ta-i18n="proQueueLink">Video link</span>
+                            <span class="ta-queue-link-row">
+                                <input id="ta-queue-link" type="url" maxlength="2048" autocomplete="off" spellcheck="false" dir="ltr" data-ta-exec>
+                                <button type="submit" data-ta-exec data-ta-i18n="proQueueAddLink">Add link</button>
+                            </span>
+                        </label>
+                    </form>
+                    <p id="ta-queue-add-status" class="ta-queue-status" role="status" aria-live="polite"></p>
+                </section>
+                <section id="ta-queue-danger" class="ta-feature-section ta-danger-zone">
+                    <div class="ta-actions"><button type="button" data-ta-delete="queue" data-ta-delete-op="queueClear" data-ta-delete-status="ta-queue-status" data-ta-confirm data-ta-i18n="proQueueClear">Clear the listening queue</button></div>
+                </section>
+            </div>
+        </div>
+
+        <div id="ta-bookmarks-panel" class="settings-panel ta-panel" hidden role="dialog" aria-labelledby="ta-bookmarks-heading" data-ta-panel-capability="timestampBookmarks">
+            <div class="settings-header">
+                <div class="ta-page-heading">
+                    <span class="ta-page-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4V3Z"></path><path d="M9 8h6M9 12h4"></path></svg></span>
+                    <h2 id="ta-bookmarks-heading" data-ta-i18n="proBookmarksTitle">Bookmarks &amp; notes</h2>
+                </div>
+                <button class="icon-btn" data-ta-close aria-label="Close" data-i18n-aria-label="backToPopup">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"></path></svg>
+                </button>
+            </div>
+            <div class="ta-form">
+                <section class="ta-feature-section ta-feature-section-lead ta-bm-guide">
+                    <div class="ta-bm-howto">
+                        <h3 data-ta-i18n="proBookmarksHowTo">How it works</h3>
+                        <ol class="ta-bm-steps">
+                            <li><span class="ta-bm-step-num" aria-hidden="true">1</span><span data-ta-i18n="proBookmarksStepHover">On any YouTube video, hover the progress bar and choose “Bookmark or note”.</span></li>
+                            <li><span class="ta-bm-step-num" aria-hidden="true">2</span><span data-ta-i18n="proBookmarksStepNote">Add a note if you like, then press Enter. A marker appears on the timeline.</span></li>
+                            <li><span class="ta-bm-step-num" aria-hidden="true">3</span><span data-ta-i18n="proBookmarksStepMarker">Hover a marker later to jump back, edit the note, or delete it.</span></li>
+                        </ol>
+                    </div>
+                    <div class="ta-bm-shortcut" role="note">
+                        <span class="ta-bm-shortcut-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="2"></rect><path d="M6.5 10h.01M10 10h.01M13.5 10h.01M17 10h.01M7.5 14h9"></path></svg></span>
+                        <span class="ta-bm-shortcut-text">
+                            <strong data-ta-i18n="proBookmarksShortcutTitle">Keyboard shortcut</strong>
+                            <span id="ta-bookmark-shortcut-set" hidden><span data-ta-i18n="proBookmarksShortcutHint">Bookmark the current moment while watching:</span> <kbd id="ta-bookmark-shortcut-keys"></kbd></span>
+                            <span id="ta-bookmark-shortcut-unset" data-ta-i18n="proBookmarksShortcutUnset">No shortcut is assigned yet. Set one to bookmark the current moment without the mouse.</span>
+                        </span>
+                        <button type="button" id="ta-bookmark-shortcut-edit" class="ta-bm-link" data-ta-i18n="proBookmarksShortcutChange">Change</button>
+                    </div>
+                </section>
+                <section class="ta-feature-section">
+                    <div class="ta-section-card ta-audio-master">
+                        <div>
+                            <strong data-ta-i18n="proBookmarksWithoutAudioMode">Keep available when Audio Mode is off</strong>
+                            <p class="ta-hint" data-ta-i18n="proBookmarksWithoutAudioModeHint">Show timeline bookmarks and the shortcut on every video, not only in Audio Mode.</p>
+                        </div>
+                        <label class="ta-switch"><input id="ta-bookmark-without-audio" type="checkbox" checked data-ta-exec><span aria-hidden="true"></span></label>
+                    </div>
+                </section>
+                <section class="ta-feature-section">
+                    <div class="ta-bm-list-head">
+                        <h3 data-ta-i18n="proBookmarksByVideo">Your videos</h3>
+                        <span id="ta-bookmark-count" class="ta-bm-count"></span>
+                    </div>
+                    <label class="ta-bm-search"><span class="sr-only" data-ta-i18n="proBookmarksSearch">Search bookmarks</span><input id="ta-bookmark-search" type="search" maxlength="512" data-i18n-placeholder="proBookmarksSearchPlaceholder" placeholder="Search titles, channels, or notes"></label>
+                    <ol id="ta-bookmark-list" class="ta-bm-videos"></ol>
+                    <p id="ta-bookmark-status" role="status" aria-live="polite"></p>
+                </section>
+                <section class="ta-feature-section">
+                    <button type="button" id="ta-bookmark-manager" class="ta-bm-manager-btn">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M9 4v16M12.5 9h5M12.5 13h5"></path></svg>
+                        <span data-ta-i18n="proBookmarksOpenManager">Open notes manager</span>
+                        <svg class="ta-bm-external" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"></path></svg>
+                    </button>
+                </section>
+            </div>
+        </div>
+
+
+        <div id="settings-panel" class="settings-panel" hidden role="dialog" aria-labelledby="appearance-heading">
+            <div class="settings-header">
+                <h2 id="appearance-heading" data-i18n="appearance">Appearance</h2>
+                <button id="close-settings" class="icon-btn" aria-label="Close" data-i18n-aria-label="backToPopup">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 6L6 18M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="settings-content">
+                <div class="setting-group">
+                    <label data-i18n="backgroundType">Background Type</label>
+                    <div class="toggle-group">
+                        <button class="toggle-btn" data-type="color" data-i18n="color">Color</button>
+                        <button class="toggle-btn" data-type="image" data-i18n="image">Image</button>
+                        <button class="toggle-btn active" data-type="thumbnail" data-i18n="videoThumbnail">Video thumbnail</button>
+                    </div>
+                </div>
+
+                <div id="color-options" class="setting-group">
+                    <label data-i18n="presets">Presets</label>
+                    <div class="theme-grid">
+                        <button class="theme-btn" data-theme="default"
+                            style="background: linear-gradient(135deg, #0b0b0b 0%, #6b6b6b 100%);"
+                            title="Default" data-i18n-title="themeDefault"></button>
+                        <button class="theme-btn" data-theme="sunset"
+                            style="background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 99%, #fecfef 100%);"
+                            title="Sunset" data-i18n-title="themeSunset"></button>
+                        <button class="theme-btn" data-theme="ocean"
+                            style="background: linear-gradient(135deg, #0ba360 0%, #3cba92 100%);"
+                            title="Ocean" data-i18n-title="themeOcean"></button>
+                        <button class="theme-btn" data-theme="midnight"
+                            style="background: linear-gradient(135deg, #2b5876 0%, #4e4376 100%);"
+                            title="Midnight" data-i18n-title="themeMidnight"></button>
+                        <button class="theme-btn" data-theme="fire"
+                            style="background: linear-gradient(135deg, #f83600 0%, #fe8c00 100%);"
+                            title="Fire" data-i18n-title="themeFire"></button>
+                        <button class="theme-btn" data-theme="minimal" style="background: #222;"
+                            title="Minimal Dark" data-i18n-title="themeMinimalDark"></button>
+                    </div>
+
+                    <label style="margin-top: 12px; display: block;" data-i18n="customColor">Custom Color</label>
+                    <div class="color-picker-wrapper">
+                        <input type="color" id="custom-color-picker" value="#0b0b0b">
+                        <span id="color-value-text">#0b0b0b</span>
+                    </div>
+                </div>
+
+                <div id="image-options" class="setting-group hidden">
+                    <label data-i18n="imageUrl">Image URL</label>
+                    <div class="input-group">
+                        <input type="text" id="custom-image-url" placeholder="https://example.com/image.jpg">
+                        <button id="apply-image-btn" data-i18n="apply">Apply</button>
+                    </div>
+                    <p class="hint" data-i18n="imageHint">Paste a direct link to an image.</p>
+                </div>
+
+                <p id="thumbnail-options" class="hint hidden" data-i18n="videoThumbnailHint">Use the thumbnail for the video currently playing. It updates automatically when the video changes.</p>
+            </div>
+        </div>
+
+        <div id="stats-panel" class="settings-panel" hidden role="dialog" aria-labelledby="stats-heading">
+            <div class="settings-header">
+                <h2 id="stats-heading" data-i18n="statsTitle">Usage Statistics</h2>
+                <button id="close-stats" class="icon-btn" aria-label="Close" data-i18n-aria-label="backToPopup">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 6L6 18M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="settings-content">
+                <div class="stats-header-row">
+                    <div class="stats-toggle">
+                        <button class="stats-filter active" data-filter="month" data-i18n="thisMonth">This Month</button>
+                        <button class="stats-filter" data-filter="all" data-i18n="allTime">All Time</button>
+                    </div>
+                </div>
+
+                <p id="stats-empty" class="stats-empty" hidden data-i18n="statsEmpty">No listening recorded yet. Switch on Audio Mode and your totals will appear here.</p>
+
+                <div class="stats-hero">
+                    <div class="stat-hero-card">
+                        <span class="stat-hero-label" data-i18n="statsTotalListening">Total Listening Time</span>
+                        <div class="stat-hero-row">
+                            <span class="stat-hero-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8">
+                                    <circle cx="12" cy="12" r="9"></circle>
+                                    <polyline points="12 7 12 12 15.5 14" stroke-linecap="round" stroke-linejoin="round"></polyline>
+                                </svg>
+                            </span>
+                            <span class="stat-hero-text">
+                                <span class="stat-hero-value" id="listened-time-value">0m</span>
+                                <span class="stat-hero-period" id="listened-time-period" data-i18n="thisMonth">This Month</span>
+                            </span>
+                        </div>
+                        <p class="stat-trend" id="listened-time-trend">
+                            <svg class="trend-arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <line x1="6" y1="18" x2="18" y2="6"></line>
+                                <polyline points="10 6 18 6 18 14"></polyline>
+                            </svg>
+                            <span class="trend-pct" id="listened-time-delta">0%</span>
+                            <span class="trend-note" data-i18n="statsVsLastMonth">from last month</span>
+                        </p>
+                    </div>
+
+                    <div class="stat-hero-card">
+                        <span class="stat-hero-label" data-i18n="statsEstSaved">Estimated Data Saved</span>
+                        <div class="stat-hero-row">
+                            <span class="stat-hero-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8">
+                                    <ellipse cx="12" cy="6" rx="8" ry="3"></ellipse>
+                                    <path d="M4 6v6c0 1.66 3.58 3 8 3s8-1.34 8-3V6"></path>
+                                    <path d="M4 12v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"></path>
+                                </svg>
+                            </span>
+                            <span class="stat-hero-text">
+                                <span class="stat-hero-value" id="data-saved-value">0 MB</span>
+                                <span class="stat-hero-period" id="data-saved-period" data-i18n="thisMonth">This Month</span>
+                            </span>
+                        </div>
+                        <p class="stat-trend" id="data-saved-trend">
+                            <svg class="trend-arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <line x1="6" y1="18" x2="18" y2="6"></line>
+                                <polyline points="10 6 18 6 18 14"></polyline>
+                            </svg>
+                            <span class="trend-pct" id="data-saved-delta">0%</span>
+                            <span class="trend-note" data-i18n="statsVsLastMonth">from last month</span>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="stats-block">
+                    <div class="stats-block-head">
+                        <h3 data-i18n="statsComparisonTitle">Data Usage Comparison</h3>
+                        <span class="stats-block-tag" id="stats-scope-tag" data-i18n="thisMonth">This Month</span>
+                    </div>
+                    <div class="compare-body">
+                        <div class="compare-bars">
+                            <span class="compare-label" data-i18n="statsNormalPlayback">Estimated 720p Playback</span>
+                            <span class="compare-track"><span class="compare-fill normal" id="compare-normal-fill"></span></span>
+                            <span class="compare-amount" id="compare-normal-value">0 MB</span>
+                            <span class="compare-label" data-i18n="audioMode">Audio Mode</span>
+                            <span class="compare-track"><span class="compare-fill audio" id="compare-audio-fill"></span></span>
+                            <span class="compare-amount" id="compare-audio-value">0 MB</span>
+                        </div>
+                        <div class="compare-badge">
+                            <span class="compare-badge-value" id="compare-savings-pct">0%</span>
+                            <span class="compare-badge-label" data-i18n="statsLessData">Less data used</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stats-block">
+                    <div class="stats-block-head">
+                        <h3 id="stats-listening-heading" data-i18n="statsListeningTitle">Listening Time</h3>
+                        <div class="stats-range-toggle" role="group" aria-labelledby="stats-listening-heading">
+                            <button type="button" class="stats-range-btn active" data-days="7" data-i18n="statsLast7Days" aria-pressed="true">Last 7 Days</button>
+                            <button type="button" class="stats-range-btn" data-days="30" data-i18n="statsLast30Days" aria-pressed="false">Last 30 Days</button>
+                        </div>
+                    </div>
+                    <div id="stats-week-chart" class="stats-chart" aria-describedby="stats-week-summary"></div>
+                    <p id="stats-week-summary" class="sr-only"></p>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon-wrapper">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                            </svg>
+                        </div>
+                        <div class="stat-info">
+                            <span class="stat-label" data-i18n="usedData">Used Data</span>
+                            <div class="stat-value" id="data-used-value">0 MB</div>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon-wrapper">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M3 18v-6a9 9 0 0 1 18 0v6"></path>
+                                <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path>
+                            </svg>
+                        </div>
+                        <div class="stat-info">
+                            <span class="stat-label" data-i18n="activeTime">Audio Mode Active</span>
+                            <div class="stat-value" id="active-time-value">0m</div>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon-wrapper">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="18" y1="20" x2="18" y2="10"></line>
+                                <line x1="12" y1="20" x2="12" y2="4"></line>
+                                <line x1="6" y1="20" x2="6" y2="14"></line>
+                            </svg>
+                        </div>
+                        <div class="stat-info">
+                            <span class="stat-label" data-i18n="statsDailyAverage">Daily Average</span>
+                            <div class="stat-value" id="daily-average-value">0m</div>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon-wrapper">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon points="12 3 14.6 8.6 20.8 9.4 16.3 13.6 17.5 19.7 12 16.7 6.5 19.7 7.7 13.6 3.2 9.4 9.4 8.6 12 3"></polygon>
+                            </svg>
+                        </div>
+                        <div class="stat-info">
+                            <span class="stat-label" data-i18n="statsBestDay">Best Day</span>
+                            <div class="stat-value" id="best-day-value">0m</div>
+                            <span class="stat-sub" id="best-day-date"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="stats-note" data-i18n="statsEstimateNote">Data figures are estimates based on 720p video, not measured network traffic.</p>
+                <p class="stats-note" data-i18n="statsCoverageNote">Lifetime totals start with retained history; previously removed days cannot be recovered.</p>
+            </div>
+        </div>
+        </div>
+    </div>
+
+    <!-- Listening tools live in an independent side navbar column beside #ta-app-stage. -->
+    <aside class="ta-hub ta-side-nav" id="ta-rail" aria-label="Listening tools">
+        <button type="button" class="ta-rail-brand" id="ta-banner-btn" aria-label="Explore listening tools">
+            <span class="ta-rail-crown" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"></path></svg>
+            </span>
+            <span class="ta-rail-wordmark">TOOLS</span>
+        </button>
+        <div class="ta-rail-divider" aria-hidden="true"></div>
+        <nav class="ta-rail-nav" aria-label="Listening tool shortcuts">
+            <button type="button" class="ta-rail-action" data-ta-capability="timestampBookmarks" data-ta-panel="ta-bookmarks-panel">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4V3Z"></path><path d="M9 8h6M9 12h4"></path></svg>
+                <span class="ta-rail-label" data-ta-i18n="proBookmarksTitle">Bookmarks &amp; notes</span>
+            </button>
+            <button type="button" class="ta-rail-action" data-ta-capability="sleepTimer" data-ta-panel="ta-timer-panel">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3.5 2"></path></svg>
+                <span class="ta-rail-label" data-ta-i18n="proTimerTitle">Sleep timer</span>
+            </button>
+            <button type="button" class="ta-rail-action" data-ta-capability="liveAudioStyle" data-ta-panel="ta-live-audio-style-panel">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h3l2-6 4 12 3-9 2 3h4"></path></svg>
+                <span class="ta-rail-label" data-ta-i18n="proLiveAudioStyle">Live audio style</span>
+            </button>
+            <button type="button" class="ta-rail-action" data-ta-capability="smartRules" data-ta-panel="ta-rules-panel">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4v16M12 4v16M19 4v16M2 9h6M9 15h6M16 8h6"></path></svg>
+                <span class="ta-rail-label" data-ta-i18n="proRulesTitle">Smart rules</span>
+            </button>
+            <button type="button" class="ta-rail-action" data-ta-capability="listeningQueue" data-ta-panel="ta-queue-panel">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h7M4 6h.01M4 12h.01M4 18h.01"></path></svg>
+                <span class="ta-rail-label" data-ta-i18n="proQueueTitle">Listening queue</span>
+            </button>
+            <button type="button" class="ta-rail-action" data-ta-capability="audioEnhancement" data-ta-panel="ta-audio-panel">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4M7 6v12M11 3v18M15 8v8M19 5v14"></path></svg>
+                <span class="ta-rail-label" data-ta-i18n="proAudioTitle">Audio profile</span>
+            </button>
+            <button type="button" class="ta-rail-action" data-ta-capability="advancedStats" data-ta-panel="ta-history-panel">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-6M12 20V5M19 20v-10"></path></svg>
+                <span class="ta-rail-label" data-ta-i18n="proHistoryTitle">Listening history</span>
+            </button>
+        </nav>
+        <button type="button" class="ta-rail-more" aria-label="Explore all listening tools" data-ta-open-hub>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1"></circle><circle cx="12" cy="12" r="1"></circle><circle cx="19" cy="12" r="1"></circle></svg>
+            <span class="ta-rail-label" data-i18n="proBannerExplore">Explore</span>
+        </button>
+    </aside>
+
+    <script src="src/core/core-schema.js"></script>
+    <script src="src/player/session-model.js"></script>
+    <script src="popup-panels.js"></script>
+    <script src="src/tools/tools-popup.js"></script>
+    <script src="src/tools/player-menu.js"></script>
+    <script src="src/tools/session-manager.js"></script>
+    <script src="src/tools/multi-player-dashboard.js"></script>
+    <script src="popup.js"></script>
+</body>
+
+</html>

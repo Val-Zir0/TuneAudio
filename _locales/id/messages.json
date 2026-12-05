@@ -1,0 +1,1406 @@
+{
+  "appName": {
+    "message": "TuneAudio",
+    "description": "Extension name"
+  },
+  "appDesc": {
+    "message": "Hemat kuota, tetap dengar audionya",
+    "description": "Short tagline shown in popup header"
+  },
+  "extDescription": {
+    "message": "Tingkatkan audio dengan equalizer 10-band, mode audio saja, dan alat mendengarkan bebas gangguan untuk YouTube dan YouTube Music.",
+    "description": "Extension description shown in Chrome Web Store"
+  },
+  "toggleCommand": {
+    "message": "Aktifkan atau nonaktifkan Mode Audio",
+    "description": "Keyboard shortcut command description"
+  },
+  "appearance": {
+    "message": "Tampilan",
+    "description": "Settings panel header"
+  },
+  "backgroundType": {
+    "message": "Jenis Latar",
+    "description": "Setting label for background type selection"
+  },
+  "color": {
+    "message": "Warna",
+    "description": "Background type option: color"
+  },
+  "image": {
+    "message": "Gambar",
+    "description": "Background type option: image"
+  },
+  "videoThumbnail": {
+    "message": "Thumbnail video",
+    "description": "Background type option: current video thumbnail"
+  },
+  "videoThumbnailHint": {
+    "message": "Gunakan thumbnail video yang sedang diputar. Thumbnail akan diperbarui otomatis saat video berubah.",
+    "description": "Hint for the video thumbnail background option"
+  },
+  "presets": {
+    "message": "Preset",
+    "description": "Label for preset color themes"
+  },
+  "customColor": {
+    "message": "Warna Kustom",
+    "description": "Label for custom color picker"
+  },
+  "imageUrl": {
+    "message": "URL Gambar",
+    "description": "Label for image URL input"
+  },
+  "apply": {
+    "message": "Terapkan",
+    "description": "Button text to apply image URL"
+  },
+  "imageHint": {
+    "message": "Gunakan tautan gambar HTTPS. Pemuatan menghubungi host tersebut; browser dapat menyinkronkan tautannya.",
+    "description": "Hint text for image URL input"
+  },
+  "audioOnly": {
+    "message": "Audio Saja",
+    "description": "Main toggle section header"
+  },
+  "statusOff": {
+    "message": "Klik untuk mengaktifkan",
+    "description": "Status text when audio mode is off"
+  },
+  "statusOn": {
+    "message": "Mode audio aktif",
+    "description": "Status text when audio mode is on"
+  },
+  "shortcut": {
+    "message": "Pintasan (klik untuk mengubah):",
+    "description": "Label for keyboard shortcut display"
+  },
+  "thisMonth": {
+    "message": "Bulan Ini",
+    "description": "Stats filter: current month"
+  },
+  "allTime": {
+    "message": "Sepanjang Waktu",
+    "description": "Stats filter: all time"
+  },
+  "usedData": {
+    "message": "Perkiraan Data Terpakai",
+    "description": "Label for used data statistic"
+  },
+  "savedData": {
+    "message": "Hemat vs 720p",
+    "description": "Label for data saved statistic"
+  },
+  "listenedTime": {
+    "message": "Didengarkan",
+    "description": "Label for listened time statistic"
+  },
+  "activeTime": {
+    "message": "Mode Audio Aktif",
+    "description": "Label for active time statistic"
+  },
+  "statsEmpty": {
+    "message": "Belum ada aktivitas mendengarkan pada periode ini. Aktifkan Mode Audio dan total Anda akan muncul di sini.",
+    "description": "Empty state for the selected statistics period"
+  },
+  "statsTotalListening": {
+    "message": "Total Waktu Mendengarkan",
+    "description": "Heading for total listening time"
+  },
+  "statsEstSaved": {
+    "message": "Perkiraan Kuota Dihemat",
+    "description": "Heading for estimated saved data"
+  },
+  "statsVsLastMonth": {
+    "message": "dibanding periode yang sama bulan lalu",
+    "description": "Label for month over month comparison"
+  },
+  "statsComparisonTitle": {
+    "message": "Perbandingan Pemakaian Kuota",
+    "description": "Heading for data usage comparison"
+  },
+  "statsNormalPlayback": {
+    "message": "Perkiraan Pemutaran 720p",
+    "description": "Label for estimated normal video usage"
+  },
+  "statsLessData": {
+    "message": "Perkiraan pengurangan",
+    "description": "Label beneath the data savings percentage"
+  },
+  "statsListeningTitle": {
+    "message": "Waktu Mendengarkan",
+    "description": "Heading for the weekly listening chart"
+  },
+  "statsLast7Days": {
+    "message": "7 Hari Terakhir",
+    "description": "Range label for the weekly chart"
+  },
+  "statsLast30Days": {
+    "message": "30 Hari Terakhir",
+    "description": "Range label for the monthly chart"
+  },
+  "statsDailyAverage": {
+    "message": "Rata-rata Harian",
+    "description": "Label for average listening on recorded days"
+  },
+  "statsBestDay": {
+    "message": "Hari Terbaik",
+    "description": "Label for the day with most listening"
+  },
+  "statsEstimateNote": {
+    "message": "Penghematan membandingkan waktu dengar berkualitas video rendah yang terdeteksi dengan perkiraan pemutaran 720p, bukan lalu lintas terukur. Waktu lama tanpa bukti kualitas tidak dihitung.",
+    "description": "Disclosure explaining how data statistics are estimated"
+  },
+  "estDataUsage": {
+    "message": "Perkiraan Pemakaian Kuota",
+    "description": "Table header for estimated data usage"
+  },
+  "quality": {
+    "message": "Kualitas",
+    "description": "Table column header: quality"
+  },
+  "usage": {
+    "message": "Pemakaian",
+    "description": "Table column header: usage"
+  },
+  "saved": {
+    "message": "Hemat",
+    "description": "Table column header: saved"
+  },
+  "audioMode": {
+    "message": "Mode Audio",
+    "description": "Quality row label for audio mode (144p)"
+  },
+  "developedBy": {
+    "message": "TuneAudio",
+    "description": "Footer developer credit"
+  },
+  "onlyYoutube": {
+    "message": "Hanya berfungsi pada video YouTube",
+    "description": "Message shown when not on YouTube"
+  },
+  "applied": {
+    "message": "Diterapkan!",
+    "description": "Confirmation message after applying image"
+  },
+  "timeH": {
+    "message": "j",
+    "description": "Time unit: hours"
+  },
+  "timeM": {
+    "message": "mnt",
+    "description": "Time unit: minutes"
+  },
+  "timeS": {
+    "message": "dtk",
+    "description": "Time unit: seconds"
+  },
+  "unitGB": {
+    "message": " GB",
+    "description": "Data unit: gigabytes"
+  },
+  "unitMB": {
+    "message": " MB",
+    "description": "Data unit: megabytes"
+  },
+  "activeTitle": {
+    "message": "Mode Audio Aktif",
+    "description": "Overlay title when audio mode is active"
+  },
+  "activeDesc": {
+    "message": "Menghemat kuota Anda",
+    "description": "Overlay description when audio mode is active"
+  },
+  "playbackSpeed": {
+    "message": "Kecepatan Pemutaran",
+    "description": "Label for playback speed control"
+  },
+  "restoreQualityLabel": {
+    "message": "Kualitas saat dinonaktifkan:",
+    "description": "Label for default restore quality option"
+  },
+  "qualityAuto": {
+    "message": "Otomatis",
+    "description": "Dropdown option for automatic/adaptive quality"
+  },
+  "savedVsDynamic": {
+    "message": "Hemat vs $1",
+    "description": "Dynamic label for data saved statistic vs user restore quality choice"
+  },
+  "speedNormal": {
+    "message": "Normal",
+    "description": "Label for normal speed (1x)"
+  },
+  "noVideo": {
+    "message": "Tidak Ada Video Diputar",
+    "description": "Message shown when no video is currently active"
+  },
+  "reviewPromptTitle": {
+    "message": "Suka dengan TuneAudio?",
+    "description": "Review prompt heading"
+  },
+  "reviewPromptBody": {
+    "message": "Ulasan singkat membantu orang lain menemukannya.",
+    "description": "Review prompt body text"
+  },
+  "reviewPromptRate": {
+    "message": "Beri Nilai",
+    "description": "Review prompt confirm button"
+  },
+  "reviewPromptLater": {
+    "message": "Nanti saja",
+    "description": "Review prompt dismiss button"
+  },
+  "language": {
+    "message": "Bahasa",
+    "description": "Tooltip for the language selector"
+  },
+  "support": {
+    "message": "Dukung",
+    "description": "Tooltip for the support/donate button"
+  },
+  "settings": {
+    "message": "Pengaturan",
+    "description": "Tooltip for the settings button"
+  },
+  "themeDefault": {
+    "message": "Bawaan",
+    "description": "Tooltip for the default theme swatch"
+  },
+  "themeSunset": {
+    "message": "Senja",
+    "description": "Tooltip for the sunset theme swatch"
+  },
+  "themeOcean": {
+    "message": "Samudra",
+    "description": "Tooltip for the ocean theme swatch"
+  },
+  "themeMidnight": {
+    "message": "Tengah Malam",
+    "description": "Tooltip for the midnight theme swatch"
+  },
+  "themeFire": {
+    "message": "Api",
+    "description": "Tooltip for the fire theme swatch"
+  },
+  "themeMinimalDark": {
+    "message": "Gelap Minimalis",
+    "description": "Tooltip for the minimal dark theme swatch"
+  },
+  "restoreQualityTooltip": {
+    "message": "Kualitas Pemulihan Bawaan",
+    "description": "Tooltip for the restore quality dropdown"
+  },
+  "rewind10": {
+    "message": "Mundur 10 dtk",
+    "description": "Tooltip for the rewind 10 seconds button"
+  },
+  "playPause": {
+    "message": "Putar/Jeda",
+    "description": "Tooltip for the play/pause button"
+  },
+  "forward10": {
+    "message": "Maju 10 dtk",
+    "description": "Tooltip for the forward 10 seconds button"
+  },
+  "volume": {
+    "message": "Volume",
+    "description": "Tooltip for the volume dropdown"
+  },
+  "viewStats": {
+    "message": "Lihat Statistik",
+    "description": "Button label to open dedicated statistics page"
+  },
+  "statsTitle": {
+    "message": "Statistik Penggunaan",
+    "description": "Title of the dedicated statistics page"
+  },
+  "backToPopup": {
+    "message": "Tutup",
+    "description": "Button to close stats page or return"
+  },
+  "proListeningTitle": {
+    "message": "Alat mendengarkan"
+  },
+  "proAudioTitle": {
+    "message": "Profil audio"
+  },
+  "proAudioEnable": {
+    "message": "Peningkatan audio"
+  },
+  "proAudioEnableHint": {
+    "message": "Atur suara pemutar YouTube yang dipilih."
+  },
+  "proAudioPreset": {
+    "message": "Preset suara"
+  },
+  "proAudioPresetNeutral": {
+    "message": "Netral"
+  },
+  "proAudioPresetSpeech": {
+    "message": "Ucapan"
+  },
+  "proAudioPresetCustom": {
+    "message": "Kustom"
+  },
+  "proAudioEqualizer": {
+    "message": "Equalizer 10-band"
+  },
+  "proAudioEqualizerHint": {
+    "message": "Atur tiap frekuensi dari −12 hingga +12 dB."
+  },
+  "proAudioBass": {
+    "message": "Penguat bas"
+  },
+  "proAudioBoost": {
+    "message": "Volume ekstra"
+  },
+  "proAudioBoostWarning": {
+    "message": "Penguatan tinggi dapat menyebabkan distorsi. Mulai rendah."
+  },
+  "proAudioMono": {
+    "message": "Mono"
+  },
+  "proAudioMonoHint": {
+    "message": "Gabungkan kanal kiri dan kanan"
+  },
+  "proAudioNormalize": {
+    "message": "Perataan ucapan"
+  },
+  "proAudioNormalizeHint": {
+    "message": "Seimbangkan ucapan pelan dan keras"
+  },
+  "proAudioBypass": {
+    "message": "Lewati efek"
+  },
+  "proAudioBypassHint": {
+    "message": "Dengar audio biasa tanpa kehilangan pengaturan"
+  },
+  "proAudioVisualizerHint": {
+    "message": "Menggunakan audio asli pemutar setelah Anda berinteraksi dengan video."
+  },
+  "proAudioSave": {
+    "message": "Simpan profil"
+  },
+  "proAudioReset": {
+    "message": "Reset profil"
+  },
+  "proAudioSaved": {
+    "message": "Profil audio disimpan. Berinteraksilah sekali dengan video untuk mengaktifkannya."
+  },
+  "proTimerTitle": {
+    "message": "Pengatur waktu tidur"
+  },
+  "proRulesTitle": {
+    "message": "Aturan pintar"
+  },
+  "proAppearanceTitle": {
+    "message": "Tampilan mendengarkan"
+  },
+  "proHistoryTitle": {
+    "message": "Riwayat mendengarkan"
+  },
+  "proQueueTitle": {
+    "message": "Antrean mendengarkan"
+  },
+  "proStatusAvailable": {
+    "message": "Tersedia"
+  },
+  "proEmptyState": {
+    "message": "Belum ada item tersimpan."
+  },
+  "proErrorInvalidInput": {
+    "message": "Periksa nilai lalu coba lagi."
+  },
+  "proErrorStaleRevision": {
+    "message": "Data berubah di tempat lain. Tinjau versi tersimpan terbaru."
+  },
+  "proErrorStaleTarget": {
+    "message": "Pemutar yang dipilih berubah. Pilih lagi."
+  },
+  "proErrorSaveFailed": {
+    "message": "Tidak dapat menyimpan. Data sebelumnya tidak berubah."
+  },
+  "proErrorContextGone": {
+    "message": "Ekstensi diperbarui. Buka kembali panel ini."
+  },
+  "proTimerTarget": {
+    "message": "Pemutar"
+  },
+  "proTimerMode": {
+    "message": "Berhenti setelah"
+  },
+  "proTimerDuration": {
+    "message": "Durasi"
+  },
+  "proTimerVideo": {
+    "message": "Video terbatas saat ini"
+  },
+  "proTimerPlaylist": {
+    "message": "Playlist terbatas saat ini"
+  },
+  "proTimerMinutes": {
+    "message": "Menit (1–1440)"
+  },
+  "proTimerFade": {
+    "message": "Redupkan selama sepuluh detik terakhir"
+  },
+  "proTimerBoundaryHint": {
+    "message": "Mode batas memerlukan pemutaran terbatas yang terverifikasi."
+  },
+  "proTimerSet": {
+    "message": "Atur atau ganti timer"
+  },
+  "proTimerCancel": {
+    "message": "Batalkan timer"
+  },
+  "proTimerActive": {
+    "message": "Timer aktif untuk pemutar ini."
+  },
+  "proTimerInactive": {
+    "message": "Tidak ada timer aktif untuk pemutar ini."
+  },
+  "proTimerSaved": {
+    "message": "Timer disimpan."
+  },
+  "proTimerCancelled": {
+    "message": "Timer dibatalkan."
+  },
+  "proTimerRemaining": {
+    "message": "Berhenti dalam {time}."
+  },
+  "proTimerAtVideoEnd": {
+    "message": "Berhenti saat video ini selesai."
+  },
+  "proRetainedHeading": {
+    "message": "Data tersimpan"
+  },
+  "proDeleteSaved": {
+    "message": "Hapus data tersimpan"
+  },
+  "proDeleted": {
+    "message": "Dihapus."
+  },
+  "proSaved": {
+    "message": "Disimpan."
+  },
+  "proRulesIntro": {
+    "message": "Aturan berjalan berurutan. Aturan aktif pertama yang cocok dengan video yang menang."
+  },
+  "proRulesCriterion": {
+    "message": "Cocokkan berdasarkan"
+  },
+  "proRulesKindChannel": {
+    "message": "Kanal"
+  },
+  "proRulesKindPlaylist": {
+    "message": "Daftar putar"
+  },
+  "proRulesKindTitle": {
+    "message": "Kata dalam judul"
+  },
+  "proRulesValue": {
+    "message": "Nilai"
+  },
+  "proRulesAction": {
+    "message": "Maka"
+  },
+  "proRulesAudioOn": {
+    "message": "Aktifkan mode audio"
+  },
+  "proRulesAudioOff": {
+    "message": "Matikan mode audio"
+  },
+  "proRulesAdd": {
+    "message": "Tambah aturan"
+  },
+  "proRulesEnabledLabel": {
+    "message": "Aktif"
+  },
+  "proRulesMoveUp": {
+    "message": "Naikkan"
+  },
+  "proRulesMoveDown": {
+    "message": "Turunkan"
+  },
+  "proRulesRemove": {
+    "message": "Hapus aturan"
+  },
+  "proRulesEmpty": {
+    "message": "Belum ada aturan."
+  },
+  "proRulesApplied": {
+    "message": "Diterapkan pada video saat ini"
+  },
+  "proRulesUseCurrent": {
+    "message": "Gunakan video ini"
+  },
+  "proRulesPlaceholderChannel": {
+    "message": "ID atau tautan saluran"
+  },
+  "proRulesPlaceholderPlaylist": {
+    "message": "ID atau tautan playlist"
+  },
+  "proRulesPlaceholderTitle": {
+    "message": "Kata yang dicari, mis. podcast"
+  },
+  "proRulesDuplicate": {
+    "message": "Aturan itu sudah ada."
+  },
+  "proRulesInvalidId": {
+    "message": "Gunakan ID saluran atau playlist, tautan youtube.com/channel/…, atau tautan playlist."
+  },
+  "proRulesManualOverride": {
+    "message": "Anda mengubah video ini secara manual, jadi tidak ada aturan yang diterapkan."
+  },
+  "proSpeedTitle": {
+    "message": "Kecepatan kanal yang diingat"
+  },
+  "proSpeedChannel": {
+    "message": "Kanal"
+  },
+  "proSpeedValue": {
+    "message": "Kecepatan"
+  },
+  "proSpeedSave": {
+    "message": "Simpan kecepatan kanal"
+  },
+  "proSpeedClear": {
+    "message": "Hapus kecepatan tersimpan"
+  },
+  "proSpeedFallback": {
+    "message": "Kanal tanpa kecepatan tersimpan memakai kecepatan normal Anda."
+  },
+  "proSpeedNoChannel": {
+    "message": "Tidak ada kanal yang teridentifikasi untuk pemutar terpilih."
+  },
+  "proAppearanceTier": {
+    "message": "Tema"
+  },
+  "proAppearanceFree": {
+    "message": "Tetap pakai tema gratis"
+  },
+  "proAppearancePremium": {
+    "message": "Gunakan preset visual"
+  },
+  "proAppearancePreset": {
+    "message": "Preset visual"
+  },
+  "proAppearanceArtwork": {
+    "message": "Tampilkan gambar yang sudah ada di halaman"
+  },
+  "proAppearanceArtworkNote": {
+    "message": "Tidak ada yang diunduh. Jika halaman belum punya gambar, latar bawaan yang dipakai."
+  },
+  "proAppearanceBlur": {
+    "message": "Buramkan latar"
+  },
+  "proAppearanceGlass": {
+    "message": "Panel kaca buram"
+  },
+  "proAppearanceVisualization": {
+    "message": "Gaya audio langsung"
+  },
+  "proLiveAudioStyle": {
+    "message": "Gaya audio langsung"
+  },
+  "proLiveAudioStyleDesc": {
+    "message": "Gaya overlay yang responsif terhadap audio"
+  },
+  "proLiveAudioStyleChoice": {
+    "message": "Gaya"
+  },
+  "proLiveAudioStyleSave": {
+    "message": "Simpan gaya langsung"
+  },
+  "proLiveAudioStyleSaved": {
+    "message": "Gaya audio langsung disimpan. Klik halaman YouTube sekali untuk memulainya."
+  },
+  "proLiveAudioStyleReset": {
+    "message": "Atur ulang gaya"
+  },
+  "proVisualizationNone": {
+    "message": "Tidak ada"
+  },
+  "proVisualizationSpectrum": {
+    "message": "Spektrum"
+  },
+  "proVisualizationWaveform": {
+    "message": "Bentuk gelombang"
+  },
+  "proVisualizationRadial": {
+    "message": "Radial"
+  },
+  "proVisualizationMirror": {
+    "message": "Spektrum cermin"
+  },
+  "proVisualizationPulse": {
+    "message": "Cincin berdenyut"
+  },
+  "proVisualizationRibbon": {
+    "message": "Pita audio"
+  },
+  "proVisualizationAurora": {
+    "message": "Aurora"
+  },
+  "proVisualizationHalo": {
+    "message": "Halo"
+  },
+  "proAnalysisUnavailable": {
+    "message": "Gaya audio langsung dimatikan di versi ini. Preset statis di bawah tetap berfungsi."
+  },
+  "proAppearanceSave": {
+    "message": "Simpan tampilan"
+  },
+  "proAppearanceReset": {
+    "message": "Setel ulang tampilan"
+  },
+  "proAppearanceKeepsChoice": {
+    "message": "Kembali ke tema standar tetap menyimpan preset visual Anda."
+  },
+  "proHistoryEnable": {
+    "message": "Rekam riwayat mendengarkan terperinci di perangkat ini"
+  },
+  "proHistoryOptInNote": {
+    "message": "Mati secara bawaan. Semuanya tetap di perangkat ini dan disimpan 365 hari."
+  },
+  "proHistoryFrom": {
+    "message": "Dari"
+  },
+  "proHistoryTo": {
+    "message": "Sampai"
+  },
+  "proHistoryRange": {
+    "message": "Rentang tanggal"
+  },
+  "proHistoryRange7": {
+    "message": "7 hari"
+  },
+  "proHistoryRange30": {
+    "message": "30 hari"
+  },
+  "proHistoryRange90": {
+    "message": "90 hari"
+  },
+  "proHistoryRange365": {
+    "message": "1 tahun"
+  },
+  "proHistoryActiveDays": {
+    "message": "Hari aktif"
+  },
+  "proHistoryEmptyOff": {
+    "message": "Aktifkan perekaman di atas untuk mulai membangun riwayat mendengarkan."
+  },
+  "proHistoryByDay": {
+    "message": "Per hari"
+  },
+  "proHistoryByChannel": {
+    "message": "Per kanal"
+  },
+  "proHistoryListened": {
+    "message": "Didengarkan"
+  },
+  "proHistorySaved": {
+    "message": "Perkiraan data yang dihemat"
+  },
+  "proHistoryEstimateNote": {
+    "message": "Angka penghematan adalah perkiraan, bukan trafik jaringan terukur."
+  },
+  "proHistoryUnknownChannel": {
+    "message": "Kanal tidak diketahui"
+  },
+  "proHistoryLegacyBasis": {
+    "message": "Tanggal bertanda UTC berasal dari total sebelumnya dan memakai hari UTC."
+  },
+  "proHistoryEmptyRange": {
+    "message": "Tidak ada aktivitas mendengarkan dalam rentang ini."
+  },
+  "proHistoryGaps": {
+    "message": "Beberapa hari dalam rentang ini tidak punya catatan."
+  },
+  "proHistoryExport": {
+    "message": "Ekspor CSV"
+  },
+  "proHistoryClear": {
+    "message": "Hapus riwayat mendengarkan terperinci"
+  },
+  "proHistoryClearNote": {
+    "message": "Ini hanya menghapus riwayat terperinci. Total Anda yang ada tetap sama."
+  },
+  "proGoalTitle": {
+    "message": "Target penghematan"
+  },
+  "proGoalTarget": {
+    "message": "Target dalam MB"
+  },
+  "proGoalSave": {
+    "message": "Simpan target"
+  },
+  "proGoalDelete": {
+    "message": "Hapus target"
+  },
+  "proGoalReached": {
+    "message": "Target tercapai"
+  },
+  "proGoalProgress": {
+    "message": "Kemajuan"
+  },
+  "proGoalIncomplete": {
+    "message": "Sebagian rentang target ini tidak punya riwayat tercatat."
+  },
+  "proHistoryExported": {
+    "message": "Ekspor siap."
+  },
+  "proQueueAddCurrent": {
+    "message": "Tambahkan video saat ini"
+  },
+  "proQueueLink": {
+    "message": "Tautan video"
+  },
+  "proQueueAddLink": {
+    "message": "Tambah tautan"
+  },
+  "proQueueBadLink": {
+    "message": "Itu bukan tautan satu video YouTube. Tidak ada yang ditambahkan."
+  },
+  "proQueueEmpty": {
+    "message": "Antrean kosong."
+  },
+  "proQueueResume": {
+    "message": "Putar antrean"
+  },
+  "proQueueSkip": {
+    "message": "Lewati ke berikutnya"
+  },
+  "proQueuePause": {
+    "message": "Jeda antrean"
+  },
+  "proQueueClear": {
+    "message": "Kosongkan antrean mendengarkan"
+  },
+  "proQueueRemove": {
+    "message": "Hapus dari antrean"
+  },
+  "proQueueCurrent": {
+    "message": "Sedang diputar"
+  },
+  "proQueueNext": {
+    "message": "Berikutnya"
+  },
+  "proQueuePausedEnded": {
+    "message": "Antrean berhenti setelah item terakhirnya."
+  },
+  "proQueuePausedUnavailable": {
+    "message": "Video itu tidak bisa dibuka. Lewati atau hapus."
+  },
+  "proQueuePausedManual": {
+    "message": "Anda pindah ke tempat lain, jadi antrean dijeda di posisi tersimpannya."
+  },
+  "proQueueNeedsResume": {
+    "message": "Antrean tersimpan tidak pernah mulai sendiri. Tekan Putar antrean saat Anda mau."
+  },
+  "proQueueNoVideo": {
+    "message": "Tidak ada video yang teridentifikasi untuk pemutar terpilih."
+  },
+  "proHistoryDate": {
+    "message": "Tanggal"
+  },
+  "proHubSubtitle": {
+    "message": "Jelajahi semua fitur dan tingkatkan pengalaman mendengarkan"
+  },
+  "proAudioDesc": {
+    "message": "Profil audio khusus"
+  },
+  "proTimerDesc": {
+    "message": "Pengatur waktu tidur"
+  },
+  "proRulesDesc": {
+    "message": "Aturan pintar"
+  },
+  "proAppearanceDesc": {
+    "message": "Tampilan mendengarkan nyaman"
+  },
+  "proQueueDesc": {
+    "message": "Antrean putar"
+  },
+  "proHistoryDesc": {
+    "message": "Riwayat mendengarkan"
+  },
+  "getProAction": {
+    "message": "Jelajahi Alat TuneAudio"
+  },
+  "proHubSupport": {
+    "message": "Semua alat mendengarkan tersedia langsung dan gratis selamanya"
+  },
+  "proBannerTitle": {
+    "message": "Alat TuneAudio"
+  },
+  "proBannerBadge": {
+    "message": "7 Alat Bawaan"
+  },
+  "proBannerExplore": {
+    "message": "Jelajahi"
+  },
+  "proBookmarksSearch": {
+    "message": "Cari penanda"
+  },
+  "proBookmarksOpen": {
+    "message": "Buka"
+  },
+  "proBookmarksSaveEdit": {
+    "message": "Simpan catatan"
+  },
+  "proBookmarksDelete": {
+    "message": "Hapus"
+  },
+  "proBookmarksClear": {
+    "message": "Hapus semua penanda"
+  },
+  "proBookmarksExportCsv": {
+    "message": "Ekspor CSV"
+  },
+  "proBookmarksExportMarkdown": {
+    "message": "Ekspor Markdown"
+  },
+  "proBookmarksUpdated": {
+    "message": "Catatan diperbarui."
+  },
+  "proBookmarksDeleted": {
+    "message": "Penanda dihapus."
+  },
+  "proBookmarksExported": {
+    "message": "Ekspor siap."
+  },
+  "proBookmarksNoTarget": {
+    "message": "Buka dahulu video YouTube terbatas yang didukung."
+  },
+  "proBookmarksChannel": {
+    "message": "Saluran"
+  },
+  "proBookmarksMarkdownTitle": {
+    "message": "Penanda TuneAudio"
+  },
+  "proBookmarkPageJump": {
+    "message": "Lompat ke momen ini"
+  },
+  "proBookmarkPageNoNote": {
+    "message": "Tanpa catatan"
+  },
+  "proBookmarkPageEdit": {
+    "message": "Edit catatan"
+  },
+  "proBookmarkPageConfirmDelete": {
+    "message": "Hapus?"
+  },
+  "proBookmarkPageCancel": {
+    "message": "Batal"
+  },
+  "proBookmarkPageHint": {
+    "message": "Enter untuk menyimpan · Shift+Enter untuk baris baru"
+  },
+  "proBookmarksTitle": {
+    "message": "Penanda & catatan"
+  },
+  "proBookmarksDesc": {
+    "message": "Simpan momen dari linimasa video"
+  },
+  "proBookmarksSearchPlaceholder": {
+    "message": "Cari judul, channel, atau catatan"
+  },
+  "proBookmarksEmpty": {
+    "message": "Tidak ada penanda yang cocok dengan pencarian Anda."
+  },
+  "proBookmarksSaved": {
+    "message": "Penanda disimpan."
+  },
+  "proBookmarksShortcutHint": {
+    "message": "Tandai momen saat ini sambil menonton:"
+  },
+  "proBookmarkPageAdd": {
+    "message": "Penanda atau catatan"
+  },
+  "addNoteCommand": {
+    "message": "Tandai momen saat ini"
+  },
+  "proBookmarksHowTo": {
+    "message": "Cara menggunakan"
+  },
+  "proBookmarksStepHover": {
+    "message": "Di video YouTube mana pun, arahkan kursor ke bilah progres lalu pilih “Penanda atau catatan”."
+  },
+  "proBookmarksStepNote": {
+    "message": "Tambahkan catatan jika mau, lalu tekan Enter. Sebuah tanda muncul di linimasa."
+  },
+  "proBookmarksStepMarker": {
+    "message": "Nanti, arahkan kursor ke tanda untuk kembali ke momen itu, mengedit catatan, atau menghapusnya."
+  },
+  "proBookmarksShortcutTitle": {
+    "message": "Pintasan keyboard"
+  },
+  "proBookmarksShortcutUnset": {
+    "message": "Belum ada pintasan yang ditetapkan. Tetapkan satu untuk menandai momen saat ini tanpa mouse."
+  },
+  "proBookmarksShortcutChange": {
+    "message": "Ubah"
+  },
+  "proBookmarksWithoutAudioMode": {
+    "message": "Tetap tersedia saat Mode Audio mati"
+  },
+  "proBookmarksWithoutAudioModeHint": {
+    "message": "Tampilkan penanda linimasa dan pintasan di setiap video, tidak hanya dalam Mode Audio."
+  },
+  "proBookmarksByVideo": {
+    "message": "Video Anda"
+  },
+  "proBookmarksNone": {
+    "message": "Belum ada penanda. Arahkan kursor ke linimasa video untuk menambahkan yang pertama."
+  },
+  "proBookmarksCount": {
+    "message": "{count} penanda"
+  },
+  "proBookmarksCountOne": {
+    "message": "1 penanda"
+  },
+  "proBookmarksVideoCount": {
+    "message": "{count} video"
+  },
+  "proBookmarksVideoCountOne": {
+    "message": "1 video"
+  },
+  "proBookmarksManageVideo": {
+    "message": "Kelola catatan video ini"
+  },
+  "proBookmarksOpenManager": {
+    "message": "Buka pengelola catatan"
+  },
+  "proBookmarkPageNewTitle": {
+    "message": "Penanda"
+  },
+  "proBookmarkPageNotePlaceholder": {
+    "message": "Tambahkan catatan (opsional)"
+  },
+  "proBookmarkPageSave": {
+    "message": "Simpan penanda"
+  },
+  "proNotesDocTitle": {
+    "message": "Penanda & catatan · TuneAudio"
+  },
+  "proNotesSubtitle": {
+    "message": "Setiap momen yang Anda simpan, dikelompokkan per video."
+  },
+  "proNotesExportAll": {
+    "message": "Ekspor semua"
+  },
+  "proNotesSummary": {
+    "message": "Ringkasan"
+  },
+  "proNotesStatVideos": {
+    "message": "Video"
+  },
+  "proNotesStatBookmarks": {
+    "message": "Penanda"
+  },
+  "proNotesStatNoted": {
+    "message": "Dengan catatan"
+  },
+  "proNotesShortcutNone": {
+    "message": "Belum ditetapkan"
+  },
+  "proNotesSort": {
+    "message": "Urutkan video"
+  },
+  "proNotesSortRecent": {
+    "message": "Baru diperbarui"
+  },
+  "proNotesSortCount": {
+    "message": "Penanda terbanyak"
+  },
+  "proNotesSortTitle": {
+    "message": "Judul (A–Z)"
+  },
+  "proNotesEmptyTitle": {
+    "message": "Belum ada penanda"
+  },
+  "proNotesEmptyBody": {
+    "message": "Penanda ditambahkan langsung di pemutar YouTube, jadi selalu tepat di momennya."
+  },
+  "proNotesPrivacy": {
+    "message": "Penanda dan catatan hanya disimpan di browser ini."
+  },
+  "proNotesSelectVideo": {
+    "message": "Pilih video untuk melihat penandanya."
+  },
+  "proNotesBack": {
+    "message": "Kembali ke video"
+  },
+  "proNotesFirstSaved": {
+    "message": "Pertama disimpan"
+  },
+  "proNotesOpenVideo": {
+    "message": "Buka di YouTube"
+  },
+  "proNotesExport": {
+    "message": "Ekspor"
+  },
+  "proNotesConfirm": {
+    "message": "Klik lagi untuk mengonfirmasi"
+  },
+  "proNotesDeleteVideo": {
+    "message": "Hapus penanda video ini"
+  },
+  "proNotesFiltered": {
+    "message": "Menampilkan {shown} dari {total} penanda"
+  },
+  "proNotesClearSearch": {
+    "message": "Hapus pencarian"
+  },
+  "proNotesEditHint": {
+    "message": "Ctrl/⌘ + Enter untuk menyimpan · Esc untuk batal"
+  },
+  "proNotesSaved": {
+    "message": "Disimpan"
+  },
+  "proNotesEdited": {
+    "message": "Diedit"
+  },
+  "proNotesAddNote": {
+    "message": "Tambahkan catatan"
+  },
+  "proNotesCopyLink": {
+    "message": "Salin tautan"
+  },
+  "proNotesCopied": {
+    "message": "Tautan disalin."
+  },
+  "proNotesVideoDeleted": {
+    "message": "Penanda video dihapus."
+  },
+  "proQueueEmptyHint": {
+    "message": "Tambahkan video yang sedang Anda tonton, atau tempel tautan."
+  },
+  "proQueueLinkedVideo": {
+    "message": "Video dari tautan"
+  },
+  "proQueueStateReady": {
+    "message": "Siap diputar"
+  },
+  "proQueueStatePaused": {
+    "message": "Dijeda"
+  },
+  "proQueueStateFinished": {
+    "message": "Selesai"
+  },
+  "proQueuePosition": {
+    "message": "{index} dari {count}"
+  },
+  "proQueueResumeAction": {
+    "message": "Lanjutkan"
+  },
+  "proQueuePlaysIn": {
+    "message": "Diputar di"
+  },
+  "proQueueNoPlayer": {
+    "message": "Buka video YouTube di sebuah tab untuk memutar antrean di sana."
+  },
+  "proQueueCount": {
+    "message": "{count} video"
+  },
+  "proQueueCountOne": {
+    "message": "1 video"
+  },
+  "proQueueAddTitle": {
+    "message": "Tambahkan ke antrean"
+  },
+  "proQueueLinkPlaceholder": {
+    "message": "Tempel tautan YouTube atau ID video"
+  },
+  "proQueueAdded": {
+    "message": "Ditambahkan ke antrean."
+  },
+  "proQueueRemoved": {
+    "message": "Dihapus dari antrean."
+  },
+  "proQueueItemsTitle": {
+    "message": "Dalam antrean"
+  },
+  "proQueueAlreadyIn": {
+    "message": "Sudah ada di antrean"
+  },
+  "proQueueDuplicate": {
+    "message": "Video itu sudah ada di antrean."
+  },
+  "proQueueLookingUp": {
+    "message": "Mencari video…"
+  },
+  "qualityLow": {
+    "message": "Kualitas video rendah terdeteksi"
+  },
+  "qualityHigh": {
+    "message": "Video disembunyikan; kualitas di atas 144p"
+  },
+  "qualityUnknown": {
+    "message": "Video disembunyikan; kualitas belum dikonfirmasi"
+  },
+  "statsCoverageNote": {
+    "message": "Total dimulai dari riwayat tersimpan; hari yang sudah dihapus tidak dapat dipulihkan. Grafik mencakup 90 hari terakhir."
+  },
+  "playerNone": {
+    "message": "Buka video YouTube untuk memulai."
+  },
+  "playerConnecting": {
+    "message": "Menghubungkan ke pemutar YouTube…"
+  },
+  "playerUnavailable": {
+    "message": "Pemutar tidak tersedia. Buka video dan coba lagi."
+  },
+  "openYoutube": {
+    "message": "Buka YouTube"
+  },
+  "retryPlayer": {
+    "message": "Coba lagi"
+  },
+  "embedSupportHint": {
+    "message": "Pemutar tersemat mengikuti pengaturan Mode Audio tersimpan. Kontrol popup bekerja di tab YouTube dan YouTube Music."
+  },
+  "playerTarget": {
+    "message": "Pemutar"
+  },
+  "imageInvalid": {
+    "message": "Masukkan tautan gambar HTTPS yang valid tanpa nama pengguna atau sandi."
+  },
+  "setShortcut": {
+    "message": "Atur pintasan",
+    "description": "Label shown when no keyboard shortcut is assigned"
+  },
+  "playerMenuOptions": {
+    "message": "Opsi pemutar"
+  },
+  "playerMenuSleepTimer": {
+    "message": "Pengatur Waktu Tidur"
+  },
+  "playerMenuAddBookmark": {
+    "message": "Tambah Penanda"
+  },
+  "playerMenuRepeatMode": {
+    "message": "Mode Ulang"
+  },
+  "playerMenuAudioInfo": {
+    "message": "Informasi Audio"
+  },
+  "playerMenuRepeatOff": {
+    "message": "Mati"
+  },
+  "playerMenuRepeatOne": {
+    "message": "Satu"
+  },
+  "playerMenuRepeatOneActive": {
+    "message": "Ulangi Satu aktif"
+  },
+  "playerMenuRepeatOffActive": {
+    "message": "Pengulangan mati"
+  },
+  "playerMenuTimerRemaining": {
+    "message": "Sisa"
+  },
+  "playerMenuTimerCancel": {
+    "message": "Batal"
+  },
+  "playerMenuMinutesShort": {
+    "message": "mnt"
+  },
+  "playerMenuCustomMinutes": {
+    "message": "Kustom (mnt)"
+  },
+  "playerMenuTimerSet": {
+    "message": "Atur"
+  },
+  "playerMenuTimerStarted": {
+    "message": "Pengatur waktu diatur $1 mnt"
+  },
+  "playerMenuTimerInvalid": {
+    "message": "Masukkan 1–720 menit"
+  },
+  "playerMenuBookmarkSaved": {
+    "message": "Ditandai pada $1"
+  },
+  "playerMenuBookmarkDuplicate": {
+    "message": "Sudah ditandai pada $1"
+  },
+  "playerMenuBookmarkNoVideo": {
+    "message": "Tidak ada video aktif"
+  },
+  "playerMenuInfoTitle": {
+    "message": "Judul"
+  },
+  "playerMenuInfoChannel": {
+    "message": "Channel"
+  },
+  "playerMenuInfoPosition": {
+    "message": "Posisi"
+  },
+  "playerMenuInfoSpeed": {
+    "message": "Kecepatan"
+  },
+  "playerMenuInfoVolume": {
+    "message": "Volume"
+  },
+  "playerMenuInfoPlatform": {
+    "message": "Platform"
+  },
+  "playerMenuInfoStatus": {
+    "message": "Status"
+  },
+  "playerMenuInfoVideoId": {
+    "message": "ID Video"
+  },
+  "playerMenuStatusPlaying": {
+    "message": "Diputar"
+  },
+  "playerMenuStatusPaused": {
+    "message": "Dijeda"
+  },
+  "playerMenuMuted": {
+    "message": "Dibisukan"
+  },
+  "playerMenuCopyId": {
+    "message": "Salin ID"
+  },
+  "playerMenuCopyUrl": {
+    "message": "Salin URL"
+  },
+  "playerMenuCopied": {
+    "message": "Disalin"
+  },
+  "mpActivePlayers": {
+    "message": "Pemutar Aktif"
+  },
+  "mpRefreshPlayers": {
+    "message": "Segarkan pemutar"
+  },
+  "mpNoActivePlayers": {
+    "message": "Tidak ada pemutar YouTube atau YouTube Music aktif"
+  },
+  "mpOpenTab": {
+    "message": "Buka Tab"
+  },
+  "mpToggleCollapse": {
+    "message": "Alihkan tampilan ringkas"
+  },
+  "mpStatusBuffering": {
+    "message": "Memuat"
+  },
+  "mpStatusUnavailable": {
+    "message": "Tidak tersedia"
+  },
+  "mpPrevious": {
+    "message": "Sebelumnya"
+  },
+  "mpNext": {
+    "message": "Berikutnya"
+  },
+  "mpUnsupportedControl": {
+    "message": "Tidak tersedia di pemutar ini"
+  },
+  "smPlayerSessions": {
+    "message": "Sesi Pemutar"
+  },
+  "smEnabled": {
+    "message": "Aktif"
+  },
+  "smDisabled": {
+    "message": "Nonaktif"
+  },
+  "smTabLabel": {
+    "message": "Tab"
+  },
+  "smGlobalOffBadge": {
+    "message": "Global OFF"
+  },
+  "smToggleSession": {
+    "message": "Alihkan TuneAudio untuk sesi ini"
+  },
+  "smSessionDisabledNotice": {
+    "message": "TuneAudio dinonaktifkan untuk sesi ini."
+  },
+  "smGlobalDisabledNotice": {
+    "message": "TuneAudio dinonaktifkan secara global."
+  },
+  "smEnableSession": {
+    "message": "Aktifkan"
+  },
+  "smEnableGlobal": {
+    "message": "Aktifkan TuneAudio"
+  },
+  "smQualityControl": {
+    "message": "Kualitas"
+  },
+  "smQualityOriginal": {
+    "message": "Asli"
+  },
+  "fmTitle": {
+    "message": "Menu Mengambang TuneAudio"
+  },
+  "fmOpenMenu": {
+    "message": "Buka Menu Mengambang TuneAudio"
+  },
+  "fmRestoreMenu": {
+    "message": "Tampilkan Menu Mengambang TuneAudio"
+  },
+  "fmCollapse": {
+    "message": "Ciutkan"
+  },
+  "fmHideOnTab": {
+    "message": "Sembunyikan di tab ini"
+  },
+  "fmCurrentSession": {
+    "message": "Sesi Saat Ini"
+  },
+  "fmThisTab": {
+    "message": "Tab Ini"
+  },
+  "fmGlobalScope": {
+    "message": "Global"
+  },
+  "fmGlobalOn": {
+    "message": "Global ON"
+  },
+  "fmSessionActivation": {
+    "message": "TuneAudio di tab ini"
+  },
+  "fmProgress": {
+    "message": "Progres pemutaran"
+  },
+  "fmAudioSettings": {
+    "message": "Pengaturan Profil Audio"
+  },
+  "fmOpenPopupHint": {
+    "message": "Buka ikon TuneAudio di bilah alat untuk pengaturan lengkap"
+  },
+  "fmStatusLoading": {
+    "message": "Memuat"
+  },
+  "fmStatusActive": {
+    "message": "Pemrosesan audio aktif"
+  },
+  "fmStatusPendingGesture": {
+    "message": "Interaksi dengan halaman untuk mengaktifkan audio"
+  },
+  "fmStatusConnecting": {
+    "message": "Menghubungkan prosesor audio…"
+  },
+  "fmStatusSuspended": {
+    "message": "Audio dijeda — interaksi dengan halaman untuk melanjutkan"
+  },
+  "fmStatusUnsupported": {
+    "message": "Pemrosesan audio tidak tersedia"
+  },
+  "fmStatusCrossOrigin": {
+    "message": "Audio asli dipertahankan (lintas asal)"
+  },
+  "fmStatusError": {
+    "message": "Kesalahan prosesor — audio asli dipertahankan"
+  },
+  "fmStatusDisabled": {
+    "message": "Profil Audio dinonaktifkan"
+  }
+}

@@ -1,0 +1,520 @@
+/*
+ * TuneAudio Project Ownership Notice
+ * Copyright (c) Fares Hamed.
+ * Project: TuneAudio (https://github.com/Val-Zir0/TuneAudio)
+ *
+ * AI EDITING POLICY:
+ * Do not modify, rewrite, refactor, rename, remove, or replace this file unless
+ * the user explicitly requests a change to this exact file or a clearly defined
+ * task requires it. Preserve existing behavior, interfaces, dependencies, and
+ * compatibility. Do not remove this notice. All modifications must respect the
+ * TuneAudio License and third-party notices.
+ */
+
+/* TuneAudio - Overlay Styles */
+@font-face {
+  font-family: "Cairo";
+  /* WOFF2 rather than the raw TTF: same 1956 glyphs and both variable axes at
+     30% of the bytes. font-display keeps the overlay readable in a fallback
+     face while it loads instead of holding the text invisible. */
+  src: url("chrome-extension://__MSG_@@extension_id__/assets/fonts/Cairo-Variable.woff2")
+    format("woff2");
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+#TuneAudio-overlay {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  background: linear-gradient(135deg, #0b0f14 0%, #132a2e 100%);
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  z-index: 20 !important; /* Sits above video (0-10) and cued thumbnail (12), but below controls (.ytp-chrome-bottom ~35, .ytp-popup ~60) */
+  color: white;
+  margin: 0 !important;
+  padding: 0 !important;
+  transition: background 0.5s ease;
+  font-family: "Cairo", sans-serif !important;
+  pointer-events: none; /* Allow clicks to pass through to YouTube controls */
+}
+
+#TuneAudio-overlay[dir="rtl"] {
+  direction: rtl;
+}
+
+#TuneAudio-overlay.has-image::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 1;
+}
+
+#TuneAudio-overlay .am-background-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.audio-mode-content {
+  text-align: center;
+  animation: fadeIn 0.5s ease-in;
+  z-index: 2;
+  pointer-events: none; /* Re-disabled so clicks pass through to YouTube controls */
+  padding: 12px 16px clamp(16px, 12%, 80px);
+}
+
+.audio-mode-content svg {
+  margin-bottom: 20px;
+  opacity: 0.9;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.audio-mode-content h2 {
+  font-size: clamp(16px, 3.2vw, 28px);
+  font-weight: 700;
+  margin: 0 0 10px 0;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.audio-mode-content p {
+  font-size: clamp(12px, 2vw, 16px);
+  opacity: 0.9;
+  margin: 0 0 clamp(14px, 4%, 30px) 0;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+.audio-visualizer {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+  align-items: flex-end;
+  height: 40px;
+}
+
+.audio-visualizer .bar {
+  width: 4px;
+  /* The bar is laid out at its full height once and scaled from the bottom.
+     Animating `height` instead put five elements through layout on every frame
+     for as long as the overlay was up; a transform stays on the compositor. */
+  height: 30px;
+  transform: scaleY(0.3333);
+  transform-origin: bottom;
+  background: white;
+  border-radius: 4px;
+  animation: wave 1s ease-in-out infinite;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Pause animation when video is paused */
+.audio-visualizer.paused .bar {
+  animation-play-state: paused;
+}
+
+.audio-visualizer .bar:nth-child(1) {
+  animation-delay: 0s;
+}
+.audio-visualizer .bar:nth-child(2) {
+  animation-delay: 0.1s;
+}
+.audio-visualizer .bar:nth-child(3) {
+  animation-delay: 0.2s;
+}
+.audio-visualizer .bar:nth-child(4) {
+  animation-delay: 0.3s;
+}
+.audio-visualizer .bar:nth-child(5) {
+  animation-delay: 0.4s;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+@keyframes wave {
+  0%,
+  100% {
+    transform: scaleY(0.3333);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+/* Ensure YouTube's native controls stay strictly on top */
+.html5-video-player .ytp-chrome-bottom,
+.html5-video-player .ytp-settings-menu,
+.html5-video-player .ytp-popup {
+  z-index: 100 !important;
+}
+
+#TuneAudio-overlay .ta-audio-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.78;
+}
+
+/* The real graph takes the visualizer role when selected; retain the title and
+   subtitle but hide the decorative five-bar fallback. */
+#TuneAudio-overlay.ta-audio-visualization .audio-visualizer {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #TuneAudio-overlay .audio-mode-content,
+  #TuneAudio-overlay .audio-mode-content svg,
+  #TuneAudio-overlay .audio-visualizer .bar {
+    animation: none !important;
+  }
+
+  #TuneAudio-overlay {
+    transition: none !important;
+  }
+}
+
+/* ===== Timeline bookmarks (feature 006) =====
+   Markers live inside YouTube's .ytp-progress-bar so they hide with the
+   controls; the dock, editor and toast float in the player above them. */
+.ta-bm-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none; /* clicks still seek, exactly onto a marker */
+  z-index: 40;
+}
+
+.ta-bm-marker {
+  position: absolute;
+  top: 50%;
+  width: 3px;
+  height: 9px;
+  margin-left: -1.5px;
+  transform: translateY(-50%);
+  border-radius: 2px;
+  background: #ffc83d;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.55);
+  transition: height 0.1s ease, width 0.1s ease;
+}
+
+.ta-bm-marker:not(.has-note) {
+  background: #fff;
+}
+
+.ytp-progress-bar-container:hover .ta-bm-marker,
+ytmusic-player-bar #progress-bar:hover .ta-bm-marker {
+  width: 4px;
+  height: 13px;
+  margin-left: -2px;
+}
+
+ytmusic-player-bar .ta-bm-dock,
+ytmusic-player-bar .ta-bm-editor,
+ytmusic-player-bar .ta-bm-toast {
+  z-index: 200;
+}
+
+.ad-showing .ta-bm-layer,
+.ad-showing .ta-bm-dock,
+ytmusic-player-bar[is-advertisement] .ta-bm-layer,
+ytmusic-player-bar[is-advertisement] .ta-bm-dock {
+  display: none !important;
+}
+
+.ta-bm-dock,
+.ta-bm-editor,
+.ta-bm-toast {
+  position: absolute;
+  z-index: 101; /* above the controls (raised to 100 above) so the dock can sit over their row */
+  font-family: "YouTube Sans", "Roboto", "Cairo", Arial, sans-serif;
+  color: #fff;
+  background: rgba(28, 28, 28, 0.94);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.45);
+  box-sizing: border-box;
+  -webkit-font-smoothing: antialiased;
+}
+
+.ta-bm-dock {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  max-width: min(440px, calc(100% - 16px));
+  padding: 3px;
+  border-radius: 10px;
+  font-size: 12.5px;
+  line-height: 1;
+  animation: yamBmIn 0.12s ease-out;
+}
+
+/* Keep the seek thumbnail visible during the trip to the dock. */
+.ytp-tooltip.ta-bm-preview-held {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+/* The dock supplies the timestamp. Retain the native badge's layout so it
+   remains a stable positioning anchor, but hide its text and pill together. */
+.ta-bm-dock-visible .ytp-tooltip-text-wrapper,
+.ta-bm-dock-visible .ytp-tooltip-text {
+  visibility: hidden !important;
+}
+
+.ta-bm-dock button,
+.ta-bm-editor button {
+  font: inherit;
+  color: inherit;
+  border: 0;
+  cursor: pointer;
+  margin: 0;
+}
+
+.ta-bm-dock button:focus-visible,
+.ta-bm-editor button:focus-visible,
+.ta-bm-field:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 1px;
+}
+
+.ta-bm-card {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  min-width: 0;
+}
+
+.ta-bm-jump {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  height: 28px;
+  padding: 0 10px;
+  border-radius: 7px;
+  background: transparent;
+  text-align: start;
+}
+
+.ta-bm-jump:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.ta-bm-time {
+  flex: none;
+  font-weight: 600;
+  color: #ffc83d;
+  font-variant-numeric: tabular-nums;
+}
+
+.ta-bm-preview {
+  min-width: 0;
+  max-width: 260px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.ta-bm-preview.is-empty {
+  opacity: 0.6;
+  font-style: italic;
+}
+
+.ta-bm-more {
+  flex: none;
+  padding: 2px 5px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.14);
+  font-size: 11px;
+}
+
+.ta-bm-icon {
+  flex: none;
+  min-width: 28px;
+  height: 28px;
+  padding: 0 7px;
+  border-radius: 7px;
+  background: transparent;
+  font-size: 13px;
+}
+
+.ta-bm-icon:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.ta-bm-icon.is-danger:hover,
+.ta-bm-icon.is-confirm {
+  background: rgba(255, 78, 69, 0.22);
+  color: #ff8a80;
+}
+
+.ta-bm-icon.is-confirm {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.ta-bm-add {
+  flex: none;
+  height: 28px;
+  padding: 0 11px;
+  border-radius: 7px;
+  background: rgba(255, 255, 255, 0.1);
+  font-weight: 500;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.ta-bm-add:hover {
+  background: #fff;
+  color: #0f0f0f;
+}
+
+.ta-bm-card + .ta-bm-add {
+  margin-inline-start: 2px;
+}
+
+.ta-bm-editor {
+  width: min(340px, calc(100% - 16px));
+  padding: 10px;
+  border-radius: 12px;
+  font-size: 13px;
+  animation: yamBmIn 0.14s ease-out;
+}
+
+.ta-bm-editor-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.ta-bm-editor-title {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.ta-bm-field {
+  display: block;
+  width: 100%;
+  min-height: 64px;
+  max-height: 160px;
+  resize: vertical;
+  box-sizing: border-box;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(0, 0, 0, 0.35);
+  color: #fff;
+  font: inherit;
+  line-height: 1.45;
+}
+
+.ta-bm-field::placeholder {
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.ta-bm-editor-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.ta-bm-hint {
+  min-width: 0;
+  font-size: 11px;
+  opacity: 0.55;
+  line-height: 1.3;
+}
+
+.ta-bm-actions {
+  display: flex;
+  flex: none;
+  gap: 6px;
+}
+
+.ta-bm-btn {
+  height: 30px;
+  padding: 0 12px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.1);
+  font-weight: 500;
+}
+
+.ta-bm-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.ta-bm-btn.is-primary {
+  background: #fff;
+  color: #0f0f0f;
+}
+
+.ta-bm-btn.is-primary:hover {
+  background: #e5e5e5;
+}
+
+.ta-bm-editor button:disabled,
+.ta-bm-field:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.ta-bm-toast {
+  left: 50%;
+  bottom: 72px;
+  transform: translateX(-50%);
+  padding: 8px 14px;
+  border-radius: 18px;
+  font-size: 13px;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+.ta-bm-toast[hidden] {
+  display: none;
+}
+
+.ta-bm-toast.is-error {
+  color: #ff8a80;
+}
+
+@keyframes yamBmIn {
+  from { opacity: 0; transform: translateY(3px); }
+  to { opacity: 1; transform: none; }
+}

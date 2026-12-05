@@ -1,0 +1,120 @@
+{
+    "manifest_version": 3,
+    "name": "__MSG_appName__",
+    "version": "1.9.0",
+    "description": "__MSG_extDescription__",
+    "default_locale": "en",
+    "homepage_url": "https://github.com/Val-Zir0/TuneAudio",
+    "permissions": [
+        "storage",
+        "activeTab",
+        "scripting",
+        "webNavigation",
+        "alarms"
+    ],
+    "host_permissions": [
+        "https://www.youtube.com/*",
+        "https://music.youtube.com/*"
+    ],
+    "action": {
+        "default_title": "__MSG_appName__",
+        "default_popup": "popup.html",
+        "default_icon": {
+            "16": "assets/icons/icon16.png",
+            "32": "assets/icons/icon32.png",
+            "48": "assets/icons/icon48.png",
+            "128": "assets/icons/icon128.png"
+        }
+    },
+    "background": {
+        "service_worker": "src/background/background.js"
+    },
+    "commands": {
+        "_execute_action": {
+            "suggested_key": {
+                "default": "Ctrl+Shift+A",
+                "mac": "Command+Shift+A",
+                "windows": "Ctrl+Shift+A",
+                "linux": "Ctrl+Shift+A"
+            }
+        },
+        "toggle-audio-mode": {
+            "suggested_key": {
+                "default": "Alt+Shift+A",
+                "mac": "Alt+Shift+A",
+                "windows": "Alt+Shift+A",
+                "linux": "Alt+Shift+A"
+            },
+            "description": "__MSG_toggleCommand__"
+        },
+        "add-bookmark-note": {
+            "description": "__MSG_addNoteCommand__"
+        }
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "https://www.youtube.com/watch*",
+                "https://www.youtube.com/live/*",
+                "https://www.youtube.com/playlist*",
+                "https://music.youtube.com/*"
+            ],
+            "js": [
+                "src/core/core-schema.js",
+                "src/content/platform-adapter.js",
+                "src/player/audio-engine.js",
+                "src/player/playback-controller.js",
+                "src/tools/timeline-bookmarks.js",
+                "src/tools/float-menu-context.js",
+                "src/tools/float-menu.js",
+                "src/content/content.js"
+            ],
+            "css": [
+                "src/styles/overlay.css",
+                "src/styles/float-menu.css"
+            ],
+            "run_at": "document_idle"
+        },
+        {
+            "matches": [
+                "https://www.youtube.com/embed/*"
+            ],
+            "js": [
+                "src/core/core-schema.js",
+                "src/content/platform-adapter.js",
+                "src/player/audio-engine.js",
+                "src/player/playback-controller.js",
+                "src/tools/timeline-bookmarks.js",
+                "src/content/content.js"
+            ],
+            "css": [
+                "src/styles/overlay.css"
+            ],
+            "all_frames": true,
+            "run_at": "document_idle"
+        }
+    ],
+    "icons": {
+        "16": "assets/icons/icon16.png",
+        "32": "assets/icons/icon32.png",
+        "48": "assets/icons/icon48.png",
+        "128": "assets/icons/icon128.png"
+    },
+    "content_security_policy": {
+        "extension_pages": "script-src 'self'; object-src 'self'"
+    },
+    "web_accessible_resources": [
+        {
+            "resources": [
+                "src/styles/overlay.css",
+                "assets/fonts/Cairo-Variable.woff2",
+                "_locales/*/messages.json",
+                "src/content/inject.js"
+            ],
+            "matches": [
+                "https://www.youtube.com/*",
+                "https://music.youtube.com/*"
+            ]
+        }
+    ]
+}

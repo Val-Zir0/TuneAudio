@@ -1,0 +1,129 @@
+TuneAudio Non-Commercial Free Distribution License
+==================================================
+
+Copyright (c) Fares Hamed.
+Project: TuneAudio
+Official Repository: https://github.com/Val-Zir0/TuneAudio
+
+> LEGAL REVIEW NOTICE:
+> This is a custom license drafted to express the project owner's intended
+> free, non-commercial distribution terms. It has NOT been reviewed by a
+> licensed attorney and should undergo formal legal review before final
+> official adoption, particularly regarding the enforceability of commercial
+> and derivative-work restrictions across jurisdictions.
+
+---
+
+1. Scope of License
+
+This license governs the original source code, scripts, markup, stylesheets,
+brand assets, and documentation authored and owned by Fares Hamed as part of
+the TuneAudio project ("the Software"), except for third-party components
+identified in Section 6, which remain governed by their own respective
+licenses.
+
+---
+
+2. Permitted Uses (Free of Charge)
+
+Subject to the conditions and restrictions in this License, you are granted
+a worldwide, royalty-free, non-exclusive, non-commercial license to:
+
+  a. View and inspect the source code of the Software;
+  b. Download, install, and use the Software free of charge;
+  c. Modify the source code of the Software;
+  d. Create modified or derivative versions based on the Software;
+  e. Publish, share, and redistribute the unmodified Software free of charge;
+  f. Publish, share, and redistribute modified or derivative versions of the
+     Software free of charge, provided they comply with all terms of this
+     License.
+
+---
+
+3. Mandatory Restrictions (Prohibited Commercial & Attribution Violations)
+
+No automatic commercial exceptions are granted under this License. Without
+prior explicit written permission from the Copyright Holder (Fares Hamed),
+you may NOT:
+
+  1. Sell the source code of the Software, in whole or in part;
+  2. Sell the original Software or any modified or derivative version of it;
+  3. Sell any individual feature, module, or functionality of TuneAudio
+     independently;
+  4. Offer the Software or any of its features as a paid service, paid API,
+     or paid subscription;
+  5. Charge any fee, paywall, or monetary consideration for access to,
+     download of, or use of the Software or any modified version of it;
+  6. Sell customized, rebranded, or modified builds of the Software;
+  7. Redistribute, bundle, or include the Software (or any modified version
+     of it) inside a paid product, paid browser extension, or paid package;
+  8. Use the Software to operate or provide a paid commercial product or
+     service that relies on TuneAudio's features;
+  9. Remove, obscure, or alter any copyright notices, license notices, or
+     required third-party attribution notices;
+ 10. Misrepresent the original Software as having been authored by anyone
+     other than Fares Hamed.
+
+For the avoidance of doubt:
+  - Modification is permitted.
+  - Free redistribution of original or modified versions is permitted.
+  - Selling modifications, selling resulting derivative versions, or selling
+    any feature or function of the Software is strictly prohibited.
+  - Any modified or redistributed version must clearly retain this License
+    and the original copyright notice.
+
+---
+
+4. Conditions for Redistribution
+
+If you redistribute the original Software or any modified/derivative version
+free of charge, you must:
+
+  a. Include a complete copy of this LICENSE file;
+  b. Retain all original copyright notices ("Copyright (c) Fares Hamed") and
+     all third-party license notices;
+  c. Clearly indicate any significant changes you made if distributing a
+     modified version, without implying endorsement by Fares Hamed.
+
+---
+
+5. Prior Releases & License History Notice
+
+Earlier releases of this codebase distributed prior to this License were made
+available under the MIT License. This License applies to this release and
+future releases of TuneAudio. Nothing in this License claims to retroactively
+revoke rights that were validly granted under the MIT License with respect to
+earlier copies already distributed under those prior terms.
+
+---
+
+6. Third-Party Components & Licenses
+
+Third-party components bundled with or used by TuneAudio are NOT covered by
+the custom terms above and remain strictly subject to their own original
+licenses:
+
+  - Cairo Variable Font (`assets/fonts/Cairo-Variable.woff2`,
+    `assets/fonts/Cairo-Variable.ttf`):
+    Licensed under the SIL Open Font License, Version 1.1 (OFL-1.1).
+    You must retain and comply with the SIL OFL-1.1 terms when
+    redistributing the font files.
+
+---
+
+7. Termination
+
+Any failure to comply with the restrictions or conditions of this License
+automatically terminates your rights under this License.
+
+---
+
+8. Disclaimer of Warranty & Limitation of Liability
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER (FARES HAMED) BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING
+FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
+IN THE SOFTWARE.

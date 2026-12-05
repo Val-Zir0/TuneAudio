@@ -1,0 +1,1406 @@
+{
+  "appName": {
+    "message": "TuneAudio",
+    "description": "Extension name"
+  },
+  "appDesc": {
+    "message": "डेटा बचाएँ, ऑडियो सुनते रहें",
+    "description": "Short tagline shown in popup header"
+  },
+  "extDescription": {
+    "message": "YouTube और YouTube Music के लिए 10-बैंड इक्वलाइज़र, ऑडियो-ओनली मोड और ध्यान भटकाए बिना सुनने के टूल के साथ ऑडियो बेहतर बनाएँ।",
+    "description": "Extension description shown in Chrome Web Store"
+  },
+  "toggleCommand": {
+    "message": "ऑडियो मोड चालू/बंद करें",
+    "description": "Keyboard shortcut command description"
+  },
+  "appearance": {
+    "message": "दिखावट",
+    "description": "Settings panel header"
+  },
+  "backgroundType": {
+    "message": "बैकग्राउंड का प्रकार",
+    "description": "Setting label for background type selection"
+  },
+  "color": {
+    "message": "रंग",
+    "description": "Background type option: color"
+  },
+  "image": {
+    "message": "छवि",
+    "description": "Background type option: image"
+  },
+  "videoThumbnail": {
+    "message": "वीडियो थंबनेल",
+    "description": "Background type option: current video thumbnail"
+  },
+  "videoThumbnailHint": {
+    "message": "चल रहे वीडियो के थंबनेल का उपयोग करें। वीडियो बदलने पर यह अपने-आप अपडेट हो जाता है।",
+    "description": "Hint for the video thumbnail background option"
+  },
+  "presets": {
+    "message": "प्रीसेट",
+    "description": "Label for preset color themes"
+  },
+  "customColor": {
+    "message": "कस्टम रंग",
+    "description": "Label for custom color picker"
+  },
+  "imageUrl": {
+    "message": "छवि URL",
+    "description": "Label for image URL input"
+  },
+  "apply": {
+    "message": "लागू करें",
+    "description": "Button text to apply image URL"
+  },
+  "imageHint": {
+    "message": "HTTPS इमेज लिंक दें। लोड होने पर उसके होस्ट से संपर्क होगा; ब्राउज़र लिंक सिंक कर सकता है।",
+    "description": "Hint text for image URL input"
+  },
+  "audioOnly": {
+    "message": "केवल ऑडियो",
+    "description": "Main toggle section header"
+  },
+  "statusOff": {
+    "message": "चालू करने के लिए क्लिक करें",
+    "description": "Status text when audio mode is off"
+  },
+  "statusOn": {
+    "message": "ऑडियो मोड चालू है",
+    "description": "Status text when audio mode is on"
+  },
+  "shortcut": {
+    "message": "शॉर्टकट (बदलने के लिए क्लिक करें):",
+    "description": "Label for keyboard shortcut display"
+  },
+  "thisMonth": {
+    "message": "इस महीने",
+    "description": "Stats filter: current month"
+  },
+  "allTime": {
+    "message": "अब तक",
+    "description": "Stats filter: all time"
+  },
+  "usedData": {
+    "message": "अनुमानित डेटा उपयोग",
+    "description": "Label for used data statistic"
+  },
+  "savedData": {
+    "message": "720p की तुलना में बचत",
+    "description": "Label for data saved statistic"
+  },
+  "listenedTime": {
+    "message": "सुना गया",
+    "description": "Label for listened time statistic"
+  },
+  "activeTime": {
+    "message": "ऑडियो मोड सक्रिय",
+    "description": "Label for active time statistic"
+  },
+  "statsEmpty": {
+    "message": "इस अवधि में सुनने का कोई रिकॉर्ड नहीं है। ऑडियो मोड चालू करें और आपके आँकड़े यहाँ दिखेंगे।",
+    "description": "Empty state for the selected statistics period"
+  },
+  "statsTotalListening": {
+    "message": "कुल सुनने का समय",
+    "description": "Heading for total listening time"
+  },
+  "statsEstSaved": {
+    "message": "अनुमानित डेटा बचत",
+    "description": "Heading for estimated saved data"
+  },
+  "statsVsLastMonth": {
+    "message": "पिछले महीने की इसी अवधि की तुलना में",
+    "description": "Label for month over month comparison"
+  },
+  "statsComparisonTitle": {
+    "message": "डेटा उपयोग की तुलना",
+    "description": "Heading for data usage comparison"
+  },
+  "statsNormalPlayback": {
+    "message": "अनुमानित 720p प्लेबैक",
+    "description": "Label for estimated normal video usage"
+  },
+  "statsLessData": {
+    "message": "अनुमानित कमी",
+    "description": "Label beneath the data savings percentage"
+  },
+  "statsListeningTitle": {
+    "message": "सुनने का समय",
+    "description": "Heading for the weekly listening chart"
+  },
+  "statsLast7Days": {
+    "message": "पिछले 7 दिन",
+    "description": "Range label for the weekly chart"
+  },
+  "statsLast30Days": {
+    "message": "पिछले 30 दिन",
+    "description": "Range label for the monthly chart"
+  },
+  "statsDailyAverage": {
+    "message": "दैनिक औसत",
+    "description": "Label for average listening on recorded days"
+  },
+  "statsBestDay": {
+    "message": "सबसे अच्छा दिन",
+    "description": "Label for the day with most listening"
+  },
+  "statsEstimateNote": {
+    "message": "बचत कम वीडियो गुणवत्ता पर सुने गए समय की अनुमानित 720p प्लेबैक से तुलना है, मापा हुआ डेटा नहीं। गुणवत्ता के प्रमाण के बिना पुराना समय शामिल नहीं है।",
+    "description": "Disclosure explaining how data statistics are estimated"
+  },
+  "estDataUsage": {
+    "message": "अनुमानित डेटा खपत",
+    "description": "Table header for estimated data usage"
+  },
+  "quality": {
+    "message": "क्वालिटी",
+    "description": "Table column header: quality"
+  },
+  "usage": {
+    "message": "खपत",
+    "description": "Table column header: usage"
+  },
+  "saved": {
+    "message": "बचत",
+    "description": "Table column header: saved"
+  },
+  "audioMode": {
+    "message": "ऑडियो मोड",
+    "description": "Quality row label for audio mode (144p)"
+  },
+  "developedBy": {
+    "message": "TuneAudio",
+    "description": "Footer developer credit"
+  },
+  "onlyYoutube": {
+    "message": "केवल YouTube वीडियो पर काम करता है",
+    "description": "Message shown when not on YouTube"
+  },
+  "applied": {
+    "message": "लागू हो गया!",
+    "description": "Confirmation message after applying image"
+  },
+  "timeH": {
+    "message": "घं",
+    "description": "Time unit: hours"
+  },
+  "timeM": {
+    "message": "मि",
+    "description": "Time unit: minutes"
+  },
+  "timeS": {
+    "message": "से",
+    "description": "Time unit: seconds"
+  },
+  "unitGB": {
+    "message": " GB",
+    "description": "Data unit: gigabytes"
+  },
+  "unitMB": {
+    "message": " MB",
+    "description": "Data unit: megabytes"
+  },
+  "activeTitle": {
+    "message": "ऑडियो मोड सक्रिय",
+    "description": "Overlay title when audio mode is active"
+  },
+  "activeDesc": {
+    "message": "आपका डेटा बचाया जा रहा है",
+    "description": "Overlay description when audio mode is active"
+  },
+  "playbackSpeed": {
+    "message": "प्लेबैक गति",
+    "description": "Label for playback speed control"
+  },
+  "restoreQualityLabel": {
+    "message": "बंद करने पर क्वालिटी:",
+    "description": "Label for default restore quality option"
+  },
+  "qualityAuto": {
+    "message": "ऑटो",
+    "description": "Dropdown option for automatic/adaptive quality"
+  },
+  "savedVsDynamic": {
+    "message": "$1 की तुलना में बचत",
+    "description": "Dynamic label for data saved statistic vs user restore quality choice"
+  },
+  "speedNormal": {
+    "message": "सामान्य",
+    "description": "Label for normal speed (1x)"
+  },
+  "noVideo": {
+    "message": "कोई वीडियो नहीं चल रहा",
+    "description": "Message shown when no video is currently active"
+  },
+  "reviewPromptTitle": {
+    "message": "TuneAudio पसंद आया?",
+    "description": "Review prompt heading"
+  },
+  "reviewPromptBody": {
+    "message": "आपकी एक रेटिंग दूसरों को इसे खोजने में मदद करती है।",
+    "description": "Review prompt body text"
+  },
+  "reviewPromptRate": {
+    "message": "रेटिंग दें",
+    "description": "Review prompt confirm button"
+  },
+  "reviewPromptLater": {
+    "message": "अभी नहीं",
+    "description": "Review prompt dismiss button"
+  },
+  "language": {
+    "message": "भाषा",
+    "description": "Tooltip for the language selector"
+  },
+  "support": {
+    "message": "सहयोग करें",
+    "description": "Tooltip for the support/donate button"
+  },
+  "settings": {
+    "message": "सेटिंग्स",
+    "description": "Tooltip for the settings button"
+  },
+  "themeDefault": {
+    "message": "डिफ़ॉल्ट",
+    "description": "Tooltip for the default theme swatch"
+  },
+  "themeSunset": {
+    "message": "सूर्यास्त",
+    "description": "Tooltip for the sunset theme swatch"
+  },
+  "themeOcean": {
+    "message": "महासागर",
+    "description": "Tooltip for the ocean theme swatch"
+  },
+  "themeMidnight": {
+    "message": "मध्यरात्रि",
+    "description": "Tooltip for the midnight theme swatch"
+  },
+  "themeFire": {
+    "message": "आग",
+    "description": "Tooltip for the fire theme swatch"
+  },
+  "themeMinimalDark": {
+    "message": "मिनिमल डार्क",
+    "description": "Tooltip for the minimal dark theme swatch"
+  },
+  "restoreQualityTooltip": {
+    "message": "डिफ़ॉल्ट रिस्टोर क्वालिटी",
+    "description": "Tooltip for the restore quality dropdown"
+  },
+  "rewind10": {
+    "message": "10 सेकंड पीछे",
+    "description": "Tooltip for the rewind 10 seconds button"
+  },
+  "playPause": {
+    "message": "चलाएँ/रोकें",
+    "description": "Tooltip for the play/pause button"
+  },
+  "forward10": {
+    "message": "10 सेकंड आगे",
+    "description": "Tooltip for the forward 10 seconds button"
+  },
+  "volume": {
+    "message": "वॉल्यूम",
+    "description": "Tooltip for the volume dropdown"
+  },
+  "viewStats": {
+    "message": "आंकड़े देखें",
+    "description": "Button label to open dedicated statistics page"
+  },
+  "statsTitle": {
+    "message": "उपयोग के आंकड़े",
+    "description": "Title of the dedicated statistics page"
+  },
+  "backToPopup": {
+    "message": "बंद करें",
+    "description": "Button to close stats page or return"
+  },
+  "proListeningTitle": {
+    "message": "सुनने के उपकरण"
+  },
+  "proAudioTitle": {
+    "message": "ऑडियो प्रोफ़ाइल"
+  },
+  "proAudioEnable": {
+    "message": "ऑडियो सुधार"
+  },
+  "proAudioEnableHint": {
+    "message": "चुने हुए YouTube प्लेयर की ध्वनि बदलें।"
+  },
+  "proAudioPreset": {
+    "message": "साउंड प्रीसेट"
+  },
+  "proAudioPresetNeutral": {
+    "message": "न्यूट्रल"
+  },
+  "proAudioPresetSpeech": {
+    "message": "वाणी"
+  },
+  "proAudioPresetCustom": {
+    "message": "कस्टम"
+  },
+  "proAudioEqualizer": {
+    "message": "10-बैंड इक्वलाइज़र"
+  },
+  "proAudioEqualizerHint": {
+    "message": "हर फ़्रीक्वेंसी को −12 से +12 dB तक बदलें।"
+  },
+  "proAudioBass": {
+    "message": "बेस बूस्ट"
+  },
+  "proAudioBoost": {
+    "message": "अतिरिक्त आवाज़"
+  },
+  "proAudioBoostWarning": {
+    "message": "अधिक बूस्ट से विकृति हो सकती है। कम से शुरू करें।"
+  },
+  "proAudioMono": {
+    "message": "मोनो"
+  },
+  "proAudioMonoHint": {
+    "message": "बाएँ और दाएँ चैनल मिलाएँ"
+  },
+  "proAudioNormalize": {
+    "message": "वाणी स्तर"
+  },
+  "proAudioNormalizeHint": {
+    "message": "धीमी और तेज़ वाणी संतुलित करें"
+  },
+  "proAudioBypass": {
+    "message": "इफ़ेक्ट बायपास"
+  },
+  "proAudioBypassHint": {
+    "message": "सेटिंग खोए बिना सामान्य ऑडियो सुनें"
+  },
+  "proAudioVisualizerHint": {
+    "message": "वीडियो के साथ इंटरैक्ट करने के बाद प्लेयर के असली ऑडियो का उपयोग करता है।"
+  },
+  "proAudioSave": {
+    "message": "प्रोफ़ाइल सहेजें"
+  },
+  "proAudioReset": {
+    "message": "प्रोफ़ाइल रीसेट करें"
+  },
+  "proAudioSaved": {
+    "message": "ऑडियो प्रोफ़ाइल सहेजी गई। सक्रिय करने के लिए वीडियो से एक बार इंटरैक्ट करें।"
+  },
+  "proTimerTitle": {
+    "message": "स्लीप टाइमर"
+  },
+  "proRulesTitle": {
+    "message": "स्मार्ट नियम"
+  },
+  "proAppearanceTitle": {
+    "message": "सुनने का दृश्य"
+  },
+  "proHistoryTitle": {
+    "message": "सुनने का इतिहास"
+  },
+  "proQueueTitle": {
+    "message": "सुनने की कतार"
+  },
+  "proStatusAvailable": {
+    "message": "उपलब्ध"
+  },
+  "proEmptyState": {
+    "message": "अभी कोई सहेजा गया आइटम नहीं है।"
+  },
+  "proErrorInvalidInput": {
+    "message": "मान जाँचें और फिर प्रयास करें।"
+  },
+  "proErrorStaleRevision": {
+    "message": "यह कहीं और बदला है। नवीनतम सहेजे गए संस्करण की समीक्षा करें।"
+  },
+  "proErrorStaleTarget": {
+    "message": "चुना गया प्लेयर बदल गया। इसे फिर चुनें।"
+  },
+  "proErrorSaveFailed": {
+    "message": "सहेजा नहीं जा सका। आपका पिछला डेटा अपरिवर्तित है।"
+  },
+  "proErrorContextGone": {
+    "message": "एक्सटेंशन अपडेट हुआ। यह पैनल फिर खोलें।"
+  },
+  "proTimerTarget": {
+    "message": "प्लेयर"
+  },
+  "proTimerMode": {
+    "message": "इसके बाद रोकें"
+  },
+  "proTimerDuration": {
+    "message": "अवधि"
+  },
+  "proTimerVideo": {
+    "message": "वर्तमान सीमित वीडियो"
+  },
+  "proTimerPlaylist": {
+    "message": "वर्तमान सीमित प्लेलिस्ट"
+  },
+  "proTimerMinutes": {
+    "message": "मिनट (1–1440)"
+  },
+  "proTimerFade": {
+    "message": "अंतिम दस सेकंड में आवाज़ धीमी करें"
+  },
+  "proTimerBoundaryHint": {
+    "message": "अंत मोड के लिए सत्यापित सीमित प्लेबैक आवश्यक है।"
+  },
+  "proTimerSet": {
+    "message": "टाइमर सेट या बदलें"
+  },
+  "proTimerCancel": {
+    "message": "टाइमर रद्द करें"
+  },
+  "proTimerActive": {
+    "message": "इस प्लेयर के लिए टाइमर सक्रिय है।"
+  },
+  "proTimerInactive": {
+    "message": "इस प्लेयर के लिए कोई टाइमर सक्रिय नहीं है।"
+  },
+  "proTimerSaved": {
+    "message": "टाइमर सहेजा गया।"
+  },
+  "proTimerCancelled": {
+    "message": "टाइमर रद्द किया गया।"
+  },
+  "proTimerRemaining": {
+    "message": "{time} में रुकेगा।"
+  },
+  "proTimerAtVideoEnd": {
+    "message": "यह वीडियो खत्म होने पर रुकेगा।"
+  },
+  "proRetainedHeading": {
+    "message": "सहेजा गया डेटा"
+  },
+  "proDeleteSaved": {
+    "message": "सहेजा गया डेटा हटाएँ"
+  },
+  "proDeleted": {
+    "message": "हटा दिया गया।"
+  },
+  "proSaved": {
+    "message": "सहेजा गया।"
+  },
+  "proRulesIntro": {
+    "message": "नियम क्रम से चलते हैं। वीडियो से मेल खाने वाला पहला सक्षम नियम लागू होता है।"
+  },
+  "proRulesCriterion": {
+    "message": "इससे मिलाएँ"
+  },
+  "proRulesKindChannel": {
+    "message": "चैनल"
+  },
+  "proRulesKindPlaylist": {
+    "message": "प्लेलिस्ट"
+  },
+  "proRulesKindTitle": {
+    "message": "शीर्षक के शब्द"
+  },
+  "proRulesValue": {
+    "message": "मान"
+  },
+  "proRulesAction": {
+    "message": "तब"
+  },
+  "proRulesAudioOn": {
+    "message": "ऑडियो मोड चालू करें"
+  },
+  "proRulesAudioOff": {
+    "message": "ऑडियो मोड बंद करें"
+  },
+  "proRulesAdd": {
+    "message": "नियम जोड़ें"
+  },
+  "proRulesEnabledLabel": {
+    "message": "सक्षम"
+  },
+  "proRulesMoveUp": {
+    "message": "ऊपर ले जाएँ"
+  },
+  "proRulesMoveDown": {
+    "message": "नीचे ले जाएँ"
+  },
+  "proRulesRemove": {
+    "message": "नियम हटाएँ"
+  },
+  "proRulesEmpty": {
+    "message": "अभी कोई नियम नहीं।"
+  },
+  "proRulesApplied": {
+    "message": "वर्तमान वीडियो पर लागू"
+  },
+  "proRulesUseCurrent": {
+    "message": "यह वीडियो इस्तेमाल करें"
+  },
+  "proRulesPlaceholderChannel": {
+    "message": "चैनल ID या चैनल लिंक"
+  },
+  "proRulesPlaceholderPlaylist": {
+    "message": "प्लेलिस्ट ID या प्लेलिस्ट लिंक"
+  },
+  "proRulesPlaceholderTitle": {
+    "message": "खोजने के लिए शब्द, जैसे podcast"
+  },
+  "proRulesDuplicate": {
+    "message": "यह नियम पहले से मौजूद है।"
+  },
+  "proRulesInvalidId": {
+    "message": "चैनल या प्लेलिस्ट ID, youtube.com/channel/… लिंक या प्लेलिस्ट लिंक इस्तेमाल करें।"
+  },
+  "proRulesManualOverride": {
+    "message": "आपने यह वीडियो हाथ से बदला है, इसलिए इस पर कोई नियम लागू नहीं है।"
+  },
+  "proSpeedTitle": {
+    "message": "याद रखी गई चैनल गति"
+  },
+  "proSpeedChannel": {
+    "message": "चैनल"
+  },
+  "proSpeedValue": {
+    "message": "गति"
+  },
+  "proSpeedSave": {
+    "message": "चैनल गति सहेजें"
+  },
+  "proSpeedClear": {
+    "message": "सहेजी गई गति हटाएँ"
+  },
+  "proSpeedFallback": {
+    "message": "बिना सहेजी गति वाले चैनल आपकी सामान्य गति का उपयोग करते हैं।"
+  },
+  "proSpeedNoChannel": {
+    "message": "चयनित प्लेयर के लिए कोई चैनल पहचाना नहीं गया।"
+  },
+  "proAppearanceTier": {
+    "message": "थीम"
+  },
+  "proAppearanceFree": {
+    "message": "मुफ़्त थीम रखें"
+  },
+  "proAppearancePremium": {
+    "message": "विज़ुअल प्रीसेट उपयोग करें"
+  },
+  "proAppearancePreset": {
+    "message": "विज़ुअल प्रीसेट"
+  },
+  "proAppearanceArtwork": {
+    "message": "पेज पर पहले से मौजूद चित्र दिखाएँ"
+  },
+  "proAppearanceArtworkNote": {
+    "message": "कुछ भी डाउनलोड नहीं होता। यदि पेज पर अभी चित्र नहीं है, तो अंतर्निहित पृष्ठभूमि उपयोग होती है।"
+  },
+  "proAppearanceBlur": {
+    "message": "पृष्ठभूमि धुंधली करें"
+  },
+  "proAppearanceGlass": {
+    "message": "फ्रॉस्टेड ग्लास पैनल"
+  },
+  "proAppearanceVisualization": {
+    "message": "लाइव ऑडियो शैली"
+  },
+  "proLiveAudioStyle": {
+    "message": "लाइव ऑडियो शैली"
+  },
+  "proLiveAudioStyleDesc": {
+    "message": "ऑडियो के अनुसार प्रतिक्रिया देने वाली ओवरले शैलियां"
+  },
+  "proLiveAudioStyleChoice": {
+    "message": "शैली"
+  },
+  "proLiveAudioStyleSave": {
+    "message": "लाइव शैली सहेजें"
+  },
+  "proLiveAudioStyleSaved": {
+    "message": "लाइव ऑडियो शैली सहेजी गई। इसे शुरू करने के लिए YouTube पेज पर एक बार क्लिक करें।"
+  },
+  "proLiveAudioStyleReset": {
+    "message": "शैली रीसेट करें"
+  },
+  "proVisualizationNone": {
+    "message": "कोई नहीं"
+  },
+  "proVisualizationSpectrum": {
+    "message": "स्पेक्ट्रम"
+  },
+  "proVisualizationWaveform": {
+    "message": "तरंगरूप"
+  },
+  "proVisualizationRadial": {
+    "message": "रेडियल"
+  },
+  "proVisualizationMirror": {
+    "message": "मिरर स्पेक्ट्रम"
+  },
+  "proVisualizationPulse": {
+    "message": "पल्स रिंग्स"
+  },
+  "proVisualizationRibbon": {
+    "message": "ऑडियो रिबन"
+  },
+  "proVisualizationAurora": {
+    "message": "ऑरोरा"
+  },
+  "proVisualizationHalo": {
+    "message": "प्रभामंडल"
+  },
+  "proAnalysisUnavailable": {
+    "message": "इस बिल्ड में लाइव ऑडियो शैलियाँ बंद हैं। नीचे के स्थिर प्रीसेट काम करते हैं।"
+  },
+  "proAppearanceSave": {
+    "message": "रूप सहेजें"
+  },
+  "proAppearanceReset": {
+    "message": "रूप रीसेट करें"
+  },
+  "proAppearanceKeepsChoice": {
+    "message": "मानक थीम पर लौटने से आपका विज़ुअल प्रीसेट सहेजा रहता है।"
+  },
+  "proHistoryEnable": {
+    "message": "इस डिवाइस पर विस्तृत सुनने का इतिहास रिकॉर्ड करें"
+  },
+  "proHistoryOptInNote": {
+    "message": "डिफ़ॉल्ट रूप से बंद। सब कुछ इसी डिवाइस पर रहता है और 365 दिन रखा जाता है।"
+  },
+  "proHistoryFrom": {
+    "message": "से"
+  },
+  "proHistoryTo": {
+    "message": "तक"
+  },
+  "proHistoryRange": {
+    "message": "तिथि सीमा"
+  },
+  "proHistoryRange7": {
+    "message": "7 दिन"
+  },
+  "proHistoryRange30": {
+    "message": "30 दिन"
+  },
+  "proHistoryRange90": {
+    "message": "90 दिन"
+  },
+  "proHistoryRange365": {
+    "message": "1 वर्ष"
+  },
+  "proHistoryActiveDays": {
+    "message": "सक्रिय दिन"
+  },
+  "proHistoryEmptyOff": {
+    "message": "सुनने का इतिहास बनाना शुरू करने के लिए ऊपर रिकॉर्डिंग चालू करें।"
+  },
+  "proHistoryByDay": {
+    "message": "दिन के अनुसार"
+  },
+  "proHistoryByChannel": {
+    "message": "चैनल के अनुसार"
+  },
+  "proHistoryListened": {
+    "message": "सुना गया"
+  },
+  "proHistorySaved": {
+    "message": "अनुमानित बचा डेटा"
+  },
+  "proHistoryEstimateNote": {
+    "message": "बचत के आँकड़े अनुमान हैं, मापा गया नेटवर्क ट्रैफ़िक नहीं।"
+  },
+  "proHistoryUnknownChannel": {
+    "message": "अज्ञात चैनल"
+  },
+  "proHistoryLegacyBasis": {
+    "message": "UTC चिह्नित तिथियाँ पुराने कुल से आई हैं और UTC दिन उपयोग करती हैं।"
+  },
+  "proHistoryEmptyRange": {
+    "message": "इस अवधि में कोई सुनना दर्ज नहीं है।"
+  },
+  "proHistoryGaps": {
+    "message": "इस अवधि के कुछ दिनों का कोई रिकॉर्ड नहीं है।"
+  },
+  "proHistoryExport": {
+    "message": "CSV निर्यात करें"
+  },
+  "proHistoryClear": {
+    "message": "विस्तृत सुनने का इतिहास हटाएँ"
+  },
+  "proHistoryClearNote": {
+    "message": "यह केवल विस्तृत इतिहास हटाता है। आपके मौजूदा कुल वैसे ही रहते हैं।"
+  },
+  "proGoalTitle": {
+    "message": "बचत लक्ष्य"
+  },
+  "proGoalTarget": {
+    "message": "MB में लक्ष्य"
+  },
+  "proGoalSave": {
+    "message": "लक्ष्य सहेजें"
+  },
+  "proGoalDelete": {
+    "message": "लक्ष्य हटाएँ"
+  },
+  "proGoalReached": {
+    "message": "लक्ष्य पूरा हुआ"
+  },
+  "proGoalProgress": {
+    "message": "प्रगति"
+  },
+  "proGoalIncomplete": {
+    "message": "इस लक्ष्य की अवधि के हिस्से का कोई दर्ज इतिहास नहीं है।"
+  },
+  "proHistoryExported": {
+    "message": "निर्यात तैयार है।"
+  },
+  "proQueueAddCurrent": {
+    "message": "वर्तमान वीडियो जोड़ें"
+  },
+  "proQueueLink": {
+    "message": "वीडियो लिंक"
+  },
+  "proQueueAddLink": {
+    "message": "लिंक जोड़ें"
+  },
+  "proQueueBadLink": {
+    "message": "यह एकल YouTube वीडियो लिंक नहीं है। कुछ भी नहीं जोड़ा गया।"
+  },
+  "proQueueEmpty": {
+    "message": "कतार खाली है।"
+  },
+  "proQueueResume": {
+    "message": "कतार चलाएँ"
+  },
+  "proQueueSkip": {
+    "message": "अगले पर जाएँ"
+  },
+  "proQueuePause": {
+    "message": "कतार रोकें"
+  },
+  "proQueueClear": {
+    "message": "सुनने की कतार साफ़ करें"
+  },
+  "proQueueRemove": {
+    "message": "कतार से हटाएँ"
+  },
+  "proQueueCurrent": {
+    "message": "अभी चल रहा है"
+  },
+  "proQueueNext": {
+    "message": "अगला"
+  },
+  "proQueuePausedEnded": {
+    "message": "कतार अपने अंतिम आइटम के बाद रुक गई।"
+  },
+  "proQueuePausedUnavailable": {
+    "message": "वह वीडियो नहीं खुल सका। इसे छोड़ें या हटाएँ।"
+  },
+  "proQueuePausedManual": {
+    "message": "आप कहीं और चले गए, इसलिए कतार अपनी सहेजी जगह पर रुकी है।"
+  },
+  "proQueueNeedsResume": {
+    "message": "सहेजी गई कतार अपने आप शुरू नहीं होती। तैयार हों तो कतार चलाएँ दबाएँ।"
+  },
+  "proQueueNoVideo": {
+    "message": "चयनित प्लेयर के लिए कोई वीडियो पहचाना नहीं गया।"
+  },
+  "proHistoryDate": {
+    "message": "तिथि"
+  },
+  "proHubSubtitle": {
+    "message": "हर सुविधा आज़माएँ और सुनने का अनुभव बेहतर बनाएँ"
+  },
+  "proAudioDesc": {
+    "message": "कस्टम ऑडियो प्रोफाइल"
+  },
+  "proTimerDesc": {
+    "message": "स्लीप टाइमर"
+  },
+  "proRulesDesc": {
+    "message": "स्मार्ट नियम"
+  },
+  "proAppearanceDesc": {
+    "message": "आरामदायक सुनने का दृश्य"
+  },
+  "proQueueDesc": {
+    "message": "सुनने की कतार"
+  },
+  "proHistoryDesc": {
+    "message": "सुनने का इतिहास"
+  },
+  "getProAction": {
+    "message": "TuneAudio टूल देखें"
+  },
+  "proHubSupport": {
+    "message": "सभी लिसनिंग टूल बिल्ट-इन हैं और हमेशा के लिए मुफ़्त हैं"
+  },
+  "proBannerTitle": {
+    "message": "TuneAudio टूल"
+  },
+  "proBannerBadge": {
+    "message": "7 बिल्ट-इन टूल"
+  },
+  "proBannerExplore": {
+    "message": "एक्सप्लोर करें"
+  },
+  "proBookmarksSearch": {
+    "message": "बुकमार्क खोजें"
+  },
+  "proBookmarksOpen": {
+    "message": "खोलें"
+  },
+  "proBookmarksSaveEdit": {
+    "message": "नोट सहेजें"
+  },
+  "proBookmarksDelete": {
+    "message": "हटाएँ"
+  },
+  "proBookmarksClear": {
+    "message": "सभी बुकमार्क साफ़ करें"
+  },
+  "proBookmarksExportCsv": {
+    "message": "CSV निर्यात करें"
+  },
+  "proBookmarksExportMarkdown": {
+    "message": "Markdown निर्यात करें"
+  },
+  "proBookmarksUpdated": {
+    "message": "नोट अपडेट हुआ।"
+  },
+  "proBookmarksDeleted": {
+    "message": "बुकमार्क हटाया गया।"
+  },
+  "proBookmarksExported": {
+    "message": "निर्यात तैयार है।"
+  },
+  "proBookmarksNoTarget": {
+    "message": "पहले कोई समर्थित सीमित YouTube वीडियो खोलें।"
+  },
+  "proBookmarksChannel": {
+    "message": "चैनल"
+  },
+  "proBookmarksMarkdownTitle": {
+    "message": "TuneAudio बुकमार्क"
+  },
+  "proBookmarkPageJump": {
+    "message": "इस पल पर जाएँ"
+  },
+  "proBookmarkPageNoNote": {
+    "message": "कोई नोट नहीं"
+  },
+  "proBookmarkPageEdit": {
+    "message": "नोट संपादित करें"
+  },
+  "proBookmarkPageConfirmDelete": {
+    "message": "हटाएँ?"
+  },
+  "proBookmarkPageCancel": {
+    "message": "रद्द करें"
+  },
+  "proBookmarkPageHint": {
+    "message": "सहेजने के लिए Enter · नई पंक्ति के लिए Shift+Enter"
+  },
+  "proBookmarksTitle": {
+    "message": "बुकमार्क और नोट्स"
+  },
+  "proBookmarksDesc": {
+    "message": "वीडियो टाइमलाइन से पल सहेजें"
+  },
+  "proBookmarksSearchPlaceholder": {
+    "message": "शीर्षक, चैनल या नोट्स खोजें"
+  },
+  "proBookmarksEmpty": {
+    "message": "आपकी खोज से कोई बुकमार्क मेल नहीं खाता।"
+  },
+  "proBookmarksSaved": {
+    "message": "बुकमार्क सहेजा गया।"
+  },
+  "proBookmarksShortcutHint": {
+    "message": "देखते समय मौजूदा पल को बुकमार्क करें:"
+  },
+  "proBookmarkPageAdd": {
+    "message": "बुकमार्क या नोट"
+  },
+  "addNoteCommand": {
+    "message": "मौजूदा पल को बुकमार्क करें"
+  },
+  "proBookmarksHowTo": {
+    "message": "यह कैसे काम करता है"
+  },
+  "proBookmarksStepHover": {
+    "message": "किसी भी YouTube वीडियो पर प्रोग्रेस बार पर कर्सर ले जाएँ और “बुकमार्क या नोट” चुनें।"
+  },
+  "proBookmarksStepNote": {
+    "message": "चाहें तो नोट जोड़ें, फिर Enter दबाएँ। टाइमलाइन पर एक मार्कर दिखेगा।"
+  },
+  "proBookmarksStepMarker": {
+    "message": "बाद में मार्कर पर कर्सर ले जाकर उस पल पर लौटें, नोट बदलें या उसे हटाएँ।"
+  },
+  "proBookmarksShortcutTitle": {
+    "message": "कीबोर्ड शॉर्टकट"
+  },
+  "proBookmarksShortcutUnset": {
+    "message": "अभी कोई शॉर्टकट सेट नहीं है। माउस के बिना मौजूदा पल बुकमार्क करने के लिए एक सेट करें।"
+  },
+  "proBookmarksShortcutChange": {
+    "message": "बदलें"
+  },
+  "proBookmarksWithoutAudioMode": {
+    "message": "ऑडियो मोड बंद होने पर भी उपलब्ध रखें"
+  },
+  "proBookmarksWithoutAudioModeHint": {
+    "message": "टाइमलाइन बुकमार्क और शॉर्टकट हर वीडियो पर दिखाएँ, सिर्फ़ ऑडियो मोड में नहीं।"
+  },
+  "proBookmarksByVideo": {
+    "message": "आपके वीडियो"
+  },
+  "proBookmarksNone": {
+    "message": "अभी कोई बुकमार्क नहीं है। पहला जोड़ने के लिए किसी वीडियो की टाइमलाइन पर कर्सर ले जाएँ।"
+  },
+  "proBookmarksCount": {
+    "message": "{count} बुकमार्क"
+  },
+  "proBookmarksCountOne": {
+    "message": "1 बुकमार्क"
+  },
+  "proBookmarksVideoCount": {
+    "message": "{count} वीडियो"
+  },
+  "proBookmarksVideoCountOne": {
+    "message": "1 वीडियो"
+  },
+  "proBookmarksManageVideo": {
+    "message": "इस वीडियो के नोट्स प्रबंधित करें"
+  },
+  "proBookmarksOpenManager": {
+    "message": "नोट्स मैनेजर खोलें"
+  },
+  "proBookmarkPageNewTitle": {
+    "message": "बुकमार्क"
+  },
+  "proBookmarkPageNotePlaceholder": {
+    "message": "नोट जोड़ें (वैकल्पिक)"
+  },
+  "proBookmarkPageSave": {
+    "message": "बुकमार्क सहेजें"
+  },
+  "proNotesDocTitle": {
+    "message": "बुकमार्क और नोट्स · TuneAudio"
+  },
+  "proNotesSubtitle": {
+    "message": "आपके सहेजे हर पल, वीडियो के अनुसार व्यवस्थित।"
+  },
+  "proNotesExportAll": {
+    "message": "सब निर्यात करें"
+  },
+  "proNotesSummary": {
+    "message": "सारांश"
+  },
+  "proNotesStatVideos": {
+    "message": "वीडियो"
+  },
+  "proNotesStatBookmarks": {
+    "message": "बुकमार्क"
+  },
+  "proNotesStatNoted": {
+    "message": "नोट्स सहित"
+  },
+  "proNotesShortcutNone": {
+    "message": "सेट नहीं"
+  },
+  "proNotesSort": {
+    "message": "वीडियो क्रमबद्ध करें"
+  },
+  "proNotesSortRecent": {
+    "message": "हाल ही में अपडेट"
+  },
+  "proNotesSortCount": {
+    "message": "सबसे ज़्यादा बुकमार्क"
+  },
+  "proNotesSortTitle": {
+    "message": "शीर्षक (A–Z)"
+  },
+  "proNotesEmptyTitle": {
+    "message": "अभी कोई बुकमार्क नहीं"
+  },
+  "proNotesEmptyBody": {
+    "message": "बुकमार्क सीधे YouTube प्लेयर पर जोड़े जाते हैं, इसलिए वे हमेशा सही पल पर लगते हैं।"
+  },
+  "proNotesPrivacy": {
+    "message": "बुकमार्क और नोट्स सिर्फ़ इसी ब्राउज़र में सहेजे जाते हैं।"
+  },
+  "proNotesSelectVideo": {
+    "message": "बुकमार्क देखने के लिए कोई वीडियो चुनें।"
+  },
+  "proNotesBack": {
+    "message": "वीडियो पर वापस जाएँ"
+  },
+  "proNotesFirstSaved": {
+    "message": "पहली बार सहेजा"
+  },
+  "proNotesOpenVideo": {
+    "message": "YouTube पर खोलें"
+  },
+  "proNotesExport": {
+    "message": "निर्यात करें"
+  },
+  "proNotesConfirm": {
+    "message": "पुष्टि के लिए फिर क्लिक करें"
+  },
+  "proNotesDeleteVideo": {
+    "message": "इस वीडियो के बुकमार्क हटाएँ"
+  },
+  "proNotesFiltered": {
+    "message": "{total} में से {shown} बुकमार्क दिख रहे हैं"
+  },
+  "proNotesClearSearch": {
+    "message": "खोज साफ़ करें"
+  },
+  "proNotesEditHint": {
+    "message": "सहेजने के लिए Ctrl/⌘ + Enter · रद्द करने के लिए Esc"
+  },
+  "proNotesSaved": {
+    "message": "सहेजा"
+  },
+  "proNotesEdited": {
+    "message": "बदला"
+  },
+  "proNotesAddNote": {
+    "message": "नोट जोड़ें"
+  },
+  "proNotesCopyLink": {
+    "message": "लिंक कॉपी करें"
+  },
+  "proNotesCopied": {
+    "message": "लिंक कॉपी हो गया।"
+  },
+  "proNotesVideoDeleted": {
+    "message": "वीडियो के बुकमार्क हटा दिए गए।"
+  },
+  "proQueueEmptyHint": {
+    "message": "जो वीडियो आप देख रहे हैं उसे जोड़ें, या एक लिंक पेस्ट करें।"
+  },
+  "proQueueLinkedVideo": {
+    "message": "लिंक से जोड़ा गया वीडियो"
+  },
+  "proQueueStateReady": {
+    "message": "चलाने के लिए तैयार"
+  },
+  "proQueueStatePaused": {
+    "message": "रुका हुआ"
+  },
+  "proQueueStateFinished": {
+    "message": "पूरा हुआ"
+  },
+  "proQueuePosition": {
+    "message": "{count} में से {index}"
+  },
+  "proQueueResumeAction": {
+    "message": "फिर से शुरू करें"
+  },
+  "proQueuePlaysIn": {
+    "message": "यहाँ चलेगा"
+  },
+  "proQueueNoPlayer": {
+    "message": "कतार चलाने के लिए किसी टैब में YouTube वीडियो खोलें।"
+  },
+  "proQueueCount": {
+    "message": "{count} वीडियो"
+  },
+  "proQueueCountOne": {
+    "message": "1 वीडियो"
+  },
+  "proQueueAddTitle": {
+    "message": "कतार में जोड़ें"
+  },
+  "proQueueLinkPlaceholder": {
+    "message": "YouTube लिंक या वीडियो ID पेस्ट करें"
+  },
+  "proQueueAdded": {
+    "message": "कतार में जोड़ा गया।"
+  },
+  "proQueueRemoved": {
+    "message": "कतार से हटाया गया।"
+  },
+  "proQueueItemsTitle": {
+    "message": "कतार में"
+  },
+  "proQueueAlreadyIn": {
+    "message": "पहले से कतार में"
+  },
+  "proQueueDuplicate": {
+    "message": "यह वीडियो पहले से कतार में है।"
+  },
+  "proQueueLookingUp": {
+    "message": "वीडियो खोजा जा रहा है…"
+  },
+  "qualityLow": {
+    "message": "वीडियो की कम गुणवत्ता मिली"
+  },
+  "qualityHigh": {
+    "message": "वीडियो छिपा है; गुणवत्ता 144p से अधिक है"
+  },
+  "qualityUnknown": {
+    "message": "वीडियो छिपा है; गुणवत्ता की पुष्टि नहीं हुई"
+  },
+  "statsCoverageNote": {
+    "message": "कुल आँकड़े उपलब्ध इतिहास से शुरू होते हैं; हटाए गए दिन वापस नहीं मिल सकते। दैनिक चार्ट पिछले 90 दिन दिखाते हैं।"
+  },
+  "playerNone": {
+    "message": "शुरू करने के लिए YouTube वीडियो खोलें।"
+  },
+  "playerConnecting": {
+    "message": "YouTube प्लेयर से जुड़ रहे हैं…"
+  },
+  "playerUnavailable": {
+    "message": "प्लेयर उपलब्ध नहीं है। वीडियो खोलकर फिर प्रयास करें।"
+  },
+  "openYoutube": {
+    "message": "YouTube खोलें"
+  },
+  "retryPlayer": {
+    "message": "फिर प्रयास करें"
+  },
+  "embedSupportHint": {
+    "message": "एंबेडेड प्लेयर आपकी सहेजी गई ऑडियो मोड सेटिंग का पालन करते हैं। पॉपअप नियंत्रण YouTube और YouTube Music टैब पर काम करते हैं।"
+  },
+  "playerTarget": {
+    "message": "प्लेयर"
+  },
+  "imageInvalid": {
+    "message": "बिना उपयोगकर्ता नाम या पासवर्ड वाला सही HTTPS इमेज लिंक दें।"
+  },
+  "setShortcut": {
+    "message": "शॉर्टकट सेट करें",
+    "description": "Label shown when no keyboard shortcut is assigned"
+  },
+  "playerMenuOptions": {
+    "message": "प्लेयर विकल्प"
+  },
+  "playerMenuSleepTimer": {
+    "message": "स्लीप टाइमर"
+  },
+  "playerMenuAddBookmark": {
+    "message": "बुकमार्क जोड़ें"
+  },
+  "playerMenuRepeatMode": {
+    "message": "रिपीट मोड"
+  },
+  "playerMenuAudioInfo": {
+    "message": "ऑडियो जानकारी"
+  },
+  "playerMenuRepeatOff": {
+    "message": "बंद"
+  },
+  "playerMenuRepeatOne": {
+    "message": "एक"
+  },
+  "playerMenuRepeatOneActive": {
+    "message": "रिपीट वन चालू"
+  },
+  "playerMenuRepeatOffActive": {
+    "message": "रिपीट बंद"
+  },
+  "playerMenuTimerRemaining": {
+    "message": "शेष"
+  },
+  "playerMenuTimerCancel": {
+    "message": "रद्द करें"
+  },
+  "playerMenuMinutesShort": {
+    "message": "मि."
+  },
+  "playerMenuCustomMinutes": {
+    "message": "कस्टम (मिनट)"
+  },
+  "playerMenuTimerSet": {
+    "message": "सेट करें"
+  },
+  "playerMenuTimerStarted": {
+    "message": "$1 मिनट का टाइमर सेट हुआ"
+  },
+  "playerMenuTimerInvalid": {
+    "message": "1 से 720 मिनट दर्ज करें"
+  },
+  "playerMenuBookmarkSaved": {
+    "message": "$1 पर बुकमार्क सहेजा गया"
+  },
+  "playerMenuBookmarkDuplicate": {
+    "message": "$1 पर पहले से बुकमार्क है"
+  },
+  "playerMenuBookmarkNoVideo": {
+    "message": "कोई सक्रिय वीडियो नहीं"
+  },
+  "playerMenuInfoTitle": {
+    "message": "शीर्षक"
+  },
+  "playerMenuInfoChannel": {
+    "message": "चैनल"
+  },
+  "playerMenuInfoPosition": {
+    "message": "स्थिति"
+  },
+  "playerMenuInfoSpeed": {
+    "message": "गति"
+  },
+  "playerMenuInfoVolume": {
+    "message": "वॉल्यूम"
+  },
+  "playerMenuInfoPlatform": {
+    "message": "प्लेटफ़ॉर्म"
+  },
+  "playerMenuInfoStatus": {
+    "message": "स्थिति"
+  },
+  "playerMenuInfoVideoId": {
+    "message": "वीडियो ID"
+  },
+  "playerMenuStatusPlaying": {
+    "message": "चल रहा है"
+  },
+  "playerMenuStatusPaused": {
+    "message": "रुका हुआ"
+  },
+  "playerMenuMuted": {
+    "message": "म्यूट"
+  },
+  "playerMenuCopyId": {
+    "message": "ID कॉपी करें"
+  },
+  "playerMenuCopyUrl": {
+    "message": "URL कॉपी करें"
+  },
+  "playerMenuCopied": {
+    "message": "कॉपी हुआ"
+  },
+  "mpActivePlayers": {
+    "message": "सक्रिय प्लेयर"
+  },
+  "mpRefreshPlayers": {
+    "message": "प्लेयर रीफ़्रेश करें"
+  },
+  "mpNoActivePlayers": {
+    "message": "कोई सक्रिय YouTube या YouTube Music प्लेयर नहीं"
+  },
+  "mpOpenTab": {
+    "message": "टैब खोलें"
+  },
+  "mpToggleCollapse": {
+    "message": "कॉम्पैक्ट दृश्य बदलें"
+  },
+  "mpStatusBuffering": {
+    "message": "बफ़र हो रहा है"
+  },
+  "mpStatusUnavailable": {
+    "message": "अनुपलब्ध"
+  },
+  "mpPrevious": {
+    "message": "पिछला"
+  },
+  "mpNext": {
+    "message": "अगला"
+  },
+  "mpUnsupportedControl": {
+    "message": "इस प्लेयर पर उपलब्ध नहीं"
+  },
+  "smPlayerSessions": {
+    "message": "प्लेयर सत्र"
+  },
+  "smEnabled": {
+    "message": "सक्षम"
+  },
+  "smDisabled": {
+    "message": "अक्षम"
+  },
+  "smTabLabel": {
+    "message": "टैब"
+  },
+  "smGlobalOffBadge": {
+    "message": "ग्लोबल बंद"
+  },
+  "smToggleSession": {
+    "message": "इस सत्र के लिए TuneAudio टॉगल करें"
+  },
+  "smSessionDisabledNotice": {
+    "message": "इस सत्र के लिए TuneAudio अक्षम है।"
+  },
+  "smGlobalDisabledNotice": {
+    "message": "TuneAudio वैश्विक रूप से अक्षम है।"
+  },
+  "smEnableSession": {
+    "message": "सक्षम करें"
+  },
+  "smEnableGlobal": {
+    "message": "TuneAudio सक्षम करें"
+  },
+  "smQualityControl": {
+    "message": "गुणवत्ता"
+  },
+  "smQualityOriginal": {
+    "message": "मूल"
+  },
+  "fmTitle": {
+    "message": "TuneAudio फ़्लोट मेनू"
+  },
+  "fmOpenMenu": {
+    "message": "TuneAudio फ़्लोट मेनू खोलें"
+  },
+  "fmRestoreMenu": {
+    "message": "TuneAudio फ़्लोट मेनू दिखाएं"
+  },
+  "fmCollapse": {
+    "message": "छोटा करें"
+  },
+  "fmHideOnTab": {
+    "message": "इस टैब पर छिपाएं"
+  },
+  "fmCurrentSession": {
+    "message": "वर्तमान सत्र"
+  },
+  "fmThisTab": {
+    "message": "यह टैब"
+  },
+  "fmGlobalScope": {
+    "message": "ग्लोबल"
+  },
+  "fmGlobalOn": {
+    "message": "ग्लोबल चालू"
+  },
+  "fmSessionActivation": {
+    "message": "इस टैब पर TuneAudio"
+  },
+  "fmProgress": {
+    "message": "प्लेबैक प्रगति"
+  },
+  "fmAudioSettings": {
+    "message": "ऑडियो प्रोफ़ाइल सेटिंग्स"
+  },
+  "fmOpenPopupHint": {
+    "message": "पूर्ण सेटिंग्स के लिए टूलबार में TuneAudio आइकन खोलें"
+  },
+  "fmStatusLoading": {
+    "message": "लोड हो रहा है"
+  },
+  "fmStatusActive": {
+    "message": "ऑडियो प्रोसेसिंग सक्रिय"
+  },
+  "fmStatusPendingGesture": {
+    "message": "ऑडियो प्रोसेसिंग के लिए पेज पर क्लिक करें"
+  },
+  "fmStatusConnecting": {
+    "message": "ऑडियो प्रोसेसर कनेक्ट हो रहा है…"
+  },
+  "fmStatusSuspended": {
+    "message": "ऑडियो रुका हुआ है — फिर से शुरू करने के लिए क्लिक करें"
+  },
+  "fmStatusUnsupported": {
+    "message": "ऑडियो प्रोसेसिंग उपलब्ध नहीं"
+  },
+  "fmStatusCrossOrigin": {
+    "message": "मूल ऑडियो सुरक्षित (क्रॉस-ओरिजिन)"
+  },
+  "fmStatusError": {
+    "message": "प्रोसेसर त्रुटि — मूल ऑडियो सुरक्षित"
+  },
+  "fmStatusDisabled": {
+    "message": "ऑडियो प्रोफ़ाइल अक्षम"
+  }
+}

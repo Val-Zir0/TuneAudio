@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<!--
+  TuneAudio Project Ownership Notice
+  Copyright (c) Fares Hamed.
+  Project: TuneAudio (https://github.com/Val-Zir0/TuneAudio)
+
+  AI EDITING POLICY:
+  Do not modify, rewrite, refactor, rename, remove, or replace this file unless
+  the user explicitly requests a change to this exact file or a clearly defined
+  task requires it. Preserve existing behavior, interfaces, dependencies, and
+  compatibility. Do not remove this notice. All modifications must respect the
+  TuneAudio License and third-party notices.
+-->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="proNotesDocTitle">Bookmarks &amp; notes · TuneAudio</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+    <link rel="icon" type="image/png" href="../assets/icons/icon32.png">
+    <link rel="stylesheet" href="bookmarks.css">
+</head>
+
+<body>
+    <header class="nm-topbar">
+        <div class="nm-brand">
+            <span class="nm-brand-icon" aria-hidden="true"><img src="../assets/icons/icon-symbol.svg" alt="" width="34" height="34"></span>
+            <div>
+                <h1 data-i18n="proBookmarksTitle">Bookmarks &amp; notes</h1>
+                <p class="nm-subtitle" data-i18n="proNotesSubtitle">Every moment you saved, organized by video.</p>
+            </div>
+        </div>
+        <div class="nm-top-actions">
+            <label class="nm-search" id="nm-search-wrap">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+                <span class="nm-sr" data-i18n="proBookmarksSearch">Search bookmarks</span>
+                <input id="nm-search" type="search" maxlength="512" autocomplete="off" data-i18n-placeholder="proBookmarksSearchPlaceholder" placeholder="Search titles, channels, or notes">
+                <kbd class="nm-search-key" aria-hidden="true">/</kbd>
+            </label>
+            <details class="nm-menu" id="nm-export-all">
+                <summary class="nm-btn">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"></path></svg>
+                    <span data-i18n="proNotesExportAll">Export all</span>
+                </summary>
+                <div class="nm-menu-list" role="menu">
+                    <button type="button" role="menuitem" data-export-scope="all" data-export-format="markdown" data-i18n="proBookmarksExportMarkdown">Export Markdown</button>
+                    <button type="button" role="menuitem" data-export-scope="all" data-export-format="csv" data-i18n="proBookmarksExportCsv">Export CSV</button>
+                </div>
+            </details>
+        </div>
+    </header>
+
+    <section class="nm-stats" aria-label="Summary" data-i18n-aria-label="proNotesSummary">
+        <div class="nm-stat"><strong id="nm-stat-videos">0</strong><span data-i18n="proNotesStatVideos">Videos</span></div>
+        <div class="nm-stat"><strong id="nm-stat-bookmarks">0</strong><span data-i18n="proNotesStatBookmarks">Bookmarks</span></div>
+        <div class="nm-stat"><strong id="nm-stat-noted">0</strong><span data-i18n="proNotesStatNoted">With notes</span></div>
+        <div class="nm-stat nm-stat-shortcut">
+            <span class="nm-stat-label" data-i18n="proBookmarksShortcutTitle">Keyboard shortcut</span>
+            <span id="nm-shortcut-set" hidden><kbd id="nm-shortcut-keys"></kbd></span>
+            <span id="nm-shortcut-unset" class="nm-muted" data-i18n="proNotesShortcutNone">Not assigned</span>
+            <button type="button" id="nm-shortcut-edit" class="nm-link" data-i18n="proBookmarksShortcutChange">Change</button>
+        </div>
+    </section>
+
+    <main class="nm-main" id="nm-main">
+        <aside class="nm-sidebar" aria-labelledby="nm-videos-heading">
+            <div class="nm-sidebar-head">
+                <h2 id="nm-videos-heading" data-i18n="proBookmarksByVideo">Your videos</h2>
+                <label class="nm-sort">
+                    <span class="nm-sr" data-i18n="proNotesSort">Sort videos</span>
+                    <select id="nm-sort">
+                        <option value="recent" data-i18n="proNotesSortRecent">Recently updated</option>
+                        <option value="count" data-i18n="proNotesSortCount">Most bookmarks</option>
+                        <option value="title" data-i18n="proNotesSortTitle">Title (A–Z)</option>
+                    </select>
+                </label>
+            </div>
+            <ol id="nm-videos" class="nm-videos"></ol>
+        </aside>
+
+        <section class="nm-detail" id="nm-detail" aria-live="polite"></section>
+    </main>
+
+    <section class="nm-empty" id="nm-empty" hidden>
+        <span class="nm-empty-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4V3Z"></path></svg></span>
+        <h2 data-i18n="proNotesEmptyTitle">No bookmarks yet</h2>
+        <p data-i18n="proNotesEmptyBody">Bookmarks are added right on the YouTube player, so they always land at the exact moment.</p>
+        <ol class="nm-steps">
+            <li><span class="nm-step-num" aria-hidden="true">1</span><span data-i18n="proBookmarksStepHover">On any YouTube video, hover the progress bar and choose “Bookmark or note”.</span></li>
+            <li><span class="nm-step-num" aria-hidden="true">2</span><span data-i18n="proBookmarksStepNote">Add a note if you like, then press Enter. A marker appears on the timeline.</span></li>
+            <li><span class="nm-step-num" aria-hidden="true">3</span><span data-i18n="proBookmarksStepMarker">Hover a marker later to jump back, edit the note, or delete it.</span></li>
+        </ol>
+        <p class="nm-empty-shortcut" id="nm-empty-shortcut" hidden><span data-i18n="proBookmarksShortcutHint">Bookmark the current moment while watching:</span> <kbd id="nm-empty-shortcut-keys"></kbd></p>
+    </section>
+
+    <footer class="nm-footer">
+        <p class="nm-muted" data-i18n="proNotesPrivacy">Bookmarks and notes are stored only in this browser.</p>
+        <button type="button" id="nm-clear-all" class="nm-btn nm-btn-danger" data-i18n="proBookmarksClear">Delete all bookmarks</button>
+    </footer>
+
+    <div class="nm-toast" id="nm-toast" role="status" aria-live="polite" hidden></div>
+
+    <script src="../src/core/core-schema.js"></script>
+    <script src="bookmarks.js"></script>
+</body>
+
+</html>

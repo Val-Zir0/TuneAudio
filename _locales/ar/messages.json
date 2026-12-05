@@ -1,0 +1,1406 @@
+{
+  "appName": {
+    "message": "تون اوديو",
+    "description": "Extension name"
+  },
+  "appDesc": {
+    "message": "وفر الانترنت، استمتع بالصوت",
+    "description": "Short tagline shown in popup header"
+  },
+  "extDescription": {
+    "message": "حسّن الصوت باستخدام معادل من 10 نطاقات، ووضع الصوت فقط، وأدوات الاستماع بدون تشتيت ليوتيوب وYouTube Music.",
+    "description": "Extension description shown in Chrome Web Store"
+  },
+  "toggleCommand": {
+    "message": "تبديل وضع الصوت",
+    "description": "Keyboard shortcut command description"
+  },
+  "appearance": {
+    "message": "المظهر",
+    "description": "Settings panel header"
+  },
+  "backgroundType": {
+    "message": "نوع الخلفية",
+    "description": "Setting label for background type selection"
+  },
+  "color": {
+    "message": "لون",
+    "description": "Background type option: color"
+  },
+  "image": {
+    "message": "صورة",
+    "description": "Background type option: image"
+  },
+  "videoThumbnail": {
+    "message": "الصورة المصغرة للفيديو",
+    "description": "Background type option: current video thumbnail"
+  },
+  "videoThumbnailHint": {
+    "message": "استخدم الصورة المصغرة للفيديو الذي يتم تشغيله حاليًا. يتم تحديثها تلقائيًا عند تغيير الفيديو.",
+    "description": "Hint for the video thumbnail background option"
+  },
+  "presets": {
+    "message": "أنماط جاهزة",
+    "description": "Label for preset color themes"
+  },
+  "customColor": {
+    "message": "لون مخصص",
+    "description": "Label for custom color picker"
+  },
+  "imageUrl": {
+    "message": "رابط الصورة",
+    "description": "Label for image URL input"
+  },
+  "apply": {
+    "message": "تطبيق",
+    "description": "Button text to apply image URL"
+  },
+  "imageHint": {
+    "message": "استخدم رابط صورة HTTPS. تحميلها يتصل بمضيفها، وقد يزامن المتصفح الرابط.",
+    "description": "Hint text for image URL input"
+  },
+  "audioOnly": {
+    "message": "وضع الصوت",
+    "description": "Main toggle section header"
+  },
+  "statusOff": {
+    "message": "اضغط للتفعيل",
+    "description": "Status text when audio mode is off"
+  },
+  "statusOn": {
+    "message": "وضع الصوت مفعل",
+    "description": "Status text when audio mode is on"
+  },
+  "shortcut": {
+    "message": "الاختصار (اضغط للتغيير):",
+    "description": "Label for keyboard shortcut display"
+  },
+  "thisMonth": {
+    "message": "هذا الشهر",
+    "description": "Stats filter: current month"
+  },
+  "allTime": {
+    "message": "كل الوقت",
+    "description": "Stats filter: all time"
+  },
+  "usedData": {
+    "message": "استهلاك البيانات التقديري",
+    "description": "Label for used data statistic"
+  },
+  "savedData": {
+    "message": "توفير (مقارنة بـ 720p)",
+    "description": "Label for data saved statistic"
+  },
+  "listenedTime": {
+    "message": "وقت الاستماع",
+    "description": "Label for listened time statistic"
+  },
+  "activeTime": {
+    "message": "مدة تفعيل وضع الصوت",
+    "description": "Label for active time statistic"
+  },
+  "statsEmpty": {
+    "message": "لا توجد بيانات استماع مسجلة في هذه الفترة. فعّل وضع الصوت لتظهر إحصاءاتك هنا.",
+    "description": "Empty state for the selected statistics period"
+  },
+  "statsTotalListening": {
+    "message": "إجمالي وقت الاستماع",
+    "description": "Heading for total listening time"
+  },
+  "statsEstSaved": {
+    "message": "البيانات المقدّر توفيرها",
+    "description": "Heading for estimated saved data"
+  },
+  "statsVsLastMonth": {
+    "message": "مقارنة بالفترة نفسها من الشهر الماضي",
+    "description": "Label for month over month comparison"
+  },
+  "statsComparisonTitle": {
+    "message": "مقارنة استهلاك البيانات",
+    "description": "Heading for data usage comparison"
+  },
+  "statsNormalPlayback": {
+    "message": "تشغيل تقديري بدقة 720p",
+    "description": "Label for estimated normal video usage"
+  },
+  "statsLessData": {
+    "message": "الانخفاض التقديري",
+    "description": "Label beneath the data savings percentage"
+  },
+  "statsListeningTitle": {
+    "message": "وقت الاستماع",
+    "description": "Heading for the weekly listening chart"
+  },
+  "statsLast7Days": {
+    "message": "آخر 7 أيام",
+    "description": "Range label for the weekly chart"
+  },
+  "statsLast30Days": {
+    "message": "آخر 30 يومًا",
+    "description": "Range label for the monthly chart"
+  },
+  "statsDailyAverage": {
+    "message": "المتوسط اليومي",
+    "description": "Label for average listening on recorded days"
+  },
+  "statsBestDay": {
+    "message": "أفضل يوم",
+    "description": "Label for the day with most listening"
+  },
+  "statsEstimateNote": {
+    "message": "يقارن التوفير الاستماع بجودة فيديو منخفضة مرصودة بتقدير تشغيل 720p، وليس بقياس البيانات. يُستثنى الاستماع السابق دون دليل على الجودة.",
+    "description": "Disclosure explaining how data statistics are estimated"
+  },
+  "estDataUsage": {
+    "message": "استهلاك البيانات التقديري",
+    "description": "Table header for estimated data usage"
+  },
+  "quality": {
+    "message": "الجودة",
+    "description": "Table column header: quality"
+  },
+  "usage": {
+    "message": "الاستهلاك",
+    "description": "Table column header: usage"
+  },
+  "saved": {
+    "message": "توفير",
+    "description": "Table column header: saved"
+  },
+  "audioMode": {
+    "message": "وضع الصوت",
+    "description": "Quality row label for audio mode (144p)"
+  },
+  "developedBy": {
+    "message": "TuneAudio",
+    "description": "Footer developer credit"
+  },
+  "onlyYoutube": {
+    "message": "يعمل فقط على فيديوهات يوتيوب",
+    "description": "Message shown when not on YouTube"
+  },
+  "applied": {
+    "message": "تم التطبيق!",
+    "description": "Confirmation message after applying image"
+  },
+  "timeH": {
+    "message": "س",
+    "description": "Time unit: hours"
+  },
+  "timeM": {
+    "message": "د",
+    "description": "Time unit: minutes"
+  },
+  "timeS": {
+    "message": "ث",
+    "description": "Time unit: seconds"
+  },
+  "unitGB": {
+    "message": " جيجا",
+    "description": "Data unit: gigabytes"
+  },
+  "unitMB": {
+    "message": " ميجا",
+    "description": "Data unit: megabytes"
+  },
+  "activeTitle": {
+    "message": "وضع الصوت مفعل",
+    "description": "Overlay title when audio mode is active"
+  },
+  "activeDesc": {
+    "message": "نقوم بتوفير باقتك",
+    "description": "Overlay description when audio mode is active"
+  },
+  "playbackSpeed": {
+    "message": "سرعة التشغيل",
+    "description": "Label for playback speed control"
+  },
+  "restoreQualityLabel": {
+    "message": "جودة الفيديو عند إيقاف الإضافة:",
+    "description": "Label for default restore quality option"
+  },
+  "qualityAuto": {
+    "message": "تلقائية",
+    "description": "Dropdown option for automatic/adaptive quality"
+  },
+  "savedVsDynamic": {
+    "message": "التوفير (مقارنة بـ $1)",
+    "description": "Dynamic label for data saved statistic vs user restore quality choice"
+  },
+  "speedNormal": {
+    "message": "عادي",
+    "description": "Label for normal speed (1x)"
+  },
+  "noVideo": {
+    "message": "لا يوجد فيديو يعمل حاليا",
+    "description": "Message shown when no video is currently active"
+  },
+  "reviewPromptTitle": {
+    "message": "هل تستمتع بـ TuneAudio؟",
+    "description": "Review prompt heading"
+  },
+  "reviewPromptBody": {
+    "message": "تقييم سريع يساعد الآخرين على اكتشاف الإضافة.",
+    "description": "Review prompt body text"
+  },
+  "reviewPromptRate": {
+    "message": "قيّم الإضافة",
+    "description": "Review prompt confirm button"
+  },
+  "reviewPromptLater": {
+    "message": "ليس الآن",
+    "description": "Review prompt dismiss button"
+  },
+  "language": {
+    "message": "اللغة",
+    "description": "Tooltip for the language selector"
+  },
+  "support": {
+    "message": "ادعم المطور",
+    "description": "Tooltip for the support/donate button"
+  },
+  "settings": {
+    "message": "الإعدادات",
+    "description": "Tooltip for the settings button"
+  },
+  "themeDefault": {
+    "message": "افتراضي",
+    "description": "Tooltip for the default theme swatch"
+  },
+  "themeSunset": {
+    "message": "غروب",
+    "description": "Tooltip for the sunset theme swatch"
+  },
+  "themeOcean": {
+    "message": "محيط",
+    "description": "Tooltip for the ocean theme swatch"
+  },
+  "themeMidnight": {
+    "message": "منتصف الليل",
+    "description": "Tooltip for the midnight theme swatch"
+  },
+  "themeFire": {
+    "message": "نار",
+    "description": "Tooltip for the fire theme swatch"
+  },
+  "themeMinimalDark": {
+    "message": "داكن بسيط",
+    "description": "Tooltip for the minimal dark theme swatch"
+  },
+  "restoreQualityTooltip": {
+    "message": "جودة الاستعادة الافتراضية",
+    "description": "Tooltip for the restore quality dropdown"
+  },
+  "rewind10": {
+    "message": "رجوع 10 ثوانٍ",
+    "description": "Tooltip for the rewind 10 seconds button"
+  },
+  "playPause": {
+    "message": "تشغيل/إيقاف مؤقت",
+    "description": "Tooltip for the play/pause button"
+  },
+  "forward10": {
+    "message": "تقدم 10 ثوانٍ",
+    "description": "Tooltip for the forward 10 seconds button"
+  },
+  "volume": {
+    "message": "مستوى الصوت",
+    "description": "Tooltip for the volume dropdown"
+  },
+  "viewStats": {
+    "message": "عرض الإحصائيات",
+    "description": "Button label to open dedicated statistics page"
+  },
+  "statsTitle": {
+    "message": "إحصائيات الاستخدام",
+    "description": "Title of the dedicated statistics page"
+  },
+  "backToPopup": {
+    "message": "إغلاق",
+    "description": "Button to close stats page or return"
+  },
+  "proListeningTitle": {
+    "message": "أدوات الاستماع"
+  },
+  "proAudioTitle": {
+    "message": "ملف الصوت"
+  },
+  "proAudioEnable": {
+    "message": "تحسين الصوت"
+  },
+  "proAudioEnableHint": {
+    "message": "شكّل صوت مشغّل يوتيوب المحدد."
+  },
+  "proAudioPreset": {
+    "message": "نمط الصوت"
+  },
+  "proAudioPresetNeutral": {
+    "message": "محايد"
+  },
+  "proAudioPresetSpeech": {
+    "message": "كلام"
+  },
+  "proAudioPresetCustom": {
+    "message": "مخصص"
+  },
+  "proAudioEqualizer": {
+    "message": "معادل صوت من 10 نطاقات"
+  },
+  "proAudioEqualizerHint": {
+    "message": "اضبط كل تردد من −12 إلى +12 ديسيبل."
+  },
+  "proAudioBass": {
+    "message": "تعزيز الجهير"
+  },
+  "proAudioBoost": {
+    "message": "صوت إضافي"
+  },
+  "proAudioBoostWarning": {
+    "message": "قد يسبب التعزيز العالي تشويهاً. ابدأ بقيمة منخفضة."
+  },
+  "proAudioMono": {
+    "message": "أحادي"
+  },
+  "proAudioMonoHint": {
+    "message": "ادمج القناتين اليمنى واليسرى"
+  },
+  "proAudioNormalize": {
+    "message": "موازنة الكلام"
+  },
+  "proAudioNormalizeHint": {
+    "message": "وازن بين الكلام الهادئ والمرتفع"
+  },
+  "proAudioBypass": {
+    "message": "تجاوز المؤثرات"
+  },
+  "proAudioBypassHint": {
+    "message": "اسمع الصوت العادي دون فقد إعداداتك"
+  },
+  "proAudioVisualizerHint": {
+    "message": "يستخدم الصوت الحقيقي للمشغّل بعد التفاعل مع الفيديو."
+  },
+  "proAudioSave": {
+    "message": "حفظ الملف"
+  },
+  "proAudioReset": {
+    "message": "إعادة ضبط الملف"
+  },
+  "proAudioSaved": {
+    "message": "تم حفظ ملف الصوت. تفاعل مع الفيديو مرة واحدة لتفعيله."
+  },
+  "proTimerTitle": {
+    "message": "مؤقت النوم"
+  },
+  "proRulesTitle": {
+    "message": "القواعد الذكية"
+  },
+  "proAppearanceTitle": {
+    "message": "واجهة الاستماع"
+  },
+  "proHistoryTitle": {
+    "message": "سجل الاستماع"
+  },
+  "proQueueTitle": {
+    "message": "قائمة الاستماع"
+  },
+  "proStatusAvailable": {
+    "message": "متاح"
+  },
+  "proEmptyState": {
+    "message": "لا توجد عناصر محفوظة بعد."
+  },
+  "proErrorInvalidInput": {
+    "message": "تحقق من القيم وحاول مرة أخرى."
+  },
+  "proErrorStaleRevision": {
+    "message": "تغيرت البيانات في مكان آخر. راجع أحدث نسخة محفوظة."
+  },
+  "proErrorStaleTarget": {
+    "message": "تغير المشغل المحدد. حدده مرة أخرى."
+  },
+  "proErrorSaveFailed": {
+    "message": "تعذر الحفظ. لم تتغير بياناتك السابقة."
+  },
+  "proErrorContextGone": {
+    "message": "تم تحديث الإضافة. أعد فتح هذه اللوحة."
+  },
+  "proTimerTarget": {
+    "message": "المشغل"
+  },
+  "proTimerMode": {
+    "message": "إيقاف بعد"
+  },
+  "proTimerDuration": {
+    "message": "مدة"
+  },
+  "proTimerVideo": {
+    "message": "الفيديو المحدود الحالي"
+  },
+  "proTimerPlaylist": {
+    "message": "قائمة التشغيل المحدودة الحالية"
+  },
+  "proTimerMinutes": {
+    "message": "الدقائق (1–1440)"
+  },
+  "proTimerFade": {
+    "message": "خفض الصوت خلال الثواني العشر الأخيرة"
+  },
+  "proTimerBoundaryHint": {
+    "message": "تتطلب أوضاع النهاية تشغيلًا محدودًا تم التحقق منه، وإلا فلن تكون متاحة."
+  },
+  "proTimerSet": {
+    "message": "تعيين المؤقت أو استبداله"
+  },
+  "proTimerCancel": {
+    "message": "إلغاء المؤقت"
+  },
+  "proTimerActive": {
+    "message": "يوجد مؤقت نشط لهذا المشغل."
+  },
+  "proTimerInactive": {
+    "message": "لا يوجد مؤقت نشط لهذا المشغل."
+  },
+  "proTimerSaved": {
+    "message": "تم حفظ المؤقت."
+  },
+  "proTimerCancelled": {
+    "message": "تم إلغاء المؤقت."
+  },
+  "proTimerRemaining": {
+    "message": "يتوقف بعد {time}."
+  },
+  "proTimerAtVideoEnd": {
+    "message": "يتوقف عند انتهاء هذا الفيديو."
+  },
+  "proRetainedHeading": {
+    "message": "البيانات المحفوظة"
+  },
+  "proDeleteSaved": {
+    "message": "حذف البيانات المحفوظة"
+  },
+  "proDeleted": {
+    "message": "تم الحذف."
+  },
+  "proSaved": {
+    "message": "تم الحفظ."
+  },
+  "proRulesIntro": {
+    "message": "تُنفَّذ القواعد بالترتيب. تفوز أول قاعدة مفعّلة تطابق الفيديو."
+  },
+  "proRulesCriterion": {
+    "message": "المطابقة حسب"
+  },
+  "proRulesKindChannel": {
+    "message": "القناة"
+  },
+  "proRulesKindPlaylist": {
+    "message": "قائمة التشغيل"
+  },
+  "proRulesKindTitle": {
+    "message": "كلمات في العنوان"
+  },
+  "proRulesValue": {
+    "message": "القيمة"
+  },
+  "proRulesAction": {
+    "message": "عندها"
+  },
+  "proRulesAudioOn": {
+    "message": "تشغيل وضع الصوت"
+  },
+  "proRulesAudioOff": {
+    "message": "إيقاف وضع الصوت"
+  },
+  "proRulesAdd": {
+    "message": "إضافة قاعدة"
+  },
+  "proRulesEnabledLabel": {
+    "message": "مفعّلة"
+  },
+  "proRulesMoveUp": {
+    "message": "نقل لأعلى"
+  },
+  "proRulesMoveDown": {
+    "message": "نقل لأسفل"
+  },
+  "proRulesRemove": {
+    "message": "حذف القاعدة"
+  },
+  "proRulesEmpty": {
+    "message": "لا توجد قواعد بعد."
+  },
+  "proRulesApplied": {
+    "message": "مطبَّقة على الفيديو الحالي"
+  },
+  "proRulesUseCurrent": {
+    "message": "استخدام هذا الفيديو"
+  },
+  "proRulesPlaceholderChannel": {
+    "message": "معرّف القناة أو رابطها"
+  },
+  "proRulesPlaceholderPlaylist": {
+    "message": "معرّف قائمة التشغيل أو رابطها"
+  },
+  "proRulesPlaceholderTitle": {
+    "message": "كلمات للبحث عنها، مثل بودكاست"
+  },
+  "proRulesDuplicate": {
+    "message": "هذه القاعدة موجودة بالفعل."
+  },
+  "proRulesInvalidId": {
+    "message": "استخدم معرّف قناة أو قائمة تشغيل، أو رابط youtube.com/channel/…، أو رابط قائمة تشغيل."
+  },
+  "proRulesManualOverride": {
+    "message": "لقد غيّرت هذا الفيديو يدويًا، لذلك لا تُطبَّق عليه أي قاعدة."
+  },
+  "proSpeedTitle": {
+    "message": "سرعة القناة المحفوظة"
+  },
+  "proSpeedChannel": {
+    "message": "القناة"
+  },
+  "proSpeedValue": {
+    "message": "السرعة"
+  },
+  "proSpeedSave": {
+    "message": "حفظ سرعة القناة"
+  },
+  "proSpeedClear": {
+    "message": "مسح السرعة المحفوظة"
+  },
+  "proSpeedFallback": {
+    "message": "القنوات بلا سرعة محفوظة تستخدم سرعتك المعتادة."
+  },
+  "proSpeedNoChannel": {
+    "message": "لم يتم تحديد قناة للمشغّل المختار."
+  },
+  "proAppearanceTier": {
+    "message": "السمة"
+  },
+  "proAppearanceFree": {
+    "message": "الإبقاء على السمة المجانية"
+  },
+  "proAppearancePremium": {
+    "message": "استخدام نمط مرئي"
+  },
+  "proAppearancePreset": {
+    "message": "النمط المرئي"
+  },
+  "proAppearanceArtwork": {
+    "message": "إظهار الصورة الموجودة في الصفحة بالفعل"
+  },
+  "proAppearanceArtworkNote": {
+    "message": "لا يتم تنزيل أي شيء. إذا لم تكن بالصفحة صورة بعد، تُستخدم الخلفية المدمجة."
+  },
+  "proAppearanceBlur": {
+    "message": "تمويه الخلفية"
+  },
+  "proAppearanceGlass": {
+    "message": "لوحة زجاجية ضبابية"
+  },
+  "proAppearanceVisualization": {
+    "message": "نمط الصوت الحي"
+  },
+  "proLiveAudioStyle": {
+    "message": "نمط الصوت الحي"
+  },
+  "proLiveAudioStyleDesc": {
+    "message": "أنماط تفاعلية مع الصوت للواجهة"
+  },
+  "proLiveAudioStyleChoice": {
+    "message": "النمط"
+  },
+  "proLiveAudioStyleSave": {
+    "message": "حفظ النمط الحي"
+  },
+  "proLiveAudioStyleSaved": {
+    "message": "تم حفظ نمط الصوت الحي. انقر صفحة YouTube مرة لبدء تشغيله."
+  },
+  "proLiveAudioStyleReset": {
+    "message": "إعادة ضبط النمط"
+  },
+  "proVisualizationNone": {
+    "message": "بدون"
+  },
+  "proVisualizationSpectrum": {
+    "message": "الطيف"
+  },
+  "proVisualizationWaveform": {
+    "message": "الموجة"
+  },
+  "proVisualizationRadial": {
+    "message": "دائري"
+  },
+  "proVisualizationMirror": {
+    "message": "طيف معكوس"
+  },
+  "proVisualizationPulse": {
+    "message": "حلقات نابضة"
+  },
+  "proVisualizationRibbon": {
+    "message": "شريط صوتي"
+  },
+  "proVisualizationAurora": {
+    "message": "شفق"
+  },
+  "proVisualizationHalo": {
+    "message": "هالة"
+  },
+  "proAnalysisUnavailable": {
+    "message": "أنماط الصوت الحي معطّلة في هذا الإصدار. الإعدادات الثابتة أدناه تعمل كالمعتاد."
+  },
+  "proAppearanceSave": {
+    "message": "حفظ المظهر"
+  },
+  "proAppearanceReset": {
+    "message": "إعادة تعيين المظهر"
+  },
+  "proAppearanceKeepsChoice": {
+    "message": "العودة إلى السمة القياسية تُبقي النمط المرئي محفوظًا."
+  },
+  "proHistoryEnable": {
+    "message": "تسجيل سجل استماع مفصّل على هذا الجهاز"
+  },
+  "proHistoryOptInNote": {
+    "message": "معطّل افتراضيًا. يبقى كل شيء على هذا الجهاز ويُحفظ 365 يومًا."
+  },
+  "proHistoryFrom": {
+    "message": "من"
+  },
+  "proHistoryTo": {
+    "message": "إلى"
+  },
+  "proHistoryRange": {
+    "message": "النطاق الزمني"
+  },
+  "proHistoryRange7": {
+    "message": "7 أيام"
+  },
+  "proHistoryRange30": {
+    "message": "30 يومًا"
+  },
+  "proHistoryRange90": {
+    "message": "90 يومًا"
+  },
+  "proHistoryRange365": {
+    "message": "سنة"
+  },
+  "proHistoryActiveDays": {
+    "message": "أيام الاستماع"
+  },
+  "proHistoryEmptyOff": {
+    "message": "فعّل التسجيل أعلاه لبدء بناء سجل الاستماع."
+  },
+  "proHistoryByDay": {
+    "message": "حسب اليوم"
+  },
+  "proHistoryByChannel": {
+    "message": "حسب القناة"
+  },
+  "proHistoryListened": {
+    "message": "المدة"
+  },
+  "proHistorySaved": {
+    "message": "البيانات الموفَّرة تقديريًا"
+  },
+  "proHistoryEstimateNote": {
+    "message": "أرقام التوفير تقديرية وليست حركة شبكة مقيسة."
+  },
+  "proHistoryUnknownChannel": {
+    "message": "قناة غير معروفة"
+  },
+  "proHistoryLegacyBasis": {
+    "message": "التواريخ المعلَّمة UTC منقولة من الإجماليات السابقة وتستخدم أيام UTC."
+  },
+  "proHistoryEmptyRange": {
+    "message": "لا يوجد استماع مسجَّل في هذا النطاق."
+  },
+  "proHistoryGaps": {
+    "message": "بعض الأيام في هذا النطاق بلا سجل."
+  },
+  "proHistoryExport": {
+    "message": "تصدير CSV"
+  },
+  "proHistoryClear": {
+    "message": "حذف سجل الاستماع المفصّل"
+  },
+  "proHistoryClearNote": {
+    "message": "يحذف هذا السجل المفصّل فقط. تبقى إجمالياتك الحالية كما هي."
+  },
+  "proGoalTitle": {
+    "message": "هدف التوفير"
+  },
+  "proGoalTarget": {
+    "message": "الهدف بالميغابايت"
+  },
+  "proGoalSave": {
+    "message": "حفظ الهدف"
+  },
+  "proGoalDelete": {
+    "message": "حذف الهدف"
+  },
+  "proGoalReached": {
+    "message": "تم بلوغ الهدف"
+  },
+  "proGoalProgress": {
+    "message": "التقدم"
+  },
+  "proGoalIncomplete": {
+    "message": "جزء من نطاق هذا الهدف بلا سجل مسجَّل."
+  },
+  "proHistoryExported": {
+    "message": "التصدير جاهز."
+  },
+  "proQueueAddCurrent": {
+    "message": "إضافة الفيديو الحالي"
+  },
+  "proQueueLink": {
+    "message": "رابط الفيديو"
+  },
+  "proQueueAddLink": {
+    "message": "إضافة الرابط"
+  },
+  "proQueueBadLink": {
+    "message": "هذا ليس رابط فيديو يوتيوب واحد. لم تتم الإضافة."
+  },
+  "proQueueEmpty": {
+    "message": "قائمة الاستماع فارغة."
+  },
+  "proQueueResume": {
+    "message": "تشغيل القائمة"
+  },
+  "proQueueSkip": {
+    "message": "تخطٍّ إلى التالي"
+  },
+  "proQueuePause": {
+    "message": "إيقاف القائمة مؤقتًا"
+  },
+  "proQueueClear": {
+    "message": "مسح قائمة الاستماع"
+  },
+  "proQueueRemove": {
+    "message": "إزالة من القائمة"
+  },
+  "proQueueCurrent": {
+    "message": "قيد التشغيل"
+  },
+  "proQueueNext": {
+    "message": "التالي"
+  },
+  "proQueuePausedEnded": {
+    "message": "توقفت القائمة بعد آخر عنصر فيها."
+  },
+  "proQueuePausedUnavailable": {
+    "message": "تعذّر فتح هذا الفيديو. تخطَّه أو احذفه."
+  },
+  "proQueuePausedManual": {
+    "message": "لقد انتقلت إلى مكان آخر، لذا أُوقفت القائمة عند موضعها المحفوظ."
+  },
+  "proQueueNeedsResume": {
+    "message": "القائمة المحفوظة لا تبدأ من تلقاء نفسها. اضغط تشغيل القائمة عندما تريدها."
+  },
+  "proQueueNoVideo": {
+    "message": "لم يتم تحديد فيديو للمشغّل المختار."
+  },
+  "proHistoryDate": {
+    "message": "التاريخ"
+  },
+  "proHubSubtitle": {
+    "message": "استكشف جميع الميزات وارتقِ بتجربة الاستماع"
+  },
+  "proAudioDesc": {
+    "message": "ملفات صوت مخصصة"
+  },
+  "proTimerDesc": {
+    "message": "إيقاف تلقائي"
+  },
+  "proRulesDesc": {
+    "message": "قواعد ذكية"
+  },
+  "proAppearanceDesc": {
+    "message": "وضع الاستماع المريح"
+  },
+  "proQueueDesc": {
+    "message": "قائمة الاستماع"
+  },
+  "proHistoryDesc": {
+    "message": "سجل الاستماع"
+  },
+  "getProAction": {
+    "message": "استكشف أدوات TuneAudio"
+  },
+  "proHubSupport": {
+    "message": "جميع أدوات الاستماع مدمجة ومجانية للأبد"
+  },
+  "proBannerTitle": {
+    "message": "أدوات TuneAudio"
+  },
+  "proBannerBadge": {
+    "message": "7 أدوات مدمجة"
+  },
+  "proBannerExplore": {
+    "message": "استكشف"
+  },
+  "proBookmarksSearch": {
+    "message": "البحث في الإشارات"
+  },
+  "proBookmarksOpen": {
+    "message": "فتح"
+  },
+  "proBookmarksSaveEdit": {
+    "message": "حفظ الملاحظة"
+  },
+  "proBookmarksDelete": {
+    "message": "حذف"
+  },
+  "proBookmarksClear": {
+    "message": "مسح كل الإشارات"
+  },
+  "proBookmarksExportCsv": {
+    "message": "تصدير CSV"
+  },
+  "proBookmarksExportMarkdown": {
+    "message": "تصدير Markdown"
+  },
+  "proBookmarksUpdated": {
+    "message": "تم تحديث الملاحظة."
+  },
+  "proBookmarksDeleted": {
+    "message": "تم حذف الإشارة."
+  },
+  "proBookmarksExported": {
+    "message": "ملف التصدير جاهز."
+  },
+  "proBookmarksNoTarget": {
+    "message": "افتح أولاً فيديو YouTube محدودًا ومدعومًا."
+  },
+  "proBookmarksChannel": {
+    "message": "القناة"
+  },
+  "proBookmarksMarkdownTitle": {
+    "message": "إشارات TuneAudio المرجعية"
+  },
+  "proBookmarkPageJump": {
+    "message": "الانتقال إلى هذه اللحظة"
+  },
+  "proBookmarkPageNoNote": {
+    "message": "بدون ملاحظة"
+  },
+  "proBookmarkPageEdit": {
+    "message": "تعديل الملاحظة"
+  },
+  "proBookmarkPageConfirmDelete": {
+    "message": "حذف؟"
+  },
+  "proBookmarkPageCancel": {
+    "message": "إلغاء"
+  },
+  "proBookmarkPageHint": {
+    "message": "Enter للحفظ · Shift+Enter لسطر جديد"
+  },
+  "proBookmarksTitle": {
+    "message": "الإشارات والملاحظات"
+  },
+  "proBookmarksDesc": {
+    "message": "احفظ لحظات من شريط الفيديو الزمني"
+  },
+  "proBookmarksSearchPlaceholder": {
+    "message": "ابحث في العناوين أو القنوات أو الملاحظات"
+  },
+  "proBookmarksEmpty": {
+    "message": "لا توجد إشارات تطابق بحثك."
+  },
+  "proBookmarksSaved": {
+    "message": "تم حفظ الإشارة."
+  },
+  "proBookmarksShortcutHint": {
+    "message": "أضف إشارة عند اللحظة الحالية أثناء المشاهدة:"
+  },
+  "proBookmarkPageAdd": {
+    "message": "إشارة أو ملاحظة"
+  },
+  "addNoteCommand": {
+    "message": "إضافة إشارة عند اللحظة الحالية"
+  },
+  "proBookmarksHowTo": {
+    "message": "طريقة الاستخدام"
+  },
+  "proBookmarksStepHover": {
+    "message": "في أي فيديو على YouTube، مرّر المؤشر فوق شريط التقدم واختر «إشارة أو ملاحظة»."
+  },
+  "proBookmarksStepNote": {
+    "message": "أضف ملاحظة إن أردت ثم اضغط Enter. ستظهر علامة على الشريط الزمني."
+  },
+  "proBookmarksStepMarker": {
+    "message": "مرّر المؤشر فوق العلامة لاحقًا للعودة إليها أو تعديل الملاحظة أو حذفها."
+  },
+  "proBookmarksShortcutTitle": {
+    "message": "اختصار لوحة المفاتيح"
+  },
+  "proBookmarksShortcutUnset": {
+    "message": "لم يُعيَّن اختصار بعد. عيّن واحدًا لإضافة إشارة عند اللحظة الحالية دون استخدام الفأرة."
+  },
+  "proBookmarksShortcutChange": {
+    "message": "تغيير"
+  },
+  "proBookmarksWithoutAudioMode": {
+    "message": "متاح حتى عند إيقاف وضع الصوت"
+  },
+  "proBookmarksWithoutAudioModeHint": {
+    "message": "اعرض الإشارات المرجعية على شريط التقدم والاختصار في كل فيديو، وليس في وضع الصوت فقط."
+  },
+  "proBookmarksByVideo": {
+    "message": "مقاطع الفيديو"
+  },
+  "proBookmarksNone": {
+    "message": "لا توجد إشارات بعد. مرّر المؤشر فوق الشريط الزمني لأي فيديو لإضافة أول إشارة."
+  },
+  "proBookmarksCount": {
+    "message": "{count} إشارات"
+  },
+  "proBookmarksCountOne": {
+    "message": "إشارة واحدة"
+  },
+  "proBookmarksVideoCount": {
+    "message": "{count} مقاطع فيديو"
+  },
+  "proBookmarksVideoCountOne": {
+    "message": "فيديو واحد"
+  },
+  "proBookmarksManageVideo": {
+    "message": "إدارة ملاحظات هذا الفيديو"
+  },
+  "proBookmarksOpenManager": {
+    "message": "فتح مدير الملاحظات"
+  },
+  "proBookmarkPageNewTitle": {
+    "message": "إشارة"
+  },
+  "proBookmarkPageNotePlaceholder": {
+    "message": "أضف ملاحظة (اختياري)"
+  },
+  "proBookmarkPageSave": {
+    "message": "حفظ الإشارة"
+  },
+  "proNotesDocTitle": {
+    "message": "الإشارات والملاحظات · TuneAudio"
+  },
+  "proNotesSubtitle": {
+    "message": "كل لحظة حفظتها، مرتبة حسب الفيديو."
+  },
+  "proNotesExportAll": {
+    "message": "تصدير الكل"
+  },
+  "proNotesSummary": {
+    "message": "ملخص"
+  },
+  "proNotesStatVideos": {
+    "message": "مقاطع الفيديو"
+  },
+  "proNotesStatBookmarks": {
+    "message": "الإشارات"
+  },
+  "proNotesStatNoted": {
+    "message": "مع ملاحظات"
+  },
+  "proNotesShortcutNone": {
+    "message": "غير معيّن"
+  },
+  "proNotesSort": {
+    "message": "ترتيب مقاطع الفيديو"
+  },
+  "proNotesSortRecent": {
+    "message": "الأحدث تحديثًا"
+  },
+  "proNotesSortCount": {
+    "message": "الأكثر إشارات"
+  },
+  "proNotesSortTitle": {
+    "message": "العنوان (أ–ي)"
+  },
+  "proNotesEmptyTitle": {
+    "message": "لا توجد إشارات بعد"
+  },
+  "proNotesEmptyBody": {
+    "message": "تُضاف الإشارات مباشرة من مشغّل YouTube، لذا تقع دائمًا عند اللحظة المحددة."
+  },
+  "proNotesPrivacy": {
+    "message": "تُخزَّن الإشارات والملاحظات في هذا المتصفح فقط."
+  },
+  "proNotesSelectVideo": {
+    "message": "اختر فيديو لعرض إشاراته."
+  },
+  "proNotesBack": {
+    "message": "العودة إلى مقاطع الفيديو"
+  },
+  "proNotesFirstSaved": {
+    "message": "أول حفظ"
+  },
+  "proNotesOpenVideo": {
+    "message": "فتح في YouTube"
+  },
+  "proNotesExport": {
+    "message": "تصدير"
+  },
+  "proNotesConfirm": {
+    "message": "انقر مرة أخرى للتأكيد"
+  },
+  "proNotesDeleteVideo": {
+    "message": "حذف إشارات هذا الفيديو"
+  },
+  "proNotesFiltered": {
+    "message": "عرض {shown} من أصل {total} إشارة"
+  },
+  "proNotesClearSearch": {
+    "message": "مسح البحث"
+  },
+  "proNotesEditHint": {
+    "message": "Ctrl/⌘ + Enter للحفظ · Esc للإلغاء"
+  },
+  "proNotesSaved": {
+    "message": "حُفظت"
+  },
+  "proNotesEdited": {
+    "message": "عُدّلت"
+  },
+  "proNotesAddNote": {
+    "message": "إضافة ملاحظة"
+  },
+  "proNotesCopyLink": {
+    "message": "نسخ الرابط"
+  },
+  "proNotesCopied": {
+    "message": "تم نسخ الرابط."
+  },
+  "proNotesVideoDeleted": {
+    "message": "تم حذف إشارات الفيديو."
+  },
+  "proQueueEmptyHint": {
+    "message": "أضف الفيديو الذي تشاهده، أو الصق رابطًا."
+  },
+  "proQueueLinkedVideo": {
+    "message": "فيديو من رابط"
+  },
+  "proQueueStateReady": {
+    "message": "جاهزة للتشغيل"
+  },
+  "proQueueStatePaused": {
+    "message": "متوقفة مؤقتًا"
+  },
+  "proQueueStateFinished": {
+    "message": "انتهت"
+  },
+  "proQueuePosition": {
+    "message": "{index} من {count}"
+  },
+  "proQueueResumeAction": {
+    "message": "استئناف"
+  },
+  "proQueuePlaysIn": {
+    "message": "يُشغَّل في"
+  },
+  "proQueueNoPlayer": {
+    "message": "افتح فيديو يوتيوب في علامة تبويب لتشغيل القائمة فيها."
+  },
+  "proQueueCount": {
+    "message": "{count} فيديو"
+  },
+  "proQueueCountOne": {
+    "message": "فيديو واحد"
+  },
+  "proQueueAddTitle": {
+    "message": "إضافة إلى القائمة"
+  },
+  "proQueueLinkPlaceholder": {
+    "message": "الصق رابط يوتيوب أو معرّف الفيديو"
+  },
+  "proQueueAdded": {
+    "message": "تمت الإضافة إلى القائمة."
+  },
+  "proQueueRemoved": {
+    "message": "تمت الإزالة من القائمة."
+  },
+  "proQueueItemsTitle": {
+    "message": "في القائمة"
+  },
+  "proQueueAlreadyIn": {
+    "message": "موجود في القائمة"
+  },
+  "proQueueDuplicate": {
+    "message": "هذا الفيديو موجود في القائمة بالفعل."
+  },
+  "proQueueLookingUp": {
+    "message": "جارٍ البحث عن الفيديو…"
+  },
+  "qualityLow": {
+    "message": "تم رصد جودة فيديو منخفضة"
+  },
+  "qualityHigh": {
+    "message": "الفيديو مخفي؛ الجودة أعلى من 144p"
+  },
+  "qualityUnknown": {
+    "message": "الفيديو مخفي؛ لم يتم تأكيد الجودة"
+  },
+  "statsCoverageNote": {
+    "message": "تبدأ الإجماليات بالسجل المتبقي؛ لا يمكن استعادة الأيام المحذوفة سابقًا. تغطي الرسوم آخر 90 يومًا."
+  },
+  "playerNone": {
+    "message": "افتح فيديو على يوتيوب للبدء."
+  },
+  "playerConnecting": {
+    "message": "جارٍ الاتصال بمشغل يوتيوب…"
+  },
+  "playerUnavailable": {
+    "message": "المشغل غير متاح. افتح الفيديو وحاول مجددًا."
+  },
+  "openYoutube": {
+    "message": "افتح يوتيوب"
+  },
+  "retryPlayer": {
+    "message": "حاول مجددًا"
+  },
+  "embedSupportHint": {
+    "message": "تتبع المشغلات المضمّنة إعداد الوضع الصوتي المحفوظ. تعمل أدوات النافذة المنبثقة على تبويبات YouTube و YouTube Music."
+  },
+  "playerTarget": {
+    "message": "المشغل"
+  },
+  "imageInvalid": {
+    "message": "أدخل رابط صورة HTTPS صالحًا دون اسم مستخدم أو كلمة مرور."
+  },
+  "setShortcut": {
+    "message": "تعيين اختصار",
+    "description": "Label shown when no keyboard shortcut is assigned"
+  },
+  "playerMenuOptions": {
+    "message": "خيارات المشغّل"
+  },
+  "playerMenuSleepTimer": {
+    "message": "مؤقّت النوم"
+  },
+  "playerMenuAddBookmark": {
+    "message": "إضافة إشارة مرجعية"
+  },
+  "playerMenuRepeatMode": {
+    "message": "وضع التكرار"
+  },
+  "playerMenuAudioInfo": {
+    "message": "معلومات الصوت"
+  },
+  "playerMenuRepeatOff": {
+    "message": "متوقف"
+  },
+  "playerMenuRepeatOne": {
+    "message": "تكرار واحد"
+  },
+  "playerMenuRepeatOneActive": {
+    "message": "تم تفعيل تكرار المقطع"
+  },
+  "playerMenuRepeatOffActive": {
+    "message": "تم إيقاف التكرار"
+  },
+  "playerMenuTimerRemaining": {
+    "message": "المتبقي"
+  },
+  "playerMenuTimerCancel": {
+    "message": "إلغاء"
+  },
+  "playerMenuMinutesShort": {
+    "message": "د"
+  },
+  "playerMenuCustomMinutes": {
+    "message": "مدة مخصصة (دقائق)"
+  },
+  "playerMenuTimerSet": {
+    "message": "ضبط"
+  },
+  "playerMenuTimerStarted": {
+    "message": "تم ضبط مؤقت النوم على $1 دقيقة"
+  },
+  "playerMenuTimerInvalid": {
+    "message": "أدخل قيمة بين 1 و 720 دقيقة"
+  },
+  "playerMenuBookmarkSaved": {
+    "message": "تم حفظ الإشارة عند $1"
+  },
+  "playerMenuBookmarkDuplicate": {
+    "message": "محفوظة مسبقاً عند $1"
+  },
+  "playerMenuBookmarkNoVideo": {
+    "message": "لا يوجد فيديو نشط للحفظ"
+  },
+  "playerMenuInfoTitle": {
+    "message": "العنوان"
+  },
+  "playerMenuInfoChannel": {
+    "message": "القناة"
+  },
+  "playerMenuInfoPosition": {
+    "message": "الموضع"
+  },
+  "playerMenuInfoSpeed": {
+    "message": "السرعة"
+  },
+  "playerMenuInfoVolume": {
+    "message": "مستوى الصوت"
+  },
+  "playerMenuInfoPlatform": {
+    "message": "المنصة"
+  },
+  "playerMenuInfoStatus": {
+    "message": "الحالة"
+  },
+  "playerMenuInfoVideoId": {
+    "message": "معرّف الفيديو"
+  },
+  "playerMenuStatusPlaying": {
+    "message": "قيد التشغيل"
+  },
+  "playerMenuStatusPaused": {
+    "message": "متوقف مؤقتاً"
+  },
+  "playerMenuMuted": {
+    "message": "مكتوم"
+  },
+  "playerMenuCopyId": {
+    "message": "نسخ المعرّف"
+  },
+  "playerMenuCopyUrl": {
+    "message": "نسخ الرابط"
+  },
+  "playerMenuCopied": {
+    "message": "تم النسخ"
+  },
+  "mpActivePlayers": {
+    "message": "المشغّلات النشطة"
+  },
+  "mpRefreshPlayers": {
+    "message": "تحديث المشغّلات"
+  },
+  "mpNoActivePlayers": {
+    "message": "لا توجد مشغّلات يوتيوب أو YouTube Music نشطة"
+  },
+  "mpOpenTab": {
+    "message": "فتح التبويب"
+  },
+  "mpToggleCollapse": {
+    "message": "تبديل العرض المختصر"
+  },
+  "mpStatusBuffering": {
+    "message": "جاري التحميل"
+  },
+  "mpStatusUnavailable": {
+    "message": "غير متاح"
+  },
+  "mpPrevious": {
+    "message": "السابق"
+  },
+  "mpNext": {
+    "message": "التالي"
+  },
+  "mpUnsupportedControl": {
+    "message": "غير متاح على هذا المشغّل"
+  },
+  "smPlayerSessions": {
+    "message": "جلسات التشغيل"
+  },
+  "smEnabled": {
+    "message": "مفعّل"
+  },
+  "smDisabled": {
+    "message": "معطّل"
+  },
+  "smTabLabel": {
+    "message": "تبويب"
+  },
+  "smGlobalOffBadge": {
+    "message": "متوقف عام"
+  },
+  "smToggleSession": {
+    "message": "تبديل TuneAudio لهذه الجلسة"
+  },
+  "smSessionDisabledNotice": {
+    "message": "تم تعطيل TuneAudio لهذه الجلسة."
+  },
+  "smGlobalDisabledNotice": {
+    "message": "تم تعطيل TuneAudio بشكل عام."
+  },
+  "smEnableSession": {
+    "message": "تفعيل"
+  },
+  "smEnableGlobal": {
+    "message": "تفعيل TuneAudio"
+  },
+  "smQualityControl": {
+    "message": "الجودة"
+  },
+  "smQualityOriginal": {
+    "message": "الأصلية"
+  },
+  "fmTitle": {
+    "message": "قائمة TuneAudio العائمة"
+  },
+  "fmOpenMenu": {
+    "message": "فتح قائمة TuneAudio العائمة"
+  },
+  "fmRestoreMenu": {
+    "message": "إظهار قائمة TuneAudio العائمة"
+  },
+  "fmCollapse": {
+    "message": "تصغير"
+  },
+  "fmHideOnTab": {
+    "message": "إخفاء في هذا التبويب"
+  },
+  "fmCurrentSession": {
+    "message": "الجلسة الحالية"
+  },
+  "fmThisTab": {
+    "message": "هذا التبويب"
+  },
+  "fmGlobalScope": {
+    "message": "عام"
+  },
+  "fmGlobalOn": {
+    "message": "عام مفعّل"
+  },
+  "fmSessionActivation": {
+    "message": "TuneAudio في هذا التبويب"
+  },
+  "fmProgress": {
+    "message": "شريط التقدم"
+  },
+  "fmAudioSettings": {
+    "message": "إعدادات ملف الصوت"
+  },
+  "fmOpenPopupHint": {
+    "message": "افتح أيقونة TuneAudio في شريط الأدوات للإعدادات الكاملة"
+  },
+  "fmStatusLoading": {
+    "message": "جاري التحميل"
+  },
+  "fmStatusActive": {
+    "message": "معالجة الصوت نشطة"
+  },
+  "fmStatusPendingGesture": {
+    "message": "تفاعل مع الصفحة لتفعيل معالجة الصوت"
+  },
+  "fmStatusConnecting": {
+    "message": "جاري ربط معالج الصوت…"
+  },
+  "fmStatusSuspended": {
+    "message": "الصوت معلّق — تفاعل مع الصفحة للاستئناف"
+  },
+  "fmStatusUnsupported": {
+    "message": "معالجة الصوت غير متاحة"
+  },
+  "fmStatusCrossOrigin": {
+    "message": "تم الحفاظ على الصوت الأصلي (مصدر خارجي)"
+  },
+  "fmStatusError": {
+    "message": "خطأ في معالج الصوت — الصوت الأصلي محفوظ"
+  },
+  "fmStatusDisabled": {
+    "message": "ملف الصوت معطّل"
+  }
+}
