@@ -3,7 +3,7 @@
 **Free Forever — Precision audio enhancement, multi-player control, in-page float menu, and distraction-free listening for YouTube and YouTube Music.**
 
 ![Manifest V3](https://img.shields.io/badge/Manifest-V3-4285F4?style=flat-square)
-![Version](https://img.shields.io/badge/Version-1.5.0-10B981?style=flat-square)
+![Version](https://img.shields.io/badge/Version-1.9.0-10B981?style=flat-square)
 ![Platforms](https://img.shields.io/badge/Platforms-YouTube%20%26%20YouTube%20Music-FF0000?style=flat-square)
 ![Languages](https://img.shields.io/badge/Languages-7%20Locales%20(RTL%20Ready)-8B5CF6?style=flat-square)
 ![Zero Dependencies](https://img.shields.io/badge/Build-Zero%20Dependencies-F59E0B?style=flat-square)
