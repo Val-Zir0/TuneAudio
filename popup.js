@@ -496,8 +496,9 @@ function requestPlaybackState() {
     const requestedTabId = targetTabId;
     const requestedGeneration = connectionGeneration;
     chrome.tabs.sendMessage(requestedTabId, { action: 'getPlaybackState' }, { frameId: 0 }, (response) => {
+        const lastError = chrome.runtime.lastError;
         if (requestedTabId !== targetTabId || requestedGeneration !== connectionGeneration) return;
-        if (!chrome.runtime.lastError && response) {
+        if (!lastError && response) {
             setConnectionState('connected');
             updateMusicPlayerUI(response);
         } else {
@@ -992,6 +993,7 @@ function updateShortcutDisplay() {
     }
 
     chrome.commands.getAll((commands) => {
+        if (chrome.runtime.lastError || !Array.isArray(commands)) return;
         const toggleCommand = commands.find(c => c.name === 'toggle-audio-mode');
 
         if (toggleCommand && toggleCommand.shortcut) {
@@ -1278,9 +1280,9 @@ const REVIEW_MAX_SNOOZES = 1;       // after this many "Not now", never ask agai
 // listing ID is fixed because unpacked builds receive a temporary runtime ID.
 // Edge remains disabled until publication.
 const REVIEW_STORE_URLS = {
-    chrome: () => 'https://chromewebstore.google.com/detail/dpngpgebeakfkhliebaehgojmonappcf/reviews',
-    firefox: () => 'https://addons.mozilla.org/en-US/firefox/addon/youtube-audio-mode/reviews/',
-    edge: () => null     // TODO: set once the Edge listing exists
+    chrome: () => null,
+    firefox: () => null,
+    edge: () =>'https://microsoftedge.microsoft.com/addons'    // TODO: set once the Edge listing exists
 };
 
 function detectBrowser() {

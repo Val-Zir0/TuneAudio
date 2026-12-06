@@ -1,7 +1,7 @@
 {
   "version": "1.9.0",
   "edition": "permanent-free",
-  "browser": "chrome",
+  "browser": "Microsoft Edge",
   "platforms": [
     "youtube",
     "youtube-music"
